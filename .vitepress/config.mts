@@ -6,7 +6,7 @@ const getNav = (locale = "") => [
   { text: "App", link: "https://mammouth.ai" },
   { text: "Code", link: `${locale}/docs/mammouth-code` },
   { text: "API", link: `${locale}/docs/api-quick-start` },
-  ...(locale === "/fr" ? [{ text: "Jobs", link: "/jobs" }] : []),
+  { text: locale === "/it" ? "Lavora con noi" : locale === "/es" ? "Empleo" : "Jobs", link: `${locale}/jobs` },
 ];
 
 export default defineConfig({
@@ -84,12 +84,6 @@ export default defineConfig({
       (function () {
         if (typeof window === 'undefined') return;
 
-        // Legacy: /fr/jobs moved to /jobs
-        if (location.pathname === '/fr/jobs' || location.pathname === '/fr/jobs.html' || location.pathname === '/fr/jobs/') {
-          location.replace('/jobs');
-          return;
-        }
-
         const privacyRedirects = {
           '/docs/about-privacy': '/docs/privacy-with-model-providers/',
           '/docs/about-privacy/': '/docs/privacy-with-model-providers/',
@@ -122,7 +116,6 @@ export default defineConfig({
         const alreadyLocalized = location.pathname.startsWith('/fr/') || location.pathname.startsWith('/de/') || location.pathname.startsWith('/it/') || location.pathname.startsWith('/es/');
         if (alreadyLocalized) return;
 
-        if (location.pathname === '/jobs' || location.pathname === '/jobs/' || location.pathname === '/jobs.html') return;
         if (/^\\/docs\\/sso(?:\\/|\\.html)?$/.test(location.pathname)) return;
 
         const userLang = navigator.language || navigator.userLanguage || '';

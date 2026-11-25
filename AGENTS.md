@@ -140,7 +140,7 @@ Config is in `.vitepress/config.mts` (TypeScript with `.mts` extension). Key con
 - Use `defineConfig()` from `vitepress`.
 - Navigation and sidebars are defined per locale (`root` = English, `fr` = French, `de` = German, `it` = Italian, `es` = Spanish).
 - Locale sidebars must be updated in sync when adding a new article to the nav.
-- The `getNav()` helper generates nav links for all locales; locale-specific items such as the French-only Jobs link are handled by the helper.
+- The `getNav()` helper generates nav links for all locales and handles locale-specific labels.
 
 ---
 
