@@ -10,12 +10,26 @@ Mammouth propose 4 connecteurs préconfigurés que vous pouvez activer en un cli
 
 | Connecteur | Fonction |
 |---|---|
-| **Microsoft 365** | Rechercher et lire vos emails Outlook, fichiers OneDrive et plus encore |
+| **[Microsoft 365](#microsoft-365)** | Rechercher, lire et agir sur vos emails Outlook, votre calendrier, vos contacts et vos fichiers OneDrive, ainsi que SharePoint et Teams avec un compte professionnel |
 | **GitHub** | Rechercher des dépôts, lire des tickets et parcourir le code et les pull requests |
 | **Notion** | Rechercher et lire vos pages et bases de données Notion |
 | **Atlassian** | Rechercher et lire vos pages Confluence et tickets Jira |
 
 Aucune configuration n'est nécessaire : connectez-vous simplement avec votre compte et le connecteur est prêt à l'emploi.
+
+### Microsoft 365 {#microsoft-365}
+
+Au moment de connecter Microsoft 365, choisissez le type de compte avec lequel vous vous connectez :
+
+| Compte | Ce que Mammouth peut utiliser |
+|---|---|
+| **Compte professionnel ou scolaire** | Mails Outlook, calendrier, contacts, OneDrive, SharePoint et Teams |
+| **Compte personnel** (Outlook.com, Hotmail, Live) | Mails Outlook, calendrier, contacts et OneDrive |
+
+- **Approbation d'un administrateur (comptes professionnels ou scolaires) :** un administrateur de votre organisation Microsoft 365 doit approuver Mammouth une fois pour tout le monde avant que quiconque puisse se connecter. Mammouth affiche le lien d'approbation à lui transmettre, avant la connexion et de nouveau si Microsoft bloque la connexion.
+- **Les actions qui modifient vos données** (envoyer un email, créer un événement, déposer un fichier, publier dans Teams…) vous sont soumises pour approbation à chaque fois par défaut. Vous pouvez changer ce réglage action par action dans les paramètres du connecteur.
+- **Connecté avant l'arrivée de SharePoint, Teams et des actions ?** Déconnectez le connecteur, puis connectez-vous de nouveau (avec un compte professionnel ou scolaire pour SharePoint et Teams).
+- **Les transcriptions de réunions Teams** ne sont disponibles que si un administrateur Teams a activé la transcription et que la réunion a été transcrite.
 
 ---
 
@@ -112,6 +126,7 @@ Lorsque vous cliquez sur **Connecter**, Mammouth ouvre une fenêtre vers votre s
 ## 💡 Exemples d'utilisation
 
 - **« Trouve le dernier email d'Alice à propos du rapport Q3 »** — Le connecteur Microsoft 365 recherche dans votre boîte de réception
+- **« Prépare une réponse au dernier email d'Alice, sans l'envoyer »** — Le connecteur Microsoft 365 crée le brouillon, après votre approbation
 - **« Résume les tickets ouverts dans le dépôt frontend »** — Le connecteur GitHub récupère les données des tickets
 - **« Que dit notre feuille de route produit à propos de la prochaine version ? »** — Le connecteur Notion recherche dans votre espace de travail
 - **« Quel est le statut du ticket PROJ-1234 ? »** — Le connecteur Atlassian recherche le ticket Jira
