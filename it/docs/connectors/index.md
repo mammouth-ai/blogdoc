@@ -26,7 +26,7 @@ Quando colleghi Microsoft 365, scegli il tipo di account con cui accedi:
 | **Account aziendale o dell'istituto di istruzione** | Email di Outlook, calendario, contatti, OneDrive, SharePoint e Teams |
 | **Account personale** (Outlook.com, Hotmail, Live) | Email di Outlook, calendario, contatti e OneDrive |
 
-- **Approvazione di un amministratore (account aziendali o dell'istituto di istruzione):** un amministratore della tua organizzazione Microsoft 365 deve approvare Mammouth una volta per tutti prima che chiunque possa collegarsi. Mammouth mostra il link di approvazione da inviargli, prima del collegamento e di nuovo se Microsoft blocca il collegamento.
+- **Approvazione di un amministratore (account aziendali o dell'istituto di istruzione):** un amministratore della tua organizzazione Microsoft 365 deve approvare Mammouth una volta per tutti prima che chiunque possa collegarsi. Mammouth ti offre un pulsante per copiare il link di approvazione e inviarglielo, prima del collegamento e di nuovo se Microsoft blocca il collegamento.
 - **Le azioni che modificano i tuoi dati** (inviare un'email, creare un evento, caricare un file, pubblicare in Teams…) richiedono per impostazione predefinita la tua approvazione ogni volta. Puoi cambiarlo azione per azione nelle impostazioni del connettore.
 - **Collegato prima dell'arrivo di SharePoint, Teams e delle azioni?** Disconnetti il connettore, poi collegalo di nuovo (con un account aziendale o dell'istituto di istruzione per SharePoint e Teams).
 - **Le trascrizioni delle riunioni Teams** sono disponibili solo se un amministratore di Teams ha attivato la trascrizione e la riunione è stata trascritta.

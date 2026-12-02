@@ -26,7 +26,7 @@ When you connect Microsoft 365, choose the type of account you sign in with:
 | **Work or school account** | Outlook mail, calendar, contacts, OneDrive, SharePoint, and Teams |
 | **Personal account** (Outlook.com, Hotmail, Live) | Outlook mail, calendar, contacts, and OneDrive |
 
-- **Administrator approval (work or school accounts):** an administrator of your Microsoft 365 organization must approve Mammouth once for everyone before anyone can connect. Mammouth shows the approval link to send them, before you connect and again if Microsoft blocks the connection.
+- **Administrator approval (work or school accounts):** an administrator of your Microsoft 365 organization must approve Mammouth once for everyone before anyone can connect. Mammouth gives you a button to copy the approval link and send it to them, before you connect and again if Microsoft blocks the connection.
 - **Actions that change your data** (sending an email, creating an event, uploading a file, posting in Teams…) are asked for your approval each time by default. You can change this per action in the connector settings.
 - **Connected before SharePoint, Teams, and actions were available?** Disconnect the connector, then connect again (with a work or school account for SharePoint and Teams).
 - **Teams meeting transcripts** are only available if a Teams administrator has turned on transcription and the meeting was transcribed.

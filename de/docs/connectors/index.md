@@ -26,7 +26,7 @@ Wenn du Microsoft 365 verbindest, wähle die Art des Kontos, mit dem du dich anm
 | **Geschäfts-, Schul- oder Unikonto** | Outlook-E-Mails, Kalender, Kontakte, OneDrive, SharePoint und Teams |
 | **Persönliches Konto** (Outlook.com, Hotmail, Live) | Outlook-E-Mails, Kalender, Kontakte und OneDrive |
 
-- **Freigabe durch einen Administrator (Geschäfts-, Schul- oder Unikonten):** Ein Administrator deiner Microsoft-365-Organisation muss Mammouth einmal für alle freigeben, bevor sich jemand verbinden kann. Mammouth zeigt dir den Freigabelink, den du ihm schicken kannst, vor der Verbindung und erneut, falls Microsoft die Verbindung blockiert.
+- **Freigabe durch einen Administrator (Geschäfts-, Schul- oder Unikonten):** Ein Administrator deiner Microsoft-365-Organisation muss Mammouth einmal für alle freigeben, bevor sich jemand verbinden kann. Mammouth bietet dir eine Schaltfläche, um den Freigabelink zu kopieren und ihm zu schicken, vor der Verbindung und erneut, falls Microsoft die Verbindung blockiert.
 - **Aktionen, die deine Daten ändern** (E-Mail senden, Termin erstellen, Datei hochladen, in Teams posten …), musst du standardmäßig jedes Mal bestätigen. Du kannst das in den Konnektoreinstellungen für jede Aktion ändern.
 - **Vor SharePoint, Teams und den Aktionen verbunden?** Trenne den Konnektor und verbinde ihn erneut (für SharePoint und Teams mit einem Geschäfts-, Schul- oder Unikonto).
 - **Transkripte von Teams-Besprechungen** gibt es nur, wenn ein Teams-Administrator die Transkription aktiviert hat und die Besprechung transkribiert wurde.

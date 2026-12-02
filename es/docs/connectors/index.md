@@ -26,7 +26,7 @@ Al conectar Microsoft 365, elige el tipo de cuenta con el que inicias sesión:
 | **Cuenta profesional o educativa** | Correo de Outlook, calendario, contactos, OneDrive, SharePoint y Teams |
 | **Cuenta personal** (Outlook.com, Hotmail, Live) | Correo de Outlook, calendario, contactos y OneDrive |
 
-- **Aprobación de un administrador (cuentas profesionales o educativas):** un administrador de tu organización de Microsoft 365 debe aprobar Mammouth una vez para todos antes de que nadie pueda conectarse. Mammouth muestra el enlace de aprobación que debes enviarle, antes de conectar y de nuevo si Microsoft bloquea la conexión.
+- **Aprobación de un administrador (cuentas profesionales o educativas):** un administrador de tu organización de Microsoft 365 debe aprobar Mammouth una vez para todos antes de que nadie pueda conectarse. Mammouth te ofrece un botón para copiar el enlace de aprobación y enviárselo, antes de conectar y de nuevo si Microsoft bloquea la conexión.
 - **Las acciones que modifican tus datos** (enviar un correo, crear un evento, subir un archivo, publicar en Teams…) te piden aprobación cada vez por defecto. Puedes cambiarlo acción por acción en los ajustes del conector.
 - **¿Te conectaste antes de que llegaran SharePoint, Teams y las acciones?** Desconecta el conector y vuelve a conectarlo (con una cuenta profesional o educativa para SharePoint y Teams).
 - **Las transcripciones de reuniones de Teams** solo están disponibles si un administrador de Teams ha activado la transcripción y la reunión se ha transcrito.

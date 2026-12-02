@@ -26,7 +26,7 @@ Au moment de connecter Microsoft 365, choisissez le type de compte avec lequel v
 | **Compte professionnel ou scolaire** | Mails Outlook, calendrier, contacts, OneDrive, SharePoint et Teams |
 | **Compte personnel** (Outlook.com, Hotmail, Live) | Mails Outlook, calendrier, contacts et OneDrive |
 
-- **Approbation d'un administrateur (comptes professionnels ou scolaires) :** un administrateur de votre organisation Microsoft 365 doit approuver Mammouth une fois pour tout le monde avant que quiconque puisse se connecter. Mammouth affiche le lien d'approbation à lui transmettre, avant la connexion et de nouveau si Microsoft bloque la connexion.
+- **Approbation d'un administrateur (comptes professionnels ou scolaires) :** un administrateur de votre organisation Microsoft 365 doit approuver Mammouth une fois pour tout le monde avant que quiconque puisse se connecter. Mammouth vous propose un bouton pour copier le lien d'approbation et le lui transmettre, avant la connexion et de nouveau si Microsoft bloque la connexion.
 - **Les actions qui modifient vos données** (envoyer un email, créer un événement, déposer un fichier, publier dans Teams…) vous sont soumises pour approbation à chaque fois par défaut. Vous pouvez changer ce réglage action par action dans les paramètres du connecteur.
 - **Connecté avant l'arrivée de SharePoint, Teams et des actions ?** Déconnectez le connecteur, puis connectez-vous de nouveau (avec un compte professionnel ou scolaire pour SharePoint et Teams).
 - **Les transcriptions de réunions Teams** ne sont disponibles que si un administrateur Teams a activé la transcription et que la réunion a été transcrite.
