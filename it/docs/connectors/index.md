@@ -10,12 +10,26 @@ Mammouth offre 4 connettori preconfigurati, attivabili con un clic dalle [impost
 
 | Connettore | Funzione |
 |---|---|
-| **Microsoft 365** | Cerca e legge email di Outlook, file di OneDrive e altro |
+| **[Microsoft 365](#microsoft-365)** | Cerca, legge e agisce su email di Outlook, calendario, contatti e file di OneDrive, più SharePoint e Teams con un account aziendale |
 | **GitHub** | Cerca repository, legge issue e consulta codice e pull request |
 | **Notion** | Cerca e legge pagine e database di Notion |
 | **Atlassian** | Cerca e legge pagine Confluence e issue Jira |
 
 Non è necessaria alcuna configurazione: accedi al tuo account e il connettore è pronto.
+
+### Microsoft 365 {#microsoft-365}
+
+Quando colleghi Microsoft 365, scegli il tipo di account con cui accedi:
+
+| Account | Cosa può usare Mammouth |
+|---|---|
+| **Account aziendale o dell'istituto di istruzione** | Email di Outlook, calendario, contatti, OneDrive, SharePoint e Teams |
+| **Account personale** (Outlook.com, Hotmail, Live) | Email di Outlook, calendario, contatti e OneDrive |
+
+- **Approvazione di un amministratore (account aziendali o dell'istituto di istruzione):** un amministratore della tua organizzazione Microsoft 365 deve approvare Mammouth una volta per tutti prima che chiunque possa collegarsi. Mammouth ti offre un pulsante per copiare il link di approvazione e inviarglielo, prima del collegamento e di nuovo se Microsoft blocca il collegamento.
+- **Le azioni che modificano i tuoi dati** (inviare un'email, creare un evento, caricare un file, pubblicare in Teams…) richiedono per impostazione predefinita la tua approvazione ogni volta. Puoi cambiarlo azione per azione nelle impostazioni del connettore.
+- **Collegato prima dell'arrivo di SharePoint, Teams e delle azioni?** Disconnetti il connettore, poi collegalo di nuovo (con un account aziendale o dell'istituto di istruzione per SharePoint e Teams).
+- **Le trascrizioni delle riunioni Teams** sono disponibili solo se un amministratore di Teams ha attivato la trascrizione e la riunione è stata trascritta.
 
 ---
 
@@ -112,6 +126,7 @@ Quando fai clic su **Connetti**, Mammouth apre una finestra sul server di autori
 ## 💡 Esempi di utilizzo
 
 - **«Trova l'ultima email di Alice sul rapporto Q3»** — Il connettore Microsoft 365 cerca nella posta in arrivo
+- **«Prepara una risposta all'ultima email di Alice, senza inviarla»** — Il connettore Microsoft 365 crea la bozza, dopo la tua approvazione
 - **«Riassumi le issue aperte nel repository frontend»** — Il connettore GitHub recupera i dati delle issue
 - **«Cosa dice la nostra roadmap di prodotto sulla prossima versione?»** — Il connettore Notion cerca nel tuo spazio di lavoro
 - **«Qual è lo stato del ticket PROJ-1234?»** — Il connettore Atlassian recupera l'issue Jira
