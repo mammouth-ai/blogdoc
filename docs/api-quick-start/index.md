@@ -10,8 +10,7 @@ An OpenAI-compatible chat completion LLM API to easily integrate AI into your ap
 
 - Buy API credits individually [from the API settings](https://mammouth.ai/app/account/settings/api).
 
-- Mammouth subscribers get monthly credits included (Starter $3, Standard $9, Expert $30).
-  <small>3-hour limit: Starter $1, Standard $3, Expert $10. Buying credits lets you raise it.</small>
+- Mammouth subscribers get monthly credits included (Starter $3, Standard $9, Expert $30), with a 3-hour usage limit of $1, $3, and $10, respectively. You can buy additional credits to increase both limits.
 
 - You can use the API without a subscription by [buying credits directly](https://mammouth.ai/app/account/settings/api).
 
