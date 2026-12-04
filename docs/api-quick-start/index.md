@@ -24,6 +24,7 @@ Use the API settings to manage spending and avoid service interruptions:
 
 - Set a **monthly limit** to control your budget.
 - Set a **3-hour usage limit** to keep short-term usage in check.
+  <small>By plan: Starter $1, Standard $3, Expert $10 per 3 hours. Buying credits lets you raise this limit.</small>
 - Turn on **automatic top-up** to add credits when your balance runs low and keep using the API without interruption.
 
 API credits are independent from your Mammouth chat quota. [Manage your credits and limits in the API settings](https://mammouth.ai/app/account/settings/api).

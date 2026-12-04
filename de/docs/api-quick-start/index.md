@@ -24,6 +24,7 @@ In den API-Einstellungen kannst du deine Ausgaben steuern und Dienstunterbrechun
 
 - Lege ein **Monatslimit** fest, um dein Budget zu kontrollieren.
 - Lege ein **Nutzungslimit für 3 Stunden** fest, um den kurzfristigen Verbrauch im Blick zu behalten.
+  <small>Limit je Abo: Starter 1 $, Standard 3 $, Expert 10 $ pro 3 Stunden. Durch den Kauf von Guthaben kannst du es erhöhen.</small>
 - Aktiviere die **automatische Aufladung**, damit bei niedrigem Guthaben Credits hinzugefügt werden und du die API ohne Unterbrechung weiter nutzen kannst.
 
 API-Guthaben ist unabhängig von deinem Mammouth-Chat-Kontingent. [Verwalte Guthaben und Limits in den API-Einstellungen](https://mammouth.ai/app/account/settings/api).

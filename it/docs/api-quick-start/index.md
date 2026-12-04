@@ -21,6 +21,7 @@ Le impostazioni API ti aiutano a controllare le spese ed evitare interruzioni de
 
 - Imposta un **limite mensile** per controllare il budget.
 - Imposta un **limite di utilizzo di 3 ore** per tenere sotto controllo il consumo a breve termine.
+  <small>Limite per abbonamento: Starter 1 $, Standard 3 $, Expert 10 $ ogni 3 ore. Acquistando crediti puoi aumentarlo.</small>
 - Attiva la **ricarica automatica** per aggiungere crediti quando il saldo è basso e continuare a usare l'API senza interruzioni.
 
 I crediti API sono indipendenti dalla quota chat di Mammouth. [Gestisci crediti e limiti nelle impostazioni API](https://mammouth.ai/app/account/settings/api).
