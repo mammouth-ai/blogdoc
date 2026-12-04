@@ -11,6 +11,7 @@ Eine OpenAI-kompatible Chat-Completions-LLM-API, mit der du KI ganz einfach in d
 - Kaufe API-Guthaben einzeln [in den API-Einstellungen](https://mammouth.ai/app/account/settings/api).
 
 - Mammouth-Abonnenten erhalten monatliches API-Guthaben inklusive: **3 $** mit Starter, **9 $** mit Standard und **30 $** mit Expert.
+  <small>3-Stunden-Limit: Starter 1 $, Standard 3 $, Expert 10 $. Durch den Kauf von Guthaben kannst du es erhöhen.</small>
 
 - Du kannst die API auch ohne Abonnement nutzen, indem du [direkt Guthaben kaufst](https://mammouth.ai/app/account/settings/api).
 
@@ -24,7 +25,6 @@ In den API-Einstellungen kannst du deine Ausgaben steuern und Dienstunterbrechun
 
 - Lege ein **Monatslimit** fest, um dein Budget zu kontrollieren.
 - Lege ein **Nutzungslimit für 3 Stunden** fest, um den kurzfristigen Verbrauch im Blick zu behalten.
-  <small>Limit je Abo: Starter 1 $, Standard 3 $, Expert 10 $ pro 3 Stunden. Durch den Kauf von Guthaben kannst du es erhöhen.</small>
 - Aktiviere die **automatische Aufladung**, damit bei niedrigem Guthaben Credits hinzugefügt werden und du die API ohne Unterbrechung weiter nutzen kannst.
 
 API-Guthaben ist unabhängig von deinem Mammouth-Chat-Kontingent. [Verwalte Guthaben und Limits in den API-Einstellungen](https://mammouth.ai/app/account/settings/api).

@@ -10,6 +10,7 @@ Une API LLM compatible OpenAI pour intégrer facilement l'IA dans vos applicatio
 - Achetez des crédits API à l'unité [depuis les paramètres de l'API](https://mammouth.ai/app/account/settings/api).
 
 - Les abonnés Mammouth ont des crédits inclus par mois (Starter 3$, Standard 9$, Expert 30$).
+  <small>Limite sur 3 h : Starter 1 $, Standard 3 $, Expert 10 $. L’achat de crédits permet de l’augmenter.</small>
 
 - L'API peut également être utilisée sans abonnement en [achetant des crédits directement](https://mammouth.ai/app/account/settings/api).
 
@@ -23,7 +24,6 @@ Les paramètres de l’API vous permettent de maîtriser vos dépenses et d’é
 
 - Définissez une **limite mensuelle** pour contrôler votre budget.
 - Configurez une **limite d’utilisation sur 3 heures** pour encadrer la consommation à court terme et limiter les mauvaises surprises.
-  <small>Limite par abonnement : Starter 1 $, Standard 3 $, Expert 10 $ par 3 h. L’achat de crédits permet de l’augmenter.</small>
 - Activez la **recharge automatique** pour ajouter des crédits lorsque votre solde baisse et continuer à utiliser l’API sans interruption.
 
 Les crédits API sont indépendants du quota de chat Mammouth. [Gérez vos crédits et vos limites dans les paramètres de l’API](https://mammouth.ai/app/account/settings/api).
