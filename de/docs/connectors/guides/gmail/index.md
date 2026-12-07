@@ -12,7 +12,29 @@
 - Öffne die [Google Cloud Console](https://console.cloud.google.com/) und erstelle ein Projekt oder wähle ein bestehendes aus.
 - Aktiviere unter **APIs & Dienste** die **Gmail API** und die **Gmail MCP API** (`gmailmcp.googleapis.com`).
 
-## 3. OAuth-Anmeldedaten erstellen
+## 3. Zustimmungsbildschirm konfigurieren
+
+- Öffne **Google Auth Platform** und klicke auf **Jetzt starten**:
+  - **App-Informationen**: Gib einen App-Namen ein, zum Beispiel *Mammouth*, und deine Support-E-Mail.
+  - **Zielgruppe**: Wähle **Extern**.
+  - **Kontaktdaten**: Gib deine E-Mail ein.
+  - **Fertigstellen**: Akzeptiere die Richtlinie und klicke auf **Erstellen**.
+- Öffne **Branding** und fülle aus:
+  - **Startseite der App** und **Link zur Datenschutzerklärung der App**. Wenn du keine Website hast, verwende `https://mammouth.ai` und `https://info.mammouth.ai/docs/privacy-policy/`.
+  - **Autorisierte Domains**: Füge die Domain dieser Links hinzu, zum Beispiel `mammouth.ai`.
+  - Lass das **App-Logo** leer: Ein Logo verlangt eine Überprüfung deiner App durch Google.
+  - Klicke auf **Speichern**.
+- Öffne **Zielgruppe**, klicke auf **App veröffentlichen** und dann auf **Bestätigen**. Der Veröffentlichungsstatus wird zu **In Produktion**. Für die private Nutzung ist keine Überprüfung durch Google nötig.
+
+::: warning
+Solange die App im Status **Testen** ist, trennt Google Mammouth nach 7 Tagen. Veröffentliche sie, um verbunden zu bleiben.
+:::
+
+::: tip
+Mit einem Google-Workspace-Konto, das nur in deiner Organisation genutzt wird, wähle unter **Zielgruppe** stattdessen **Intern**: keine Überprüfung, kein Warnbildschirm, keine Veröffentlichung.
+:::
+
+## 4. OAuth-Anmeldedaten erstellen
 
 - Gehe zu **APIs & Dienste → Anmeldedaten → Anmeldedaten erstellen → OAuth-Client-ID**.
 - Wähle **Webanwendung** und gib einen Namen ein, zum Beispiel *Mammouth Gmail*.
@@ -21,17 +43,22 @@
 - Aktiviere **Diesen Client mit einem KI-Agenten verwenden** (für Gmail MCP erforderlich).
 - Erstelle den Client und kopiere anschließend die **Client-ID** und das **Client-Secret**.
 
-## 4. Mit Mammouth verbinden
+## 5. Mit Mammouth verbinden
 
 - Kehre zur Konnektor-Einrichtung zurück und gib die Client-ID und das Client-Secret ein.
 - Klicke auf **Verbinden** und autorisiere Gmail im Google-Fenster.
+- Wenn Google **Google hat diese App nicht überprüft** anzeigt, klicke auf **Erweitert** und dann auf **Weiter zu [Name deiner App] (unsicher)**. Das ist bei einer privaten App normal.
 - Teste die Verbindung mit: „Finde die neueste E-Mail von [Name].“
 
 **Halte dein Client-Secret geheim. Gib es nur in Mammouth ein.**
 
+::: info
+Wenn dein Google-Konnektor nach etwa einer Stunde getrennt wird, wurde er vor einer Korrektur dieses Ablaufs verbunden. Trenne ihn in den **Konnektor-Einstellungen** und verbinde ihn einmal neu.
+:::
+
 ## Weitere Google-Dienste, die über MCP verfügbar sind
 
-Aktiviere für jeden gewünschten Dienst **sowohl** die Produkt-API als auch die MCP-API in der **[Google Cloud Console](https://console.cloud.google.com/) → APIs & Dienste**. Verwende in Mammouth die passende MCP-Server-URL.
+Die Abschnitte 2 bis 4 gelten für alle Dienste: Ein Projekt und ein OAuth-Client können für alle verwendet werden. Aktiviere für jeden gewünschten Dienst **sowohl** die Produkt-API als auch die MCP-API in der **[Google Cloud Console](https://console.cloud.google.com/) → APIs & Dienste**. Verwende in Mammouth die passende MCP-Server-URL.
 
 | Dienst | MCP-Server-URL | Zu aktivierende APIs |
 |---|---|---|
