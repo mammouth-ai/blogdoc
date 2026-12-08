@@ -1,4 +1,6 @@
-# Connecter Gmail à Mammouth
+# Connecter les services Google à Mammouth
+
+La même configuration vaut pour Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat et Tasks. Les étapes prennent Gmail comme exemple. Le tableau en fin de page donne l'URL du serveur et les API à activer pour chaque service.
 
 ## 1. Ajouter le connecteur
 

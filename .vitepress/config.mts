@@ -104,6 +104,13 @@ export default defineConfig({
           return;
         }
 
+        // Legacy: the Google custom MCP guide moved from guides/gmail/ to guides/google/
+        const gmailGuide = location.pathname.match(/^((?:\\/(?:fr|de|it|es))?\\/docs\\/connectors\\/guides\\/)gmail(?:\\/(?:index\\.html)?|\\.html)?$/);
+        if (gmailGuide) {
+          location.replace(gmailGuide[1] + 'google/' + location.hash);
+          return;
+        }
+
         // Legacy: /fr/docs/sso/ moved to /docs/sso/ (single EN version)
         if (location.pathname.startsWith('/fr/docs/sso')) {
           location.replace('/docs/sso/');
