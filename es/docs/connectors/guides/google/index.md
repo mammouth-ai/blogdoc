@@ -48,7 +48,7 @@ Cualquier otra cuenta de Google recibe un error `client_user_mismatch` con este 
   - **Dominios autorizados**: añade el dominio de esos vínculos, por ejemplo `mammouth.ai`.
   - Deja vacío el **Logotipo de la aplicación**: un logotipo obliga a Google a verificar tu aplicación.
   - Haz clic en **Guardar**.
-- Abre **Público**, haz clic en **Publicar aplicación** y después en **Confirmar**. El estado de publicación pasa a **En producción**. No hace falta ninguna verificación de Google para un uso personal.
+- Abre **Público**, haz clic en **Publicar aplicación** y después en **Confirmar**. El estado de publicación pasa a **En producción**. No hace falta la verificación de Google: hasta 100 usuarios pueden conectarse, aceptando cada uno una pantalla de advertencia (ver la sección 5).
 
 ::: warning
 Mientras la aplicación esté en **Prueba**, Google desconecta Mammouth a los 7 días. Publícala para seguir conectado.

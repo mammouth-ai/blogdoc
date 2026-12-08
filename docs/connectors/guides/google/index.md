@@ -48,7 +48,7 @@ Any other Google account gets a `client_user_mismatch` error with this client. O
   - **Authorized domains**: add the domain of these links, such as `mammouth.ai`.
   - Leave the **App logo** empty: a logo requires Google to verify your app.
   - Click **Save**.
-- Open **Audience**, click **Publish app**, then **Confirm**. The publishing status becomes **In production**. No Google verification is needed for personal use.
+- Open **Audience**, click **Publish app**, then **Confirm**. The publishing status becomes **In production**. You don't need Google verification: up to 100 users can connect, each accepting a warning screen (see section 5).
 
 ::: warning
 While the app is in **Testing**, Google disconnects Mammouth after 7 days. Publish it to stay connected.

@@ -48,7 +48,7 @@ Jedes andere Google-Konto erhält mit diesem Client den Fehler `client_user_mism
   - **Autorisierte Domains**: Füge die Domain dieser Links hinzu, zum Beispiel `mammouth.ai`.
   - Lass das **App-Logo** leer: Ein Logo verlangt eine Überprüfung deiner App durch Google.
   - Klicke auf **Speichern**.
-- Öffne **Zielgruppe**, klicke auf **App veröffentlichen** und dann auf **Bestätigen**. Der Veröffentlichungsstatus wird zu **In Produktion**. Für die private Nutzung ist keine Überprüfung durch Google nötig.
+- Öffne **Zielgruppe**, klicke auf **App veröffentlichen** und dann auf **Bestätigen**. Der Veröffentlichungsstatus wird zu **In Produktion**. Eine Überprüfung durch Google ist nicht nötig: Bis zu 100 Nutzer können sich verbinden, wenn sie jeweils einen Warnbildschirm bestätigen (siehe Abschnitt 5).
 
 ::: warning
 Solange die App im Status **Testen** ist, trennt Google Mammouth nach 7 Tagen. Veröffentliche sie, um verbunden zu bleiben.

@@ -48,7 +48,7 @@ Tout autre compte Google reçoit une erreur `client_user_mismatch` avec ce clien
   - **Domaines autorisés** : ajoutez le domaine de ces liens, par exemple `mammouth.ai`.
   - Laissez le **Logo de l'application** vide : un logo oblige Google à valider votre application.
   - Cliquez sur **Enregistrer**.
-- Ouvrez **Cible**, cliquez sur **Publier l'application**, puis sur **Confirmer**. L'état de la publication passe à **En production**. Aucune validation Google n'est nécessaire pour un usage personnel.
+- Ouvrez **Cible**, cliquez sur **Publier l'application**, puis sur **Confirmer**. L'état de la publication passe à **En production**. Pas besoin de validation Google : jusqu'à 100 utilisateurs peuvent se connecter, chacun en acceptant un écran d'avertissement (voir la section 5).
 
 ::: warning
 Tant que l'application est en mode **Test**, Google déconnecte Mammouth au bout de 7 jours. Publiez-la pour rester connecté.
