@@ -22,7 +22,7 @@ Wähle eine von zwei Varianten:
 - Gib einen App-Namen ein, zum Beispiel *Mammouth*, und wähle **Webanwendung**.
 - Füge diese autorisierte Weiterleitungs-URI hinzu:  
   `https://mammouth.ai/api/mcp/oauth/callback`
-- Aktiviere **Diesen Client mit einem KI-Agenten verwenden** (für Gmail MCP erforderlich).
+- Aktiviere **Diesen Client für einen KI-basierten Agenten verwenden** (für Gmail MCP erforderlich).
 - Erstelle den Client und kopiere die **Client-ID** und das **Client-Secret**. Google zeigt das vollständige Secret nur einmal an.
 - Öffne im von Google erstellten Projekt **APIs & Dienste** und aktiviere die **Gmail API** und die **Gmail MCP API** (`gmailmcp.googleapis.com`).
 - Fahre direkt mit Abschnitt 5 fort.
@@ -64,7 +64,7 @@ Mit einem Google-Workspace-Konto, das nur in deiner Organisation genutzt wird, u
 - Wähle **Webanwendung** und gib einen Namen ein, zum Beispiel *Mammouth Gmail*.
 - Füge diese autorisierte Weiterleitungs-URI hinzu:  
   `https://mammouth.ai/api/mcp/oauth/callback`
-- Aktiviere **Diesen Client mit einem KI-Agenten verwenden** (für Gmail MCP erforderlich).
+- Aktiviere **Diesen Client für einen KI-basierten Agenten verwenden** (für Gmail MCP erforderlich).
 - Erstelle den Client und kopiere anschließend die **Client-ID** und das **Client-Secret**.
 
 ## 5. Mit Mammouth verbinden

@@ -22,7 +22,7 @@ Scegli una delle due configurazioni:
 - Inserisci un nome per l'app, ad esempio *Mammouth*, e scegli **Applicazione web**.
 - Aggiungi questo URI di reindirizzamento autorizzato:  
   `https://mammouth.ai/api/mcp/oauth/callback`
-- Seleziona **Usa questo client con un agente IA** (necessario per Gmail MCP).
+- Seleziona **Utilizza questo client per un agente basato sull'AI** (necessario per Gmail MCP).
 - Crea il client, quindi copia il relativo **ID client** e **Client secret**. Google mostra il secret completo una sola volta.
 - Nel progetto creato da Google, apri **API e servizi** e abilita **Gmail API** e **Gmail MCP API** (`gmailmcp.googleapis.com`).
 - Passa direttamente alla sezione 5.
@@ -64,7 +64,7 @@ Con un account Google Workspace usato solo all'interno della tua organizzazione,
 - Scegli **Applicazione web** e assegnale un nome, ad esempio *Mammouth Gmail*.
 - Aggiungi questo URI di reindirizzamento autorizzato:  
   `https://mammouth.ai/api/mcp/oauth/callback`
-- Seleziona **Usa questo client con un agente IA** (necessario per Gmail MCP).
+- Seleziona **Utilizza questo client per un agente basato sull'AI** (necessario per Gmail MCP).
 - Crea il client, quindi copia il relativo **ID client** e **Client secret**.
 
 ## 5. Connettersi a Mammouth
