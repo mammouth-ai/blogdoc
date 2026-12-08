@@ -33,7 +33,7 @@ Qualsiasi altro account Google riceve un errore `client_user_mismatch` con quest
 
 ### Progetto standard
 
-- Apri la [Google Cloud Console](https://console.cloud.google.com/) e crea un progetto oppure selezionane uno che non sia in modalità personale.
+- Apri la [Google Cloud Console](https://console.cloud.google.com/) e crea un nuovo progetto per Mammouth. Evita di riutilizzare un progetto esistente: pubblicarlo nella sezione 3 vale per tutti i suoi client OAuth.
 - In **API e servizi**, abilita **Gmail API** e **Gmail MCP API** (`gmailmcp.googleapis.com`).
 
 ## 3. Configurare la schermata di consenso
