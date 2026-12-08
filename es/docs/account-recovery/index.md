@@ -5,6 +5,8 @@ Si Mammouth te pide que te suscribas aunque ya hayas pagado, sigue estos dos pas
 1. **Comprueba que el pago se haya realizado correctamente.** Deberías haber recibido una factura por correo electrónico.
 2. **Encuentra la cuenta asociada a tu suscripción.** Es posible que hayas iniciado sesión con otro correo electrónico.
 
+Puedes comprobar con qué dirección de correo electrónico has iniciado sesión en la [configuración de tu cuenta](https://mammouth.ai/app/account/settings).
+
 ## 1. Comprueba que el pago se haya realizado correctamente
 
 **Siempre se envía una factura por correo electrónico cuando un pago se completa correctamente**, tanto si se trata de una primera suscripción como de una renovación.
@@ -86,7 +88,7 @@ La dirección de facturación puede ser distinta a la de tu cuenta.
 
 ## Si sigues sin poder acceder a tu suscripción
 
-Ponte en contacto con **support@mammouth.ai** únicamente si:
+Ponte en contacto con [**support@mammouth.ai**](mailto:support@mammouth.ai) únicamente si:
 
 - has encontrado una factura;
 - ha pasado más de una hora desde el pago;
@@ -96,6 +98,7 @@ Incluye en tu mensaje:
 
 - la factura (*);
 - la dirección de correo electrónico de la cuenta en la que tienes la sesión iniciada;
+- una captura de pantalla de la configuración de tu cuenta ([enlace](https://mammouth.ai/app/account/settings)) que muestre la dirección de correo electrónico con la que has iniciado sesión;
 - la lista de las otras direcciones de correo electrónico que probaste.
 
 (*) ¿No encuentras la factura? Envíanos en su lugar el justificante de pago descargado (una simple captura de pantalla del movimiento en la aplicación bancaria no es un justificante de pago). Nuestro equipo intentará localizar tu correo electrónico, pero no podemos garantizar que lo consiga.
@@ -111,7 +114,7 @@ No podemos restablecer el acceso a tu cuenta de Google.
 - Ponte en contacto con el soporte de Google y sigue su proceso de recuperación, que puede tardar unos días.
 - Si no consigues recuperar tu cuenta, cancela la suscripción desde tu banco para evitar la renovación.
 
-**Si no puedes cancelarla desde tu banco**, ponte en contacto con **support@mammouth.ai** e incluye:
+**Si no puedes cancelarla desde tu banco**, ponte en contacto con [**support@mammouth.ai**](mailto:support@mammouth.ai) e incluye:
 
 - tu nombre y apellidos;
 - tu última factura o el importe y la fecha de tu último pago;

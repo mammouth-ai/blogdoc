@@ -5,6 +5,8 @@ Se Mammouth ti chiede di abbonarti anche se hai già pagato, segui questi due pa
 1. **Verifica che il pagamento sia andato a buon fine.** Hai ricevuto una fattura via email.
 2. **Trova l'account associato all'abbonamento.** Probabilmente hai effettuato l'accesso con l'indirizzo email sbagliato.
 
+Puoi verificare con quale indirizzo email hai effettuato l'accesso nelle [impostazioni dell'account](https://mammouth.ai/app/account/settings).
+
 ## 1. Verifica che il pagamento sia andato a buon fine
 
 **Per ogni pagamento riuscito viene inviata una fattura via email**, sia per un nuovo abbonamento sia per un rinnovo.
@@ -86,7 +88,7 @@ L'indirizzo di fatturazione può essere diverso da quello del tuo account.
 
 ## Se non riesci ancora ad accedere all'abbonamento
 
-Contatta **support@mammouth.ai** solo se:
+Contatta [**support@mammouth.ai**](mailto:support@mammouth.ai) solo se:
 
 - hai trovato una fattura;
 - è trascorsa più di un'ora dal pagamento;
@@ -96,6 +98,7 @@ Allega al messaggio:
 
 - la fattura (*);
 - l'indirizzo email dell'account a cui hai effettuato l'accesso;
+- uno screenshot delle impostazioni dell'account ([link](https://mammouth.ai/app/account/settings)) che mostri l'indirizzo email con cui hai effettuato l'accesso;
 - l'elenco degli altri indirizzi email che hai provato.
 
 (*) Non riesci a trovare la fattura? Invia al suo posto una prova di pagamento scaricabile (uno screenshot della riga nell'app bancaria non è una prova di pagamento). Il nostro team proverà a trovare l'indirizzo email, senza poter garantire il risultato.
@@ -111,7 +114,7 @@ Non possiamo ripristinare l'accesso al tuo account Google.
 - Contatta l'assistenza Google e segui la procedura di recupero, che potrebbe richiedere alcuni giorni.
 - Se non riesci a recuperare l'account, annulla l'abbonamento tramite la banca per evitare il rinnovo.
 
-**Se non puoi annullarlo tramite la banca**, contatta **support@mammouth.ai** indicando:
+**Se non puoi annullarlo tramite la banca**, contatta [**support@mammouth.ai**](mailto:support@mammouth.ai) indicando:
 
 - nome e cognome;
 - l'ultima fattura oppure l'importo e la data dell'ultimo pagamento;

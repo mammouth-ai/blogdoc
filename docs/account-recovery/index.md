@@ -5,6 +5,8 @@ If Mammouth asks you to subscribe even though you have already paid, follow thes
 1. **Check that your payment was successful.** You received an invoice by email.
 2. **Find the account linked to your subscription.** You are probably signed in with the wrong email address.
 
+You can check which email address you’re signed in with in your [account settings](https://mammouth.ai/app/account/settings).
+
 ## 1. Check that your payment was successful
 
 **An invoice is always sent by email when a payment succeeds**, whether it is for a new subscription or a renewal.
@@ -86,7 +88,7 @@ Your billing email address may differ from your account email address.
 
 ## If you still can't access your subscription
 
-Contact **support@mammouth.ai** only if:
+Contact [**support@mammouth.ai**](mailto:support@mammouth.ai) only if:
 
 - you have found an invoice;
 - more than one hour has passed since the payment;
@@ -96,6 +98,7 @@ Include the following in your message:
 
 - your invoice (*);
 - the email address of the account you are currently signed into;
+- a screenshot of your account settings ([https://mammouth.ai/app/account/settings](https://mammouth.ai/app/account/settings)) showing the email address you're currently signed into;
 - the list of other email addresses you tried.
 
 (*) Can't find your invoice? Send downloadable proof of payment instead (a screenshot of the transaction line in your mobile app is not proof of payment). Our team will try to find your email address, but we cannot guarantee that we will succeed.
@@ -111,7 +114,7 @@ We cannot restore access to your Google account.
 - Contact Google Support and follow its recovery process, which may take a few days.
 - If you cannot recover your account, cancel your subscription through your bank to prevent renewal.
 
-**If you cannot cancel through your bank**, contact **support@mammouth.ai** and provide:
+**If you cannot cancel through your bank**, contact [**support@mammouth.ai**](mailto:support@mammouth.ai) and provide:
 
 - your first and last name;
 - your latest invoice, or the amount and date of your last payment;

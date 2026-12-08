@@ -5,6 +5,8 @@ Wenn Mammouth dich trotz erfolgter Zahlung auffordert, ein Abonnement abzuschlie
 1. **Prüfe, ob deine Zahlung erfolgreich war.** Du hast eine Rechnung per E-Mail erhalten.
 2. **Finde das Konto, das mit deinem Abonnement verknüpft ist.** Wahrscheinlich bist du mit der falschen E-Mail-Adresse angemeldet.
 
+Unter [Kontoeinstellungen](https://mammouth.ai/app/account/settings) kannst du prüfen, mit welcher E-Mail-Adresse du gerade angemeldet bist.
+
 ## 1. Prüfe, ob deine Zahlung erfolgreich war
 
 **Bei jeder erfolgreichen Zahlung wird eine Rechnung per E-Mail versendet** – sowohl bei einem neuen Abonnement als auch bei einer Verlängerung.
@@ -86,7 +88,7 @@ Deine Rechnungsadresse kann sich von der E-Mail-Adresse deines Kontos unterschei
 
 ## Wenn du weiterhin nicht auf dein Abonnement zugreifen kannst
 
-Kontaktiere **support@mammouth.ai** nur, wenn:
+Kontaktiere [**support@mammouth.ai**](mailto:support@mammouth.ai) nur, wenn:
 
 - du eine Rechnung gefunden hast;
 - seit der Zahlung mehr als eine Stunde vergangen ist;
@@ -96,6 +98,7 @@ Füge deiner Nachricht Folgendes bei:
 
 - deine Rechnung (*);
 - die E-Mail-Adresse des Kontos, bei dem du gerade angemeldet bist;
+- ein Screenshot deiner Kontoeinstellungen ([Link](https://mammouth.ai/app/account/settings)), auf dem die E-Mail-Adresse zu sehen ist, mit der du gerade angemeldet bist;
 - eine Liste der anderen E-Mail-Adressen, die du ausprobiert hast.
 
 (*) Du findest deine Rechnung nicht? Sende stattdessen einen herunterladbaren Zahlungsnachweis (ein einfacher Screenshot der Transaktionszeile in deiner Banking-App ist kein Zahlungsnachweis). Unser Team versucht, deine E-Mail-Adresse zu finden, kann den Erfolg aber nicht garantieren.
@@ -111,7 +114,7 @@ Wir können den Zugriff auf dein Google-Konto nicht wiederherstellen.
 - Wende dich an den Google-Support und folge dem Wiederherstellungsverfahren. Das kann einige Tage dauern.
 - Wenn du dein Konto nicht wiederherstellen kannst, kündige dein Abonnement über deine Bank, damit es nicht verlängert wird.
 
-**Wenn du nicht über deine Bank kündigen kannst**, kontaktiere **support@mammouth.ai** und gib Folgendes an:
+**Wenn du nicht über deine Bank kündigen kannst**, kontaktiere [**support@mammouth.ai**](mailto:support@mammouth.ai) und gib Folgendes an:
 
 - deinen Vor- und Nachnamen;
 - deine letzte Rechnung oder den Betrag und das Datum deiner letzten Zahlung;
