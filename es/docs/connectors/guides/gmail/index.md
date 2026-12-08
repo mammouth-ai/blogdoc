@@ -36,13 +36,13 @@ Cualquier otra cuenta de Google recibe un error `client_user_mismatch` con este 
 
 ## 3. Configurar la pantalla de consentimiento
 
-- Abre **Google Auth Platform** y haz clic en **Comenzar**:
+- Abre **Google Auth Platform** y haz clic en **Comenzar** (si el proyecto ya tiene una pantalla de consentimiento, revisa estos valores en **Branding** y **Público**):
   - **Información de la aplicación**: introduce un nombre de aplicación, por ejemplo *Mammouth*, y tu correo de asistencia.
   - **Público**: elige **Externo**.
   - **Información de contacto**: introduce tu correo.
   - **Finalizar**: acepta la política y haz clic en **Crear**.
 - Abre **Desarrollo de la marca** (Branding) y completa:
-  - **Página principal de la aplicación** y **Vínculo a la Política de Privacidad de la aplicación**. Si no tienes sitio web, usa `https://mammouth.ai` y `https://info.mammouth.ai/docs/privacy-policy/`.
+  - **Página principal de la aplicación** y **Vínculo a la Política de Privacidad de la aplicación**. Si no tienes sitio web, usa `https://mammouth.ai` y `https://info.mammouth.ai/docs/privacy-policy/`. Sirven mientras no solicites la verificación de Google, que exige un dominio de tu propiedad.
   - **Dominios autorizados**: añade el dominio de esos vínculos, por ejemplo `mammouth.ai`.
   - Deja vacío el **Logotipo de la aplicación**: un logotipo obliga a Google a verificar tu aplicación.
   - Haz clic en **Guardar**.
@@ -53,7 +53,7 @@ Mientras la aplicación esté en **Prueba**, Google desconecta Mammouth a los 7 
 :::
 
 ::: tip
-Con una cuenta de Google Workspace usada solo dentro de tu organización, elige **Interno** en **Público**: sin verificación, sin pantalla de advertencia y sin publicación.
+Con una cuenta de Google Workspace usada solo dentro de tu organización, y un proyecto que pertenezca a esa organización, elige **Interno** en **Público**: sin verificación, sin pantalla de advertencia y sin publicación.
 :::
 
 ## 4. Crear credenciales OAuth

@@ -36,13 +36,13 @@ Any other Google account gets a `client_user_mismatch` error with this client. A
 
 ## 3. Configure the consent screen
 
-- Open **Google Auth Platform** and click **Get started**:
+- Open **Google Auth Platform** and click **Get started** (if the project already has a consent screen, check these values in **Branding** and **Audience** instead):
   - **App Information**: enter an app name, such as *Mammouth*, and your support email.
   - **Audience**: choose **External**.
   - **Contact Information**: enter your email.
   - **Finish**: accept the policy, then click **Create**.
 - Open **Branding** and fill in:
-  - **App home page** and **App privacy policy link**. If you don't have a website, use `https://mammouth.ai` and `https://info.mammouth.ai/docs/privacy-policy/`.
+  - **App home page** and **App privacy policy link**. If you don't have a website, use `https://mammouth.ai` and `https://info.mammouth.ai/docs/privacy-policy/`. They work as long as you don't request Google verification, which requires a domain you own.
   - **Authorized domains**: add the domain of these links, such as `mammouth.ai`.
   - Leave the **App logo** empty: a logo requires Google to verify your app.
   - Click **Save**.
@@ -53,7 +53,7 @@ While the app is in **Testing**, Google disconnects Mammouth after 7 days. Publi
 :::
 
 ::: tip
-With a Google Workspace account used only within your organization, choose **Internal** under **Audience** instead: no verification, no warning screen, and no publishing needed.
+With a Google Workspace account used only within your organization, and a project that belongs to that organization, choose **Internal** under **Audience** instead: no verification, no warning screen, and no publishing needed.
 :::
 
 ## 4. Create OAuth credentials

@@ -36,13 +36,13 @@ Qualsiasi altro account Google riceve un errore `client_user_mismatch` con quest
 
 ## 3. Configurare la schermata di consenso
 
-- Apri **Google Auth Platform** e fai clic su **Inizia**:
+- Apri **Google Auth Platform** e fai clic su **Inizia** (se il progetto ha già una schermata di consenso, controlla invece questi valori in **Branding** e **Pubblico**):
   - **Informazioni sull'app**: inserisci un nome per l'app, ad esempio *Mammouth*, e la tua email di assistenza.
   - **Pubblico**: scegli **Esterno**.
   - **Dati di contatto**: inserisci la tua email.
   - **Fine**: accetta le norme, quindi fai clic su **Crea**.
 - Apri **Branding** e compila:
-  - **Home page dell'applicazione** e **Link alle norme sulla privacy dell'applicazione**. Se non hai un sito web, usa `https://mammouth.ai` e `https://info.mammouth.ai/docs/privacy-policy/`.
+  - **Home page dell'applicazione** e **Link alle norme sulla privacy dell'applicazione**. Se non hai un sito web, usa `https://mammouth.ai` e `https://info.mammouth.ai/docs/privacy-policy/`. Vanno bene finché non richiedi la verifica di Google, che richiede un dominio di tua proprietà.
   - **Domini autorizzati**: aggiungi il dominio di questi link, ad esempio `mammouth.ai`.
   - Lascia vuoto il **Logo dell'app**: un logo obbliga Google a verificare la tua app.
   - Fai clic su **Salva**.
@@ -53,7 +53,7 @@ Finché l'app è in **Test**, Google disconnette Mammouth dopo 7 giorni. Pubblic
 :::
 
 ::: tip
-Con un account Google Workspace usato solo all'interno della tua organizzazione, scegli invece **Interno** in **Pubblico**: nessuna verifica, nessuna schermata di avviso, nessuna pubblicazione.
+Con un account Google Workspace usato solo all'interno della tua organizzazione, e un progetto che appartiene a quell'organizzazione, scegli invece **Interno** in **Pubblico**: nessuna verifica, nessuna schermata di avviso, nessuna pubblicazione.
 :::
 
 ## 4. Creare le credenziali OAuth

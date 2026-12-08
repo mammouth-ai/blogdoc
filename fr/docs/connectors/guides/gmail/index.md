@@ -36,13 +36,13 @@ Tout autre compte Google reçoit une erreur `client_user_mismatch` avec ce clien
 
 ## 3. Configurer l'écran de consentement
 
-- Ouvrez **Google Auth Platform** et cliquez sur **Commencer** :
+- Ouvrez **Google Auth Platform** et cliquez sur **Commencer** (si le projet a déjà un écran de consentement, vérifiez plutôt ces valeurs dans **Branding** et **Cible**) :
   - **Informations sur l'application** : saisissez un nom d'application, par exemple *Mammouth*, et votre e-mail d'assistance.
   - **Cible** : choisissez **Externe**.
   - **Coordonnées** : saisissez votre e-mail.
   - **Terminer** : acceptez le règlement, puis cliquez sur **Créer**.
 - Ouvrez **Branding** et renseignez :
-  - **Page d'accueil de l'application** et **Lien vers les règles de confidentialité de l'application**. Si vous n'avez pas de site, utilisez `https://mammouth.ai` et `https://info.mammouth.ai/docs/privacy-policy/`.
+  - **Page d'accueil de l'application** et **Lien vers les règles de confidentialité de l'application**. Si vous n'avez pas de site, utilisez `https://mammouth.ai` et `https://info.mammouth.ai/docs/privacy-policy/`. Ils conviennent tant que vous ne demandez pas de validation à Google, qui exige un domaine qui vous appartient.
   - **Domaines autorisés** : ajoutez le domaine de ces liens, par exemple `mammouth.ai`.
   - Laissez le **Logo de l'application** vide : un logo oblige Google à valider votre application.
   - Cliquez sur **Enregistrer**.
@@ -53,7 +53,7 @@ Tant que l'application est en mode **Test**, Google déconnecte Mammouth au bout
 :::
 
 ::: tip
-Avec un compte Google Workspace utilisé seulement dans votre organisation, choisissez plutôt **Interne** à l'étape **Cible** : pas de validation, pas d'écran d'avertissement, pas de publication.
+Avec un compte Google Workspace utilisé seulement dans votre organisation, et un projet qui appartient à cette organisation, choisissez plutôt **Interne** à l'étape **Cible** : pas de validation, pas d'écran d'avertissement, pas de publication.
 :::
 
 ## 4. Créer les identifiants OAuth

@@ -36,13 +36,13 @@ Jedes andere Google-Konto erhält mit diesem Client den Fehler `client_user_mism
 
 ## 3. Zustimmungsbildschirm konfigurieren
 
-- Öffne **Google Auth Platform** und klicke auf **Jetzt starten**:
+- Öffne **Google Auth Platform** und klicke auf **Jetzt starten** (hat das Projekt bereits einen Zustimmungsbildschirm, prüfe diese Werte stattdessen unter **Branding** und **Zielgruppe**):
   - **App-Informationen**: Gib einen App-Namen ein, zum Beispiel *Mammouth*, und deine Support-E-Mail.
   - **Zielgruppe**: Wähle **Extern**.
   - **Kontaktdaten**: Gib deine E-Mail ein.
   - **Fertigstellen**: Akzeptiere die Richtlinie und klicke auf **Erstellen**.
 - Öffne **Branding** und fülle aus:
-  - **Startseite der App** und **Link zur Datenschutzerklärung der App**. Wenn du keine Website hast, verwende `https://mammouth.ai` und `https://info.mammouth.ai/docs/privacy-policy/`.
+  - **Startseite der App** und **Link zur Datenschutzerklärung der App**. Wenn du keine Website hast, verwende `https://mammouth.ai` und `https://info.mammouth.ai/docs/privacy-policy/`. Das genügt, solange du keine Überprüfung durch Google beantragst, denn diese verlangt eine Domain, die dir gehört.
   - **Autorisierte Domains**: Füge die Domain dieser Links hinzu, zum Beispiel `mammouth.ai`.
   - Lass das **App-Logo** leer: Ein Logo verlangt eine Überprüfung deiner App durch Google.
   - Klicke auf **Speichern**.
@@ -53,7 +53,7 @@ Solange die App im Status **Testen** ist, trennt Google Mammouth nach 7 Tagen. V
 :::
 
 ::: tip
-Mit einem Google-Workspace-Konto, das nur in deiner Organisation genutzt wird, wähle unter **Zielgruppe** stattdessen **Intern**: keine Überprüfung, kein Warnbildschirm, keine Veröffentlichung.
+Mit einem Google-Workspace-Konto, das nur in deiner Organisation genutzt wird, und einem Projekt, das zu dieser Organisation gehört, wähle unter **Zielgruppe** stattdessen **Intern**: keine Überprüfung, kein Warnbildschirm, keine Veröffentlichung.
 :::
 
 ## 4. OAuth-Anmeldedaten erstellen
