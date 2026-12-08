@@ -107,7 +107,9 @@ export default defineConfig({
         // Legacy: the Google custom MCP guide moved from guides/gmail/ to guides/google/
         const gmailGuide = location.pathname.match(/^((?:\\/(?:fr|de|it|es))?\\/docs\\/connectors\\/guides\\/)gmail(?:\\/(?:index\\.html)?|\\.html)?$/);
         if (gmailGuide) {
-          location.replace(gmailGuide[1] + 'google/' + location.hash);
+          // Sections 3 and 4 of the old guide became 4 and 5: keep old links on the same section.
+          const hash = location.hash.replace(/^#([34])-/, function (m, n) { return '#' + (Number(n) + 1) + '-'; });
+          location.replace(gmailGuide[1] + 'google/' + hash);
           return;
         }
 

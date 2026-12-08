@@ -28,12 +28,12 @@ Elige una de dos configuraciones:
 - Pasa directamente a la sección 5.
 
 ::: info
-Cualquier otra cuenta de Google recibe un error `client_user_mismatch` con este cliente. Un proyecto existente no puede pasar al modo personal: crea uno nuevo con el enlace anterior. Con una cuenta de Google Workspace, puede que tu administrador aún tenga que permitir el acceso a Gmail.
+Cualquier otra cuenta de Google recibe un error `client_user_mismatch` con este cliente. En esa página, selecciona un proyecto que ya esté en modo personal o crea uno nuevo. Un proyecto que no esté en modo personal no puede pasar a él. Con una cuenta de Google Workspace, puede que tu administrador aún tenga que permitir el acceso a Gmail.
 :::
 
 ### Proyecto estándar
 
-- Abre la [consola de Google Cloud](https://console.cloud.google.com/) y crea o selecciona un proyecto.
+- Abre la [consola de Google Cloud](https://console.cloud.google.com/) y crea o selecciona un proyecto que no esté en modo personal.
 - En **APIs y servicios**, habilita **Gmail API** y **Gmail MCP API** (`gmailmcp.googleapis.com`).
 
 ## 3. Configurar la pantalla de consentimiento
@@ -96,3 +96,5 @@ Las secciones 2 a 4 sirven para todos los servicios: un mismo proyecto y un mism
 | Tasks | `https://tasksmcp.googleapis.com/mcp/v1` | Tasks MCP API (`tasksmcp.googleapis.com`) |
 
 **Nota:** Tasks no requiere una API de producto independiente. Google también incluye People API, Classroom y Universal Search como versiones preliminares para desarrolladores; su disponibilidad puede variar. [Guía de configuración de Google](https://developers.google.com/workspace/guides/configure-mcp-servers).
+
+**Chat:** para enviar mensajes, [configura también una app de Chat](https://developers.google.com/workspace/guides/configure-mcp-servers#configure-chat-app) en el mismo proyecto. Leer conversaciones no la necesita.
