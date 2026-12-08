@@ -10,12 +10,12 @@ Mammouth bietet 4 vorgefertigte Konnektoren, die du mit einem Klick in [deinen K
 
 | Konnektor | Funktion |
 |---|---|
-| **[Microsoft 365](#microsoft-365)** | Outlook-E-Mails, Kalender, Kontakte und OneDrive-Dateien durchsuchen, lesen und bearbeiten, mit einem Geschäftskonto auch SharePoint und Teams |
+| **[Microsoft 365](#microsoft-365)** | Outlook-E-Mails, Kalender, Kontakte und OneDrive-Dateien durchsuchen, lesen und bearbeiten, mit einem Geschäfts-, Schul- oder Unikonto auch SharePoint und Teams |
 | **GitHub** | Repositories durchsuchen, Issues lesen sowie Code und Pull Requests ansehen |
 | **Notion** | Notion-Seiten und -Datenbanken durchsuchen und lesen |
 | **Atlassian** | Confluence-Seiten und Jira-Issues durchsuchen und lesen |
 
-Eine Konfiguration ist nicht nötig: Melde dich einfach mit deinem Konto an und schon ist der Konnektor einsatzbereit.
+Eine Konfiguration ist nicht nötig: Melde dich einfach mit deinem Konto an und schon ist der Konnektor einsatzbereit. Ein Geschäfts-, Schul- oder Unikonto von Microsoft 365 braucht vorher noch die [Zustimmung eines Administrators](#microsoft-365).
 
 ### Microsoft 365 {#microsoft-365}
 

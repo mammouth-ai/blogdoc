@@ -10,12 +10,12 @@ Mammouth offre 4 connettori preconfigurati, attivabili con un clic dalle [impost
 
 | Connettore | Funzione |
 |---|---|
-| **[Microsoft 365](#microsoft-365)** | Cerca, legge e agisce su email di Outlook, calendario, contatti e file di OneDrive, più SharePoint e Teams con un account aziendale |
+| **[Microsoft 365](#microsoft-365)** | Cerca, legge e agisce su email di Outlook, calendario, contatti e file di OneDrive, più SharePoint e Teams con un account aziendale o dell'istituto di istruzione |
 | **GitHub** | Cerca repository, legge issue e consulta codice e pull request |
 | **Notion** | Cerca e legge pagine e database di Notion |
 | **Atlassian** | Cerca e legge pagine Confluence e issue Jira |
 
-Non è necessaria alcuna configurazione: accedi al tuo account e il connettore è pronto.
+Non è necessaria alcuna configurazione: accedi al tuo account e il connettore è pronto. Un account Microsoft 365 aziendale o dell'istituto di istruzione richiede prima anche [l'approvazione di un amministratore](#microsoft-365).
 
 ### Microsoft 365 {#microsoft-365}
 

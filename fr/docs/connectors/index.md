@@ -10,12 +10,12 @@ Mammouth propose 4 connecteurs préconfigurés que vous pouvez activer en un cli
 
 | Connecteur | Fonction |
 |---|---|
-| **[Microsoft 365](#microsoft-365)** | Rechercher, lire et agir sur vos emails Outlook, votre calendrier, vos contacts et vos fichiers OneDrive, ainsi que SharePoint et Teams avec un compte professionnel |
+| **[Microsoft 365](#microsoft-365)** | Rechercher, lire et agir sur vos emails Outlook, votre calendrier, vos contacts et vos fichiers OneDrive, ainsi que SharePoint et Teams avec un compte professionnel ou scolaire |
 | **GitHub** | Rechercher des dépôts, lire des tickets et parcourir le code et les pull requests |
 | **Notion** | Rechercher et lire vos pages et bases de données Notion |
 | **Atlassian** | Rechercher et lire vos pages Confluence et tickets Jira |
 
-Aucune configuration n'est nécessaire : connectez-vous simplement avec votre compte et le connecteur est prêt à l'emploi.
+Aucune configuration n'est nécessaire : connectez-vous simplement avec votre compte et le connecteur est prêt à l'emploi. Un compte Microsoft 365 professionnel ou scolaire demande aussi d'abord [l'approbation d'un administrateur](#microsoft-365).
 
 ### Microsoft 365 {#microsoft-365}
 

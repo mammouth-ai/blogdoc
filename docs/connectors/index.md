@@ -10,12 +10,12 @@ Mammouth offers 4 pre-built connectors you can activate in one click in [your co
 
 | Connector | What it does |
 |---|---|
-| **[Microsoft 365](#microsoft-365)** | Search, read, and act on your Outlook emails, calendar, contacts, and OneDrive files, plus SharePoint and Teams with a work account |
+| **[Microsoft 365](#microsoft-365)** | Search, read, and act on your Outlook emails, calendar, contacts, and OneDrive files, plus SharePoint and Teams with a work or school account |
 | **GitHub** | Search repositories, read issues, browse code and pull requests |
 | **Notion** | Search and read your Notion pages and databases |
 | **Atlassian** | Search and read your Confluence pages and Jira issues |
 
-No configuration needed — just sign in with your account and the connector is ready to use.
+No configuration needed — just sign in with your account and the connector is ready to use. A Microsoft 365 work or school account also needs an [administrator's approval](#microsoft-365) first.
 
 ### Microsoft 365 {#microsoft-365}
 
