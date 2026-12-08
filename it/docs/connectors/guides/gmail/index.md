@@ -9,6 +9,28 @@
 
 ## 2. Configurare Google Cloud
 
+Scegli una delle due configurazioni:
+
+- **Modalità personale**: la più rapida. Google non la disconnette dopo 7 giorni e non mostra alcuna schermata di avviso, ma solo l'account Google che la crea può connettersi.
+- **Progetto standard**: necessario se altre persone, come il tuo team, si connettono con il proprio account Google.
+
+### Modalità personale
+
+- Accedi a Google con l'account che collegherai a Mammouth, poi apri la [pagina di configurazione della modalità personale](https://console.cloud.google.com/auth/overview/personal).
+- Inserisci un nome per l'app, ad esempio *Mammouth*, e scegli **Applicazione web**.
+- Aggiungi questo URI di reindirizzamento autorizzato:  
+  `https://mammouth.ai/api/mcp/oauth/callback`
+- Seleziona **Usa questo client con un agente IA** (necessario per Gmail MCP).
+- Crea il client, quindi copia il relativo **ID client** e **Client secret**. Google mostra il secret completo una sola volta.
+- Nel progetto creato da Google, apri **API e servizi** e abilita **Gmail API** e **Gmail MCP API** (`gmailmcp.googleapis.com`).
+- Passa direttamente alla sezione 5.
+
+::: info
+Qualsiasi altro account Google riceve un errore `client_user_mismatch` con questo client. Un progetto esistente non può passare alla modalità personale: creane uno nuovo con il link qui sopra. Con un account Google Workspace, l'amministratore potrebbe dover ancora consentire l'accesso a Gmail.
+:::
+
+### Progetto standard
+
 - Apri la [Google Cloud Console](https://console.cloud.google.com/) e crea un progetto oppure selezionane uno.
 - In **API e servizi**, abilita **Gmail API** e **Gmail MCP API** (`gmailmcp.googleapis.com`).
 
