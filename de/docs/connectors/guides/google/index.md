@@ -71,7 +71,7 @@ Mit einem Google-Workspace-Konto, das nur in deiner Organisation genutzt wird, u
 
 - Kehre zur Konnektor-Einrichtung zurück und gib die Client-ID und das Client-Secret ein.
 - Klicke auf **Verbinden** und autorisiere Gmail im Google-Fenster.
-- Wenn Google **Google hat diese App nicht überprüft** anzeigt, klicke auf **Erweitert** und dann auf **Weiter zu [Name deiner App] (unsicher)**. Das ist bei einer privaten App normal.
+- Bei einem Standardprojekt mit **Extern** zeigt Google **Google hat diese App nicht überprüft** an: Klicke auf **Erweitert** und dann auf **Weiter zu [Name deiner App] (unsicher)**. Es ist deine eigene App, du kannst also gefahrlos fortfahren. Im persönlichen Modus und bei **Intern**-Apps erscheint dieser Bildschirm nicht.
 - Teste die Verbindung mit: „Finde die neueste E-Mail von [Name].“
 
 **Halte dein Client-Secret geheim. Gib es nur in Mammouth ein.**

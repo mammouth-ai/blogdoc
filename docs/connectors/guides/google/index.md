@@ -71,7 +71,7 @@ With a Google Workspace account used only within your organization, and a projec
 
 - Return to the connector setup and enter the Client ID and Client secret.
 - Click **Connect**, then authorize Gmail in the Google window.
-- If Google shows **Google hasn't verified this app**, click **Advanced**, then **Go to [your app name] (unsafe)**. This is expected for a personal app.
+- With a standard project set to **External**, Google shows **Google hasn't verified this app**: click **Advanced**, then **Go to [your app name] (unsafe)**. It is your own app, so this is safe. Personal mode and **Internal** apps skip this screen.
 - Test it with: “Find the latest email from [name].”
 
 **Keep your client secret private. Enter it only in Mammouth.**

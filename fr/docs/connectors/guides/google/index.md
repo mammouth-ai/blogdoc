@@ -71,7 +71,7 @@ Avec un compte Google Workspace utilisé seulement dans votre organisation, et u
 
 - Revenez à la configuration du connecteur et saisissez l'ID client et le secret client.
 - Cliquez sur **Connecter**, puis autorisez Gmail dans la fenêtre Google.
-- Si Google affiche **Google n'a pas validé cette application**, cliquez sur **Paramètres avancés**, puis sur **Accéder à [nom de votre application] (non sécurisé)**. C'est normal pour une application personnelle.
+- Avec un projet standard en **Externe**, Google affiche **Google n'a pas validé cette application** : cliquez sur **Paramètres avancés**, puis sur **Accéder à [nom de votre application] (non sécurisé)**. C'est votre propre application, vous pouvez continuer sans risque. Le mode personnel et les applications **Interne** n'affichent pas cet écran.
 - Testez avec : « Trouve le dernier e-mail de [nom]. »
 
 **Gardez votre secret client privé. Saisissez-le uniquement dans Mammouth.**

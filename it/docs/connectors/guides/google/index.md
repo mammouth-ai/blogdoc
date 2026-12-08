@@ -71,7 +71,7 @@ Con un account Google Workspace usato solo all'interno della tua organizzazione,
 
 - Torna alla configurazione del connettore e inserisci l'ID client e il Client secret.
 - Fai clic su **Connetti**, quindi autorizza Gmail nella finestra di Google.
-- Se Google mostra **Google non ha verificato questa app**, fai clic su **Avanzate**, quindi su **Vai a [nome della tua app] (non sicura)**. È normale per un'app personale.
+- Con un progetto standard impostato su **Esterno**, Google mostra **Google non ha verificato questa app**: fai clic su **Avanzate**, quindi su **Vai a [nome della tua app] (non sicura)**. È la tua app, quindi puoi continuare senza rischi. La modalità personale e le app **Interno** non mostrano questa schermata.
 - Prova con: «Trova l'ultima email di [nome]».
 
 **Mantieni privato il Client secret. Inseriscilo solo in Mammouth.**
