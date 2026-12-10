@@ -25,6 +25,7 @@
 
 - Kehre zum Formular für den OAuth-Client zurück und gib die Client-ID und das Client-Secret ein.
 - Klicke auf **Weiter** und autorisiere Gmail im Google-Fenster.
+- Wähle unter **Tool-Berechtigungen** für jedes Tool **Immer erlauben**, **Fragen** oder **Blockieren** und klicke dann auf **MCP hinzufügen**.
 - Teste die Verbindung mit: „Finde die neueste E-Mail von [Name].“
 
 **Halte dein Client-Secret geheim. Gib es nur in Mammouth ein.**

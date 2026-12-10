@@ -24,6 +24,7 @@ GitLab's MCP server supports OAuth 2.0 **dynamic client registration**, so Autom
 
 1. In Mammouth, click **Add a custom MCP server** and enter the server URL above.
 2. Click **Continue**. Mammouth registers itself with GitLab and opens the authorization window — sign in and approve access.
+3. On **Tool permissions**, choose **Always allow**, **Ask** or **Block** for each tool, then click **Add MCP**.
 
 ## API key
 

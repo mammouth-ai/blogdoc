@@ -70,7 +70,7 @@ Si ce fichier n'est pas publié ou ne désigne aucun serveur d'autorisation, Mam
 }
 ```
 
-Si Mammouth ne trouve aucun `registration_endpoint` — qu'aucun fichier de métadonnées n'ait été trouvé ou que celui trouvé n'en contienne pas — il affiche **Ce serveur nécessite en fait une configuration manuelle.** et vous demande un ID client et un secret. Voir **Connexion manuelle** ci-dessous. Vous n'avez pas besoin de recommencer.
+Si les métadonnées trouvées par Mammouth ne contiennent aucun `registration_endpoint`, il affiche **Ce serveur nécessite en fait une configuration manuelle.** et vous demande un ID client et un secret. Voir **Connexion manuelle** ci-dessous. Vous n'avez pas besoin de recommencer.
 
 Si la connexion automatique échoue, la fenêtre se ferme et les détails du connecteur s'ouvrent. Cliquez sur la flèche à côté de **Reconnecter** et choisissez **Utiliser une clé API** ou **Utiliser votre propre client OAuth**.
 

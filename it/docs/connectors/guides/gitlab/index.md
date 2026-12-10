@@ -24,6 +24,7 @@ Il server MCP di GitLab supporta la **registrazione dinamica OAuth 2.0**. Per qu
 
 1. In Mammouth, fai clic su **Aggiungi un server MCP personalizzato** e inserisci l'URL del server indicato sopra.
 2. Fai clic su **Continua**. Mammouth si registra su GitLab e apre la finestra di autorizzazione: accedi e approva l'accesso.
+3. In **Autorizzazioni degli strumenti**, scegli **Consenti sempre**, **Chiedi** o **Blocca** per ogni strumento, quindi fai clic su **Aggiungi MCP**.
 
 ## Chiave API
 

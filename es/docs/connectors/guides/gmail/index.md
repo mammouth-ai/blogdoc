@@ -25,6 +25,7 @@
 
 - Vuelve al formulario de cliente OAuth e introduce el ID de cliente y el secreto de cliente.
 - Haz clic en **Continuar** y autoriza Gmail en la ventana de Google.
+- En **Permisos de herramientas**, elige **Permitir siempre**, **Preguntar** o **Bloquear** para cada herramienta y haz clic en **Agregar MCP**.
 - Pruébalo con: «Busca el último correo de [nombre]».
 
 **Mantén privado el secreto de cliente. Introdúcelo solo en Mammouth.**

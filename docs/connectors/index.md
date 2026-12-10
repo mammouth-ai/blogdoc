@@ -70,7 +70,7 @@ If that file isn't published, or doesn't name an authorization server, Mammouth 
 }
 ```
 
-If Mammouth finds no `registration_endpoint` — whether no metadata file was found at all, or the one it found doesn't list one — it shows **This server actually requires manual configuration.** and asks you for a client ID and secret instead — see **Manual connection** below. You don't need to start over.
+If the metadata Mammouth finds lists no `registration_endpoint`, it shows **This server actually requires manual configuration.** and asks you for a client ID and secret instead — see **Manual connection** below. You don't need to start over.
 
 If the automatic connection fails, the window closes and the connector's details open. Click the arrow next to **Reconnect** and choose **Use an API key** or **Use your own OAuth client**.
 

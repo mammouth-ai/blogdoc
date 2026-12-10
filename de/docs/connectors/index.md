@@ -70,7 +70,7 @@ Wurde diese Datei nicht veröffentlicht oder enthält sie keinen Autorisierungss
 }
 ```
 
-Findet Mammouth keinen `registration_endpoint` – entweder weil keine Metadatendatei gefunden wurde oder weil die gefundene Datei keinen solchen Endpunkt aufführt –, zeigt Mammouth **Dieser Server erfordert tatsächlich eine manuelle Konfiguration.** an und fragt dich stattdessen nach einer Client-ID und einem Secret. Siehe **Manuelle Verbindung** weiter unten. Du musst nicht von vorn anfangen.
+Führen die von Mammouth gefundenen Metadaten keinen `registration_endpoint` auf, zeigt Mammouth **Dieser Server erfordert tatsächlich eine manuelle Konfiguration.** an und fragt dich stattdessen nach einer Client-ID und einem Secret. Siehe **Manuelle Verbindung** weiter unten. Du musst nicht von vorn anfangen.
 
 Schlägt die automatische Verbindung fehl, schließt sich das Fenster und die Details des Konnektors öffnen sich. Klicke auf den Pfeil neben **Erneut verbinden** und wähle **API-Schlüssel verwenden** oder **Eigenen OAuth-Client verwenden**.
 

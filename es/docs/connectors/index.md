@@ -70,7 +70,7 @@ Si el archivo no está publicado o no especifica ningún servidor de autorizaci�
 }
 ```
 
-Si Mammouth no encuentra ningún `registration_endpoint` —porque no se encontró ningún archivo de metadatos o porque el encontrado no lo incluye—, muestra **Este servidor requiere configuración manual.** y te pide un ID de cliente y un secreto. Consulta **Conexión manual** más abajo. No es necesario empezar de nuevo.
+Si los metadatos que encuentra Mammouth no incluyen ningún `registration_endpoint`, muestra **Este servidor requiere configuración manual.** y te pide un ID de cliente y un secreto. Consulta **Conexión manual** más abajo. No es necesario empezar de nuevo.
 
 Si la conexión automática falla, la ventana se cierra y se abren los detalles del conector. Haz clic en la flecha junto a **Volver a conectar** y elige **Usa una clave API** o **Usa tu propio cliente OAuth**.
 

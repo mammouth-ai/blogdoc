@@ -25,6 +25,7 @@
 
 - Revenez au formulaire du client OAuth et saisissez l'ID client et le secret client.
 - Cliquez sur **Continuer**, puis autorisez Gmail dans la fenêtre Google.
+- Dans **Autorisations des outils**, choisissez **Toujours autoriser**, **Demander** ou **Bloquer** pour chaque outil, puis cliquez sur **Ajouter un MCP**.
 - Testez avec : « Trouve le dernier e-mail de [nom]. »
 
 **Gardez votre secret client privé. Saisissez-le uniquement dans Mammouth.**

@@ -25,6 +25,7 @@
 
 - Return to the OAuth client form and enter the Client ID and Client secret.
 - Click **Continue**, then authorize Gmail in the Google window.
+- On **Tool permissions**, choose **Always allow**, **Ask** or **Block** for each tool, then click **Add MCP**.
 - Test it with: “Find the latest email from [name].”
 
 **Keep your client secret private. Enter it only in Mammouth.**

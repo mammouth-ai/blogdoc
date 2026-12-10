@@ -54,7 +54,7 @@ L'**Advanced Access** n'est nécessaire que si vous gérez des publicités pour 
 
 ### 3. Ajouter l'URI de redirection de Mammouth
 
-1. Dans Mammouth, cliquez sur **Ajouter un serveur MCP personnalisé**, saisissez l'URL de serveur ci-dessus et cliquez sur **Continuer**. Une fois les détails du connecteur ouverts, cliquez sur la flèche à côté de **Reconnecter** et choisissez **Utiliser votre propre client OAuth**.
+1. Dans Mammouth, cliquez sur **Ajouter un serveur MCP personnalisé**, saisissez un **Nom du serveur** (par exemple `Meta Ads`) et l'URL de serveur ci-dessus, puis cliquez sur **Continuer**. Une fois les détails du connecteur ouverts, cliquez sur la flèche à côté de **Reconnecter** et choisissez **Utiliser votre propre client OAuth**.
 2. Copiez l'**URI de redirection** affichée dans le formulaire. Gardez le formulaire ouvert.
 3. Dans votre application Meta, ouvrez **Facebook Login for Business** → **Settings**.
 4. Activez **Client OAuth login** et **Web OAuth login**.
@@ -85,7 +85,7 @@ Meta accepte aussi un jeton d'accès envoyé comme bearer token. C'est plus rapi
 1. Générez un jeton, au choix :
    - un **user access token** avec le [Graph API Explorer](https://developers.facebook.com/tools/explorer/), en incluant les permissions listées ci-dessus. Il expire au bout d'une heure environ, ou de 60 jours environ une fois échangé contre un jeton longue durée.
    - un **system user access token**, depuis votre portefeuille business ([guide de Meta](https://developers.facebook.com/docs/business-management-apis/system-users)). Seuls les system users avec le rôle **Employee** fonctionnent : les jetons de system users Admin sont refusés.
-2. Dans Mammouth, cliquez sur **Ajouter un serveur MCP personnalisé**, saisissez l'URL de serveur ci-dessus et cliquez sur **Continuer**. Une fois les détails du connecteur ouverts, cliquez sur la flèche à côté de **Reconnecter**, choisissez **Utiliser une clé API**, collez le jeton et cliquez sur **Enregistrer la clé**.
+2. Dans Mammouth, cliquez sur **Ajouter un serveur MCP personnalisé**, saisissez un **Nom du serveur** (par exemple `Meta Ads`) et l'URL de serveur ci-dessus, puis cliquez sur **Continuer**. Une fois les détails du connecteur ouverts, cliquez sur la flèche à côté de **Reconnecter**, choisissez **Utiliser une clé API**, collez le jeton et cliquez sur **Enregistrer la clé**.
 
 ---
 

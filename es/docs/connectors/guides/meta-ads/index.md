@@ -50,7 +50,7 @@ Mammouth solicita todos los permisos que Meta enumera para su servidor MCP. Si f
 
 ### 3. Añade la URI de redirección de Mammouth
 
-1. En Mammouth, haz clic en **Agregar un servidor MCP personalizado**, introduce la URL del servidor indicada y haz clic en **Continuar**. Cuando se abran los detalles del conector, haz clic en la flecha junto a **Volver a conectar** y elige **Usa tu propio cliente OAuth**.
+1. En Mammouth, haz clic en **Agregar un servidor MCP personalizado**, introduce un **Nombre del servidor** (por ejemplo `Meta Ads`) y la URL del servidor indicada, y haz clic en **Continuar**. Cuando se abran los detalles del conector, haz clic en la flecha junto a **Volver a conectar** y elige **Usa tu propio cliente OAuth**.
 2. Copia la **URI de redirección** que aparece en el formulario y déjalo abierto.
 3. En la aplicación Meta, abre **Facebook Login for Business** → **Settings**.
 4. Activa **Client OAuth login** y **Web OAuth login**.
@@ -77,7 +77,7 @@ Meta también acepta un token de acceso enviado como bearer token. Es más rápi
 1. Genera un token de una de estas formas:
    - Un **user access token** con [Graph API Explorer](https://developers.facebook.com/tools/explorer/), incluidos los permisos indicados anteriormente. Caduca en aproximadamente una hora o, si se intercambia por un token de larga duración, en unos 60 días.
    - Un **system user access token** desde tu portafolio comercial ([guía de Meta](https://developers.facebook.com/docs/business-management-apis/system-users)). Solo funcionan los usuarios del sistema con el rol **Employee**; se rechazan los tokens de usuarios del sistema con el rol Admin.
-2. En Mammouth, haz clic en **Agregar un servidor MCP personalizado**, introduce la URL indicada y haz clic en **Continuar**. Cuando se abran los detalles del conector, haz clic en la flecha junto a **Volver a conectar**, elige **Usa una clave API**, pega el token y haz clic en **Guardar la clave**.
+2. En Mammouth, haz clic en **Agregar un servidor MCP personalizado**, introduce un **Nombre del servidor** (por ejemplo `Meta Ads`) y la URL del servidor indicada, y haz clic en **Continuar**. Cuando se abran los detalles del conector, haz clic en la flecha junto a **Volver a conectar**, elige **Usa una clave API**, pega el token y haz clic en **Guardar la clave**.
 
 ---
 

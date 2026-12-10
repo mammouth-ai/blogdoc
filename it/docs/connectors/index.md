@@ -70,7 +70,7 @@ Se il file non è pubblicato o non specifica un server di autorizzazione, Mammou
 }
 ```
 
-Se Mammouth non trova un `registration_endpoint` — perché non è stato trovato alcun file di metadati o perché quello trovato non contiene tale endpoint — mostra **Questo server richiede effettivamente una configurazione manuale.** e ti chiede un ID client e un secret. Consulta la sezione **Connessione manuale** qui sotto. Non dovrai ricominciare da capo.
+Se i metadati trovati da Mammouth non contengono alcun `registration_endpoint`, mostra **Questo server richiede effettivamente una configurazione manuale.** e ti chiede un ID client e un secret. Consulta la sezione **Connessione manuale** qui sotto. Non dovrai ricominciare da capo.
 
 Se la connessione automatica non riesce, la finestra si chiude e si aprono i dettagli del connettore. Fai clic sulla freccia accanto a **Riconnetti** e scegli **Usa una chiave API** oppure **Usa il tuo client OAuth**.
 

@@ -24,6 +24,7 @@ Der MCP-Server von GitLab unterstützt die **dynamische Clientregistrierung** vo
 
 1. Klicke in Mammouth auf **Benutzerdefinierten MCP-Server hinzufügen** und gib die Server-URL oben ein.
 2. Klicke auf **Weiter**. Mammouth registriert sich bei GitLab und öffnet das Autorisierungsfenster – melde dich an und genehmige den Zugriff.
+3. Wähle unter **Tool-Berechtigungen** für jedes Tool **Immer erlauben**, **Fragen** oder **Blockieren** und klicke dann auf **MCP hinzufügen**.
 
 ## API-Schlüssel
 

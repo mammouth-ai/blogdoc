@@ -54,7 +54,7 @@ Mammouth requests every permission Meta lists for its MCP server, so a missing o
 
 ### 3. Add Mammouth's redirect URI
 
-1. In Mammouth, click **Add a custom MCP server**, enter the server URL above and click **Continue**. Once the connector's details open, click the arrow next to **Reconnect** and choose **Use your own OAuth client**.
+1. In Mammouth, click **Add a custom MCP server**, enter a **Server name** (for example `Meta Ads`) and the server URL above, then click **Continue**. Once the connector's details open, click the arrow next to **Reconnect** and choose **Use your own OAuth client**.
 2. Copy the **Redirect URI** shown in the form. Keep the form open.
 3. In your Meta app, open **Facebook Login for Business** → **Settings**.
 4. Turn on **Client OAuth login** and **Web OAuth login**.
@@ -85,7 +85,7 @@ Meta also accepts an access token sent as a bearer token. It's quicker to set up
 1. Generate a token, either:
    - a **user access token** with the [Graph API Explorer](https://developers.facebook.com/tools/explorer/), including the permissions listed above. It expires after about an hour, or about 60 days once exchanged for a long-lived token.
    - a **system user access token**, from your business portfolio ([Meta's guide](https://developers.facebook.com/docs/business-management-apis/system-users)). Only system users with the **Employee** role work: tokens from Admin system users are refused.
-2. In Mammouth, click **Add a custom MCP server**, enter the server URL above and click **Continue**. Once the connector's details open, click the arrow next to **Reconnect**, choose **Use an API key**, paste the token and click **Save the key**.
+2. In Mammouth, click **Add a custom MCP server**, enter a **Server name** (for example `Meta Ads`) and the server URL above, then click **Continue**. Once the connector's details open, click the arrow next to **Reconnect**, choose **Use an API key**, paste the token and click **Save the key**.
 
 ---
 
