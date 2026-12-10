@@ -3,9 +3,9 @@
 ## 1. Añadir el conector
 
 - Abre los **ajustes de conectores** en Mammouth.
-- Haz clic en **Añadir MCP personalizado**, marca la casilla de confianza y continúa.
-- Introduce **Gmail** como nombre y `https://gmailmcp.googleapis.com/mcp/v1` como URL del servidor.
-- Selecciona **Conexión manual (ID de cliente y secreto)**.
+- Haz clic en **Agregar un servidor MCP personalizado**.
+- Introduce **Gmail** como nombre y `https://gmailmcp.googleapis.com/mcp/v1` como URL del servidor, y haz clic en **Continuar**.
+- Mammouth muestra **Este servidor requiere configuración manual.** y abre el formulario de cliente OAuth. Déjalo abierto.
 
 ## 2. Configurar Google Cloud
 
@@ -23,8 +23,9 @@
 
 ## 4. Conectar en Mammouth
 
-- Vuelve a la configuración del conector e introduce el ID de cliente y el secreto de cliente.
-- Haz clic en **Conectar** y autoriza Gmail en la ventana de Google.
+- Vuelve al formulario de cliente OAuth e introduce el ID de cliente y el secreto de cliente.
+- Haz clic en **Continuar** y autoriza Gmail en la ventana de Google.
+- En **Permisos de herramientas**, elige **Permitir siempre**, **Preguntar** o **Bloquear** para cada herramienta y haz clic en **Agregar MCP**.
 - Pruébalo con: «Busca el último correo de [nombre]».
 
 **Mantén privado el secreto de cliente. Introdúcelo solo en Mammouth.**

@@ -16,7 +16,7 @@ Use `https://mcp.facebook.com/ads`, exactly as written: don't add `/mcp` at the 
 
 ## Automatic connection (OAuth)
 
-Not available. Meta only accepts automatic registration from the MCP clients it has approved one by one (Claude, ChatGPT, Cursor, Codex…), and Mammouth isn't on that list yet. If you try it, the connection fails with `Dynamic registration is not available for this client`. Use **Manual connection** below instead.
+Not available. Meta only accepts automatic registration from the MCP clients it has approved one by one (Claude, ChatGPT, Cursor, Codex…), and Mammouth isn't on that list yet. When you add the connector, the automatic connection fails with `No OAuth endpoint was found at this address` and the connector's details open. Use **Manual connection** below instead.
 
 ## Manual connection (client ID) — recommended
 
@@ -54,7 +54,7 @@ Mammouth requests every permission Meta lists for its MCP server, so a missing o
 
 ### 3. Add Mammouth's redirect URI
 
-1. In Mammouth, add a custom MCP connector with the server URL above and choose **Manual connection**.
+1. In Mammouth, click **Add a custom MCP server**, enter a **Server name** (for example `Meta Ads`) and the server URL above, then click **Continue**. Once the connector's details open, click the arrow next to **Reconnect** and choose **Use your own OAuth client**.
 2. Copy the **Redirect URI** shown in the form. Keep the form open.
 3. In your Meta app, open **Facebook Login for Business** → **Settings**.
 4. Turn on **Client OAuth login** and **Web OAuth login**.
@@ -65,8 +65,8 @@ Mammouth requests every permission Meta lists for its MCP server, so a missing o
 ### 4. Connect in Mammouth
 
 1. In your Meta app, open **App settings** → **Basic** and copy the **App ID**.
-2. Back in Mammouth's Manual connection form, paste it as the **Client ID** and **leave Client secret blank**.
-3. Click **Connect**, sign in with Facebook, accept every requested permission and select the ad accounts Mammouth may use.
+2. Back in Mammouth's OAuth client form, paste it as the **Client ID** and **leave Client secret blank**.
+3. Click **Continue**, sign in with Facebook, accept every requested permission and select the ad accounts Mammouth may use.
 
 <!-- screenshot: Mammouth manual connection form -->
 
@@ -85,7 +85,7 @@ Meta also accepts an access token sent as a bearer token. It's quicker to set up
 1. Generate a token, either:
    - a **user access token** with the [Graph API Explorer](https://developers.facebook.com/tools/explorer/), including the permissions listed above. It expires after about an hour, or about 60 days once exchanged for a long-lived token.
    - a **system user access token**, from your business portfolio ([Meta's guide](https://developers.facebook.com/docs/business-management-apis/system-users)). Only system users with the **Employee** role work: tokens from Admin system users are refused.
-2. In Mammouth, add a custom MCP connector with the server URL above, choose **API key**, and paste the token.
+2. In Mammouth, click **Add a custom MCP server**, enter a **Server name** (for example `Meta Ads`) and the server URL above, then click **Continue**. Once the connector's details open, click the arrow next to **Reconnect**, choose **Use an API key**, paste the token and click **Save the key**.
 
 ---
 
@@ -93,9 +93,9 @@ Meta also accepts an access token sent as a bearer token. It's quicker to set up
 
 | Message | Fix |
 | --- | --- |
-| `Dynamic registration is not available for this client` | You chose Automatic connection. Use **Manual connection**. |
+| `No OAuth endpoint was found at this address` | Meta refuses the automatic connection. Use **Manual connection** or an **API key**. |
 | `MCP server not found for path: /ads/mcp` | Remove `/mcp` from the server URL. |
-| Facebook says the redirect URI isn't allowed | The redirect URI in **Valid OAuth Redirect URIs** doesn't match Mammouth's exactly. Copy it again from the Manual connection form. |
+| Facebook says the redirect URI isn't allowed | The redirect URI in **Valid OAuth Redirect URIs** doesn't match Mammouth's exactly. Copy it again from the OAuth client form. |
 | Facebook says some permissions or scopes are invalid | A permission is missing from your app. See [step 2](#permissions). |
 | `This server does not support the submitted client authentication method` | Leave **Client secret** blank. |
 | `Error POSTing to endpoint` (often with a 502) | The connection worked, but Meta refuses the requests: `ads_mcp_management` is usually missing. Add the ads MCP use case (step 1), then disconnect and reconnect the connector in Mammouth so the new permission is granted. |

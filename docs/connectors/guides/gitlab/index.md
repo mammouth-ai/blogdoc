@@ -22,13 +22,13 @@ Use `https://<your-gitlab-instance>/api/v4/mcp` on Self-Managed or Dedicated, or
 
 GitLab's MCP server supports OAuth 2.0 **dynamic client registration**, so Automatic connection works with nothing to configure on the GitLab side.
 
-1. In Mammouth, add a custom MCP connector with the server URL above.
-2. Choose **Automatic connection**.
-3. Click **Connect**. Mammouth registers itself with GitLab and opens the authorization window — sign in and approve access.
+1. In Mammouth, click **Add a custom MCP server** and enter the server URL above.
+2. Click **Continue**. Mammouth registers itself with GitLab and opens the authorization window — sign in and approve access.
+3. On **Tool permissions**, choose **Always allow**, **Ask** or **Block** for each tool, then click **Add MCP**.
 
 ## API key
 
-GitLab's MCP server only supports OAuth today — it does not accept a static API key or personal access token as a bearer credential ([GitLab is tracking PAT support as a feature request](https://gitlab.com/gitlab-org/gitlab/-/issues/586184), not yet shipped). Use **Automatic connection** or **Manual connection** instead.
+GitLab's MCP server only supports OAuth today — it does not accept a static API key or personal access token as a bearer credential ([GitLab is tracking PAT support as a feature request](https://gitlab.com/gitlab-org/gitlab/-/issues/586184), not yet shipped). Use the automatic connection or a manual connection instead.
 
 ## Manual connection (client ID and secret)
 
@@ -40,11 +40,11 @@ Use this if dynamic client registration is disabled on your GitLab instance, or 
    - **User level**: your avatar → **Edit profile** → **Access** → **Applications** → **Add new application**
    - **Group level**: the group's **Settings** → **Applications**
    - **Instance level** (Self-Managed admins): **Admin Area** → **Applications** → **New application**
-2. Set **Redirect URI** to the one shown in Mammouth's Manual connection form.
+2. Set **Redirect URI** to the one shown in Mammouth's OAuth client form (step 6).
 3. Under **Scopes**, select **mcp**.
 4. Clear the **Confidential** checkbox — Mammouth's manual connection sends no client secret, so the application must be registered as a public client.
 5. Save the application and copy its **Application ID**.
-6. In Mammouth, choose **Manual connection**, paste that ID as the **Client ID**, and leave **Client secret** blank.
+6. In Mammouth, open the connector's details, click the arrow next to **Reconnect** and choose **Use your own OAuth client**. Paste that ID as the **Client ID**, leave **Client secret** blank, and click **Continue**.
 
 ::: warning
 A single shared OAuth application can't serve MCP clients that use different redirect URIs. If Mammouth's redirect URI ever changes, you'll need to update the application in GitLab.

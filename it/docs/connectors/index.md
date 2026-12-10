@@ -29,13 +29,12 @@ Chiedi al nostro [Assistente MCP](https://mammouth.ai/app/assistants/join/b7e4fe
 
 Per configurare un MCP personalizzato:
 
-1. Seleziona **Aggiungi MCP personalizzato** dalla **pagina dei connettori**: [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
-2. Attiva **Comprendo e mi fido di questo server.**, quindi fai clic su **Continua**
-3. Assegna un nome al connettore e inserisci l'URL del server MCP
-4. Se il server richiede l'autenticazione, scegli un metodo: **Connessione automatica** (OAuth, consigliata), **Chiave API** oppure **Connessione manuale (ID client e secret)** — vedi sotto
-5. Una volta convalidata la connessione, il connettore sarà disponibile nelle tue chat.
+1. Fai clic su **Aggiungi un server MCP personalizzato** nella **pagina dei connettori**: [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
+2. Inserisci un **Nome del server** e l'**URL server**, quindi fai clic su **Continua**. Non viene ancora eseguito nulla: Mammouth chiede soltanto al server quali strumenti espone.
+3. Se il server richiede l'autenticazione, Mammouth sceglie la schermata in base alla sua risposta: una finestra di accesso per **OAuth**, un campo **Chiave API** oppure un modulo **Client OAuth** — vedi sotto
+4. In **Autorizzazioni degli strumenti**, scegli **Consenti sempre**, **Chiedi** o **Blocca** per ogni strumento, quindi fai clic su **Aggiungi MCP**. Il connettore è disponibile nelle tue chat.
 
-::: info Trovare l'URL (passaggio 3)
+::: info Trovare l'URL (passaggio 2)
 Consulta la documentazione MCP ufficiale dello strumento o del servizio che vuoi collegare. Ad esempio, cerca «MCP» insieme al nome dello strumento e copia l'URL indicato nella documentazione. Di solito è riportato esplicitamente, ad esempio `https://mcp.stripe.com` o `https://mapstools.googleapis.com/mcp`.
 :::
 
@@ -49,11 +48,11 @@ Mammouth utilizza esclusivamente il trasporto **Streamable HTTP** e chiama prima
 
 Quando aggiungi il connettore, Mammouth chiama `tools/list` una volta. Se il server risponde, il connettore è pronto.
 
-Se il server risponde con 401 o 403 e non fornisci una chiave API, il connettore viene creato in attesa di autorizzazione: scegli qui sotto come completarla.
+Se il server risponde con 401 o 403, il connettore viene creato e Mammouth cerca prima OAuth, poi, se non lo trova, chiede una chiave API. Fai clic su **Più tardi** per completare la connessione in un altro momento: il connettore resta nel tuo elenco e i suoi dettagli propongono **Connetti**.
 
 ### Connessione automatica (consigliata)
 
-La **connessione automatica** funziona con la maggior parte dei server OAuth e non richiede configurazioni da parte tua. Quando fai clic su **Connetti**, Mammouth individua i tuoi endpoint OAuth e si registra automaticamente come client.
+La **connessione automatica** funziona con la maggior parte dei server OAuth e non richiede configurazioni da parte tua. Dopo **Continua**, Mammouth individua i tuoi endpoint OAuth, si registra automaticamente come client e apre una finestra di accesso.
 
 Il server deve essere raggiungibile tramite HTTPS, supportare la **registrazione dinamica dei client** ([RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591)) e consentire di reindirizzare l'utente all'URI visualizzato da Mammouth (`https://mammouth.ai/api/mcp/oauth/callback`).
 
@@ -71,19 +70,25 @@ Se il file non è pubblicato o non specifica un server di autorizzazione, Mammou
 }
 ```
 
-Se Mammouth non trova un `registration_endpoint` — perché non è stato trovato alcun file di metadati o perché quello trovato non contiene tale endpoint — ti verranno richiesti un ID client e un secret. Consulta la sezione **Connessione manuale** qui sotto. Non dovrai ricominciare da capo.
+Se i metadati trovati da Mammouth non contengono alcun `registration_endpoint`, mostra **Questo server richiede effettivamente una configurazione manuale.** e ti chiede un ID client e un secret. Consulta la sezione **Connessione manuale** qui sotto. Non dovrai ricominciare da capo.
+
+Se la connessione automatica non riesce, la finestra si chiude e si aprono i dettagli del connettore. Fai clic sulla freccia accanto a **Riconnetti** e scegli **Usa una chiave API** oppure **Usa il tuo client OAuth**.
 
 ### Chiave API
 
-Se il server autentica le richieste con una chiave statica, seleziona **Chiave API** e inseriscila. Mammouth la invia al server a ogni richiesta come token Bearer (`Authorization: Bearer <key>`). Un server a cui viene fornita una chiave API deve essere raggiungibile tramite HTTPS.
+Se il server autentica le richieste con una chiave statica, Mammouth te la chiede dopo **Continua**: incollala in **Chiave API** e fai clic su **Salva la chiave**. Se il server annuncia OAuth ma accetta anche una chiave, scegli **Usa una chiave API** dalla freccia accanto a **Riconnetti** nei dettagli del connettore. Mammouth la invia al server a ogni richiesta come token Bearer (`Authorization: Bearer <key>`). Un server a cui viene fornita una chiave API deve essere raggiungibile tramite HTTPS.
 
-Puoi modificare la chiave in qualsiasi momento nelle impostazioni del connettore, anche dopo averlo scollegato.
+Per sostituire la chiave, scollega il connettore: i suoi dettagli ti chiederanno una nuova chiave.
 
 ### Connessione manuale (ID client e secret)
 
-La **connessione manuale** è pensata per i server che non supportano la registrazione dinamica dei client. Registra Mammouth nella console per sviluppatori del server, quindi seleziona **Connessione manuale (ID client e secret)** e inserisci il **Client ID** e, se richiesto dal server, il **Client Secret** (lascia il campo vuoto per un client pubblico). Usa l'URI di reindirizzamento mostrato nel modulo quando registri Mammouth sul server.
+La **connessione manuale** è pensata per i server che non supportano la registrazione dinamica dei client. Mammouth apre da solo il modulo del client OAuth quando il server ne richiede uno. Altrimenti, scegli **Usa il tuo client OAuth** dalla freccia accanto a **Riconnetti** nei dettagli del connettore. Registra Mammouth nella console per sviluppatori del server con l'**URI di reindirizzamento** mostrato nel modulo, poi inserisci l'**ID client** e, se richiesto dal server, il **Segreto client** (lascia il campo vuoto per un client pubblico) e fai clic su **Continua**.
 
-Puoi modificare in qualsiasi momento l'ID e il secret di un client registrato manualmente nelle impostazioni del connettore, anche dopo averlo scollegato.
+Per modificare in seguito l'ID o il secret del client, disconnetti il connettore (disattiva **Attivo nelle chat**, poi **Disconnetti**), poi apri **Gestisci connessione** › **Client OAuth** › **Modifica**. **Riconnetti** riutilizza il client salvato. Se mantieni lo stesso ID client, lascia vuoto il secret per mantenere quello salvato.
+
+### Rimuovere un connettore personalizzato
+
+Nei dettagli del connettore, disattiva **Attivo nelle chat** in **Gestisci connessione**. Un connettore che non richiede l'accesso mostra quindi **Elimina**: fai clic su di esso, poi su **Conferma eliminazione**. Un connettore a cui hai effettuato l'accesso mostra invece **Disconnetti**: una volta disconnesso, fai clic su **Elimina invece il connettore** sotto il relativo avviso, poi su **Conferma eliminazione**.
 
 ### Se la connessione viene rifiutata
 
@@ -104,8 +109,9 @@ Quando aggiungi il connettore:
 | Could not connect to this MCP server. Check the URL and try again. | Messaggio predefinito per qualsiasi altro caso, ad esempio un URL senza schema (`example.com/mcp`) |
 | This server refused the API key. | Mammouth ha verificato la chiave sul server, che l'ha rifiutata |
 | Could not save these credentials. | L'ID client o il secret inviato è stato rifiutato |
+| No OAuth endpoint was found at this address. If this server takes an API key or an OAuth client you registered on it, use that instead. | Il server richiede l'autenticazione ma non pubblica metadati OAuth: usa **Usa una chiave API** oppure **Usa il tuo client OAuth** |
 
-Quando fai clic su **Connetti**, Mammouth apre una finestra sul server di autorizzazione. Se i requisiti indicati sopra non sono soddisfatti, il flusso non si completa; quando chiudi la finestra, Mammouth segnala **Connection cancelled**. Verifica i requisiti uno per uno.
+Quando ti colleghi con OAuth, Mammouth apre una finestra sul server di autorizzazione. Se i requisiti indicati sopra non sono soddisfatti, il flusso non si completa; quando chiudi la finestra, Mammouth segnala **Connection cancelled**. Verifica i requisiti uno per uno.
 
 ---
 
@@ -134,6 +140,7 @@ Altre guide saranno disponibili in seguito.
 - I connettori accedono ai dati solo quando poni esplicitamente una domanda che li richiede.
 - Puoi scollegare un connettore in qualsiasi momento dalle impostazioni del tuo account.
 - Per i team, il **proprietario principale** può configurare e distribuire i connettori a tutti i membri dalla pagina **Autorizzazioni**. Consulta [Team e aziende](../teams/).
+- Un connettore del team si aggiunge con **Aggiungi connettore del team** nella pagina **Autorizzazioni**. Se il server usa una chiave, fai clic su **Questo server usa una chiave API** prima di **Continua**: un connettore del team accetta la chiave solo al momento della creazione.
 
 ---
 

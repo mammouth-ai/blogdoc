@@ -29,13 +29,12 @@ Ask our [MCP Assistant](https://mammouth.ai/app/assistants/join/b7e4fe25-aa1e-4f
 
 To configure a custom MCP:
 
-1. Select **Add a custom MCP** from the **connectors page**: [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
-2. Check **I understand and trust this server.** then click **Continue**
-3. Name your connector and enter your MCP server URL
-4. If your server needs authentication, choose how it authenticates: **Automatic connection** (OAuth, recommended), **API key**, or **Manual connection (client ID and secret)** — see below
-5. Once the connection is validated, your connector is available in your chats.
+1. Click **Add a custom MCP server** on the **connectors page**: [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
+2. Enter a **Server name** and your **Server URL**, then click **Continue**. Nothing runs yet: Mammouth only asks your server which tools it exposes.
+3. If your server needs authentication, Mammouth picks the screen from its answer: a sign-in window for **OAuth**, an **API key** field, or an **OAuth client** form — see below
+4. On **Tool permissions**, choose **Always allow**, **Ask** or **Block** for each tool, then click **Add MCP**. Your connector is available in your chats.
 
-::: info Finding the URL (step 3)
+::: info Finding the URL (step 2)
 Check the official MCP documentation for the tool or service you want to connect. For example, search for “MCP” followed by the tool's name, then copy the URL listed in its documentation. It is usually provided explicitly, for example `https://mcp.stripe.com` or `https://mapstools.googleapis.com/mcp`.
 :::
 
@@ -49,11 +48,11 @@ Mammouth uses the **Streamable HTTP** transport only and calls `initialize` then
 
 When you add it, Mammouth calls `tools/list` once. If your server answers, the connector is ready.
 
-If your server answers 401 or 403 and you don't provide an API key, the connector is created pending authorization: pick how to complete it below.
+If your server answers 401 or 403, the connector is created and Mammouth looks for OAuth first, then asks for an API key if it finds none. Click **Later** to finish the connection another time: the connector stays in your list and its details offer **Connect**.
 
 ### Automatic connection (recommended)
 
-**Automatic connection** covers most OAuth servers and needs no setup on your end. When you click **Connect**, Mammouth discovers your OAuth endpoints and registers itself as a client on the fly.
+**Automatic connection** covers most OAuth servers and needs no setup on your end. After **Continue**, Mammouth discovers your OAuth endpoints, registers itself as a client on the fly and opens a sign-in window.
 
 Your server must be served over HTTPS, accept **dynamic client registration** ([RFC 7591](https://datatracker.ietf.org/doc/html/rfc7591)) and accept the user being sent back to the redirect URI Mammouth shows you (`https://mammouth.ai/api/mcp/oauth/callback`).
 
@@ -71,19 +70,25 @@ If that file isn't published, or doesn't name an authorization server, Mammouth 
 }
 ```
 
-If Mammouth finds no `registration_endpoint` — whether no metadata file was found at all, or the one it found doesn't list one — it asks you for a client ID and secret instead — see **Manual connection** below. You don't need to start over.
+If the metadata Mammouth finds lists no `registration_endpoint`, it shows **This server actually requires manual configuration.** and asks you for a client ID and secret instead — see **Manual connection** below. You don't need to start over.
+
+If the automatic connection fails, the window closes and the connector's details open. Click the arrow next to **Reconnect** and choose **Use an API key** or **Use your own OAuth client**.
 
 ### API key
 
-If your server authenticates requests with a static key, choose **API key** and paste it in. Mammouth sends it as a bearer token (`Authorization: Bearer <key>`) on every request to your server. A server given an API key must be served over HTTPS.
+If your server authenticates requests with a static key, Mammouth asks for it after **Continue**: paste it in **API key** and click **Save the key**. If your server announces OAuth but also accepts a key, choose **Use an API key** from the arrow next to **Reconnect** in the connector's details. Mammouth sends it as a bearer token (`Authorization: Bearer <key>`) on every request to your server. A server given an API key must be served over HTTPS.
 
-You can change the key at any time from the connector's settings, including after disconnecting it.
+To replace the key, disconnect the connector: its details then ask for a new key.
 
 ### Manual connection (client ID and secret)
 
-**Manual connection** is for servers that don't support dynamic client registration. Register Mammouth yourself on your server's developer console, then choose **Manual connection (client ID and secret)** and enter the **Client ID** and, if your server requires one, the **Client secret** (leave it blank for a public client). Use the same redirect URI shown in the form when registering Mammouth on your server.
+**Manual connection** is for servers that don't support dynamic client registration. Mammouth opens the OAuth client form on its own when your server asks for one. Otherwise, choose **Use your own OAuth client** from the arrow next to **Reconnect** in the connector's details. Register Mammouth yourself on your server's developer console with the **Redirect URI** shown in the form, then enter the **Client ID** and, if your server requires one, the **Client secret** (leave it blank for a public client), and click **Continue**.
 
-You can edit a manually-registered client's ID and secret at any time from the connector's settings, including after disconnecting it.
+To change the client ID or secret later, disconnect the connector (turn off **Active in chats**, then **Disconnect**), then open **Manage connection** › **OAuth client** › **Edit**. **Reconnect** reuses the saved client. If you keep the same client ID, leave the secret empty to keep the saved one.
+
+### Removing a custom connector
+
+In the connector's details, turn off **Active in chats** under **Manage connection**. A connector that needs no sign-in then shows **Delete**: click it, then **Confirm delete**. A connector you signed in to shows **Disconnect** instead: once it is disconnected, click **Delete connector instead** under its notice, then **Confirm delete**.
 
 ### If the connection is refused
 
@@ -104,8 +109,9 @@ When you add the connector:
 | Could not connect to this MCP server. Check the URL and try again. | Default message for any other case, such as a URL with no scheme (`example.com/mcp`) |
 | This server refused the API key. | Mammouth tested the key against your server and it was rejected |
 | Could not save these credentials. | The client ID or client secret you submitted was rejected |
+| No OAuth endpoint was found at this address. If this server takes an API key or an OAuth client you registered on it, use that instead. | Your server asks for authentication but publishes no OAuth metadata: use **Use an API key** or **Use your own OAuth client** |
 
-When you click **Connect**, Mammouth opens a window to your authorization server. If the requirements above are not met, that window never completes and Mammouth reports **Connection cancelled** once you close it. Go back through the requirements one by one.
+When you connect with OAuth, Mammouth opens a window to your authorization server. If the requirements above are not met, that window never completes and Mammouth reports **Connection cancelled** once you close it. Go back through the requirements one by one.
 
 ---
 
@@ -134,6 +140,7 @@ More guides are coming.
 - Connectors only access data when you explicitly ask a question that requires it.
 - You can disconnect a connector at any time from your account settings.
 - For Teams: the **main owner** can configure and deploy connectors for all team members via the **Permissions** page. See [Teams & Business](../teams/).
+- A team connector is added with **Add team connector** on the **Permissions** page. If its server takes a key, click **This server uses an API key** before **Continue**: a team connector only takes its key when it is created.
 
 ---
 
