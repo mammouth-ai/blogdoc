@@ -33,7 +33,7 @@ Jedes andere Google-Konto erhält mit diesem Client den Fehler `client_user_mism
 
 ### Standardprojekt
 
-- Öffne die [Google Cloud Console](https://console.cloud.google.com/) und erstelle ein neues Projekt für Mammouth. Verwende kein bestehendes Projekt: Die Veröffentlichung in Abschnitt 3 gilt für alle seine OAuth-Clients.
+- Öffne die [Google Cloud Console](https://console.cloud.google.com/) und erstelle ein neues Projekt für Mammouth. Wähle es danach in der Projektauswahl oben in der Konsole aus. Verwende kein bestehendes Projekt: Die Veröffentlichung in Abschnitt 3 gilt für alle seine OAuth-Clients.
 - Aktiviere unter **APIs & Dienste** die **Gmail API** und die **Gmail MCP API** (`gmailmcp.googleapis.com`).
 
 ## 3. Zustimmungsbildschirm konfigurieren
