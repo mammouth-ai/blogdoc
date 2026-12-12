@@ -10,12 +10,26 @@ Mammouth bietet 4 vorgefertigte Konnektoren, die du mit einem Klick in [deinen K
 
 | Konnektor | Funktion |
 |---|---|
-| **Microsoft 365** | Outlook-E-Mails, OneDrive-Dateien und mehr durchsuchen und lesen |
+| **[Microsoft 365](#microsoft-365)** | Outlook-E-Mails, Kalender, Kontakte und OneDrive-Dateien durchsuchen, lesen und bearbeiten, mit einem Geschäfts-, Schul- oder Unikonto auch SharePoint und Teams |
 | **GitHub** | Repositories durchsuchen, Issues lesen sowie Code und Pull Requests ansehen |
 | **Notion** | Notion-Seiten und -Datenbanken durchsuchen und lesen |
 | **Atlassian** | Confluence-Seiten und Jira-Issues durchsuchen und lesen |
 
-Eine Konfiguration ist nicht nötig: Melde dich einfach mit deinem Konto an und schon ist der Konnektor einsatzbereit.
+Eine Konfiguration ist nicht nötig: Melde dich einfach mit deinem Konto an und schon ist der Konnektor einsatzbereit. Ein Geschäfts-, Schul- oder Unikonto von Microsoft 365 braucht vorher noch die [Zustimmung eines Administrators](#microsoft-365).
+
+### Microsoft 365 {#microsoft-365}
+
+Wenn du Microsoft 365 verbindest, wähle die Art des Kontos, mit dem du dich anmeldest:
+
+| Konto | Was Mammouth nutzen kann |
+|---|---|
+| **Geschäfts-, Schul- oder Unikonto** | Outlook-E-Mails, Kalender, Kontakte, OneDrive, SharePoint und Teams |
+| **Persönliches Konto** (Outlook.com, Hotmail, Live) | Outlook-E-Mails, Kalender, Kontakte und OneDrive |
+
+- **Freigabe durch einen Administrator (Geschäfts-, Schul- oder Unikonten):** Ein Administrator deiner Microsoft-365-Organisation muss Mammouth einmal für alle freigeben, bevor sich jemand verbinden kann. Mammouth bietet dir eine Schaltfläche, um den Freigabelink zu kopieren und ihm zu schicken, vor der Verbindung und erneut, falls Microsoft die Verbindung blockiert.
+- **Aktionen, die deine Daten ändern** (E-Mail senden, Termin erstellen, Datei hochladen, in Teams posten …), musst du standardmäßig jedes Mal bestätigen. Du kannst das in den Konnektoreinstellungen für jede Aktion ändern.
+- **Vor SharePoint, Teams und den Aktionen verbunden?** Trenne den Konnektor und verbinde ihn erneut (für SharePoint und Teams mit einem Geschäfts-, Schul- oder Unikonto).
+- **Transkripte von Teams-Besprechungen** gibt es nur, wenn ein Teams-Administrator die Transkription aktiviert hat und die Besprechung transkribiert wurde.
 
 ---
 
@@ -112,6 +126,7 @@ Wenn du auf **Verbinden** klickst, öffnet Mammouth ein Fenster zu deinem Autori
 ## 💡 Beispiele für Anwendungsfälle
 
 - **„Finde die letzte E-Mail von Alice zum Q3-Bericht“** – der Microsoft-365-Konnektor durchsucht deinen Posteingang
+- **„Entwirf eine Antwort auf Alices letzte E-Mail, aber sende sie nicht“** – der Microsoft-365-Konnektor erstellt den Entwurf, nach deiner Bestätigung
 - **„Fasse die offenen Issues im Frontend-Repository zusammen“** – der GitHub-Konnektor ruft die Issue-Daten ab
 - **„Was steht in unserer Produkt-Roadmap zur nächsten Veröffentlichung?“** – der Notion-Konnektor durchsucht deinen Arbeitsbereich
 - **„Wie ist der Status von Ticket PROJ-1234?“** – der Atlassian-Konnektor ruft das Jira-Issue ab

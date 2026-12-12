@@ -10,12 +10,26 @@ Mammouth ofrece 4 conectores preconfigurados que puedes activar con un solo clic
 
 | Conector | Función |
 |---|---|
-| **Microsoft 365** | Buscar y leer tus correos de Outlook, archivos de OneDrive y más. |
+| **[Microsoft 365](#microsoft-365)** | Buscar, leer y actuar sobre tus correos de Outlook, calendario, contactos y archivos de OneDrive, además de SharePoint y Teams con una cuenta profesional o educativa. |
 | **GitHub** | Buscar repositorios, leer incidencias y explorar código y pull requests. |
 | **Notion** | Buscar y leer tus páginas y bases de datos de Notion. |
 | **Atlassian** | Buscar y leer tus páginas de Confluence e incidencias de Jira. |
 
-No se necesita configuración: basta con iniciar sesión en tu cuenta y el conector estará listo.
+No se necesita configuración: basta con iniciar sesión en tu cuenta y el conector estará listo. Una cuenta profesional o educativa de Microsoft 365 necesita además antes [la aprobación de un administrador](#microsoft-365).
+
+### Microsoft 365 {#microsoft-365}
+
+Al conectar Microsoft 365, elige el tipo de cuenta con el que inicias sesión:
+
+| Cuenta | Lo que Mammouth puede usar |
+|---|---|
+| **Cuenta profesional o educativa** | Correo de Outlook, calendario, contactos, OneDrive, SharePoint y Teams |
+| **Cuenta personal** (Outlook.com, Hotmail, Live) | Correo de Outlook, calendario, contactos y OneDrive |
+
+- **Aprobación de un administrador (cuentas profesionales o educativas):** un administrador de tu organización de Microsoft 365 debe aprobar Mammouth una vez para todos antes de que nadie pueda conectarse. Mammouth te ofrece un botón para copiar el enlace de aprobación y enviárselo, antes de conectar y de nuevo si Microsoft bloquea la conexión.
+- **Las acciones que modifican tus datos** (enviar un correo, crear un evento, subir un archivo, publicar en Teams…) te piden aprobación cada vez por defecto. Puedes cambiarlo acción por acción en los ajustes del conector.
+- **¿Te conectaste antes de que llegaran SharePoint, Teams y las acciones?** Desconecta el conector y vuelve a conectarlo (con una cuenta profesional o educativa para SharePoint y Teams).
+- **Las transcripciones de reuniones de Teams** solo están disponibles si un administrador de Teams ha activado la transcripción y la reunión se ha transcrito.
 
 ---
 
@@ -112,6 +126,7 @@ Al hacer clic en **Conectar**, Mammouth abre una ventana hacia el servidor de au
 ## 💡 Ejemplos de uso
 
 - **«Busca el último correo de Alice sobre el informe del tercer trimestre»** — El conector de Microsoft 365 busca en tu bandeja de entrada.
+- **«Prepara una respuesta al último correo de Alice, sin enviarlo»** — El conector de Microsoft 365 crea el borrador, tras tu aprobación.
 - **«Resume las incidencias abiertas en el repositorio frontend»** — El conector de GitHub obtiene los datos de las incidencias.
 - **«¿Qué dice nuestra hoja de ruta del producto sobre la próxima versión?»** — El conector de Notion busca en tu espacio de trabajo.
 - **«¿Cuál es el estado de la incidencia PROJ-1234?»** — El conector de Atlassian busca la incidencia de Jira.

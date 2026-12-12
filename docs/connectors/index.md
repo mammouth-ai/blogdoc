@@ -10,12 +10,26 @@ Mammouth offers 4 pre-built connectors you can activate in one click in [your co
 
 | Connector | What it does |
 |---|---|
-| **Microsoft 365** | Search and read your Outlook emails, OneDrive files, and more |
+| **[Microsoft 365](#microsoft-365)** | Search, read, and act on your Outlook emails, calendar, contacts, and OneDrive files, plus SharePoint and Teams with a work or school account |
 | **GitHub** | Search repositories, read issues, browse code and pull requests |
 | **Notion** | Search and read your Notion pages and databases |
 | **Atlassian** | Search and read your Confluence pages and Jira issues |
 
-No configuration needed — just sign in with your account and the connector is ready to use.
+No configuration needed — just sign in with your account and the connector is ready to use. A Microsoft 365 work or school account also needs an [administrator's approval](#microsoft-365) first.
+
+### Microsoft 365 {#microsoft-365}
+
+When you connect Microsoft 365, choose the type of account you sign in with:
+
+| Account | What Mammouth can use |
+|---|---|
+| **Work or school account** | Outlook mail, calendar, contacts, OneDrive, SharePoint, and Teams |
+| **Personal account** (Outlook.com, Hotmail, Live) | Outlook mail, calendar, contacts, and OneDrive |
+
+- **Administrator approval (work or school accounts):** an administrator of your Microsoft 365 organization must approve Mammouth once for everyone before anyone can connect. Mammouth gives you a button to copy the approval link and send it to them, before you connect and again if Microsoft blocks the connection.
+- **Actions that change your data** (sending an email, creating an event, uploading a file, posting in Teams…) are asked for your approval each time by default. You can change this per action in the connector settings.
+- **Connected before SharePoint, Teams, and actions were available?** Disconnect the connector, then connect again (with a work or school account for SharePoint and Teams).
+- **Teams meeting transcripts** are only available if a Teams administrator has turned on transcription and the meeting was transcribed.
 
 ---
 
@@ -112,6 +126,7 @@ When you click **Connect**, Mammouth opens a window to your authorization server
 ## 💡 Example Use Cases
 
 - **"Find the last email from Alice about the Q3 report"** — Microsoft 365 connector searches your inbox
+- **"Draft a reply to Alice's last email, but don't send it"** — Microsoft 365 connector creates the draft, after your approval
 - **"Summarize the open issues in the frontend repo"** — GitHub connector pulls issue data
 - **"What does our product roadmap say about the next release?"** — Notion connector searches your workspace
 - **"What's the status of ticket PROJ-1234?"** — Atlassian connector looks up the Jira issue
