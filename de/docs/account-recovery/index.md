@@ -73,6 +73,10 @@ Bei Mammouth sind `john.campbell@gmail.com` und `johncampbell@gmail.com` **zwei 
 - Probiere beide Varianten deiner Adresse aus – mit und ohne Punkte.
 :::
 
+::: tip Wenn du dein Konto mit Apple erstellt hast
+Versuche auf deinem iPhone oder Mac, dich mit **Connect with Apple** anzumelden. Wenn du diese Option zum Erstellen deines Mammouth-Kontos verwendet hast, hat Apple dafür möglicherweise eine private Relay-E-Mail-Adresse erstellt. In diesem Fall können wir dein Konto erst identifizieren, wenn du die damit verknüpfte E-Mail-Adresse geändert hast.
+:::
+
 ::: tip Wenn du die Rechnung an eine Adresse erhalten hast, mit der du dich nicht anmelden kannst
 Deine Rechnungsadresse kann sich von der E-Mail-Adresse deines Kontos unterscheiden.
 

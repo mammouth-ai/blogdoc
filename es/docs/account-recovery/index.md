@@ -73,6 +73,10 @@ En Mammouth, `john.campbell@gmail.com` y `johncampbell@gmail.com` corresponden a
 - Prueba las dos variantes de tu dirección, con y sin puntos.
 :::
 
+::: tip Si creaste tu cuenta con Apple
+En tu iPhone o Mac, prueba a iniciar sesión con **Connect with Apple**. Si utilizaste esta opción para crear tu cuenta de Mammouth, es posible que Apple haya creado una dirección de correo privada para tu cuenta. En ese caso, no podremos identificar tu cuenta hasta que cambies la dirección de correo electrónico asociada a ella.
+:::
+
 ::: tip Si recibiste la factura en una dirección con la que no puedes iniciar sesión
 La dirección de facturación puede ser distinta a la de tu cuenta.
 

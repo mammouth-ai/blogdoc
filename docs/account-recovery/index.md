@@ -73,6 +73,10 @@ On Mammouth, `john.campbell@gmail.com` and `johncampbell@gmail.com` are **two di
 - Try both versions of your address, with and without dots.
 :::
 
+::: tip If you signed up with Apple
+On your iPhone or Mac, try signing in with **Connect with Apple**. If you used this option to create your Mammouth account, Apple may have created a private relay email address for it. In that case, we won't be able to identify your account until you change the email address associated with it.
+:::
+
 ::: tip If you received your invoice at an address that you can't use to sign in
 Your billing email address may differ from your account email address.
 
