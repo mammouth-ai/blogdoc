@@ -580,6 +580,8 @@ Achte darauf, die richtige URL zu verwenden. Wenn du unsicher bist, probiere die
 **Für IDEs:**
 
 - [**Cline (in VS Code, JetBrains oder Cursor)**](/de/docs/cline/)
+- [**Hermes**](/de/docs/hermes-agent/)
+- [**VS-Code-Erweiterung**](/de/docs/mammouth-code/vscode-extension/)
 - [**XCode**](https://public.mammouth.ai/xcode)
 - [**Zed**](https://public.mammouth.ai/zed)
 

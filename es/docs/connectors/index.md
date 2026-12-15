@@ -21,7 +21,7 @@ No se necesita configuración: basta con iniciar sesión en tu cuenta y el conec
 
 ## 🛠️ Conectores MCP personalizados {#custom-mcp}
 
-Si los conectores preconfigurados no cubren tus necesidades, puedes configurar tu propio **servidor MCP personalizado**. Es útil si utilizas una herramienta o un servicio que no aparece en la lista anterior o si quieres conectar tus propios servicios.
+Si los conectores preconfigurados no cubren tus necesidades, puedes configurar tu propio **servidor MCP personalizado**. Es útil si utilizas una herramienta o un servicio que no aparece en la lista anterior (como [**Gmail**](./guides/google/), **Google Drive**, etc.) o si quieres conectar tus propios servicios.
 
 ::: tip ¿Necesitas ayuda para conectar un servicio?
 Pide ayuda a nuestro [Asistente MCP](https://mammouth.ai/app/assistants/join/b7e4fe25-aa1e-4fa3-9548-31ddabdad524), que te guiará paso a paso para configurar el conector.
@@ -128,6 +128,7 @@ Al conectarte con OAuth, Mammouth abre una ventana hacia el servidor de autoriza
 
 Guías paso a paso para conectar servicios específicos como [conectores MCP personalizados](#custom-mcp):
 
+- **[Google: Gmail, Drive, Docs, Sheets, Slides, Calendar, Tasks y Chat](./guides/google/)**
 - **[GitLab](./guides/gitlab/)**
 - **[Meta Ads](./guides/meta-ads/)**
 

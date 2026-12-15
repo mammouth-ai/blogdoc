@@ -73,6 +73,10 @@ Su Mammouth, `john.campbell@gmail.com` e `johncampbell@gmail.com` corrispondono 
 - Prova entrambe le varianti del tuo indirizzo, con e senza punti.
 :::
 
+::: tip Se hai creato l'account con Apple
+Sul tuo iPhone o Mac, prova ad accedere con **Connect with Apple**. Se hai usato questa opzione per creare il tuo account Mammouth, Apple potrebbe aver creato un indirizzo email privato per il tuo account. In questo caso, non potremo identificare il tuo account finché non avrai modificato l'indirizzo email associato.
+:::
+
 ::: tip Se hai ricevuto la fattura a un indirizzo con cui non riesci ad accedere
 L'indirizzo di fatturazione può essere diverso da quello del tuo account.
 
