@@ -5,9 +5,9 @@ Die Einrichtung ist für Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat und 
 ## 1. Konnektor hinzufügen
 
 - Öffne die **Konnektor-Einstellungen** in Mammouth.
-- Klicke auf **Benutzerdefinierten MCP hinzufügen**, bestätige das Kontrollkästchen für Vertrauen und fahre fort.
-- Gib **Gmail** als Namen und `https://gmailmcp.googleapis.com/mcp/v1` als Server-URL ein.
-- Wähle **Manuelle Verbindung (Client-ID und Secret)**.
+- Klicke auf **Benutzerdefinierten MCP-Server hinzufügen**.
+- Gib **Gmail** als Namen und `https://gmailmcp.googleapis.com/mcp/v1` als Server-URL ein und klicke dann auf **Weiter**.
+- Mammouth zeigt **Dieser Server erfordert tatsächlich eine manuelle Konfiguration.** an und öffnet das Formular für den OAuth-Client. Lass es geöffnet.
 
 ## 2. Google Cloud einrichten
 
@@ -69,9 +69,10 @@ Mit einem Google-Workspace-Konto, das nur in deiner Organisation genutzt wird, u
 
 ## 5. Mit Mammouth verbinden
 
-- Kehre zur Konnektor-Einrichtung zurück und gib die Client-ID und das Client-Secret ein.
-- Klicke auf **Verbinden** und autorisiere Gmail im Google-Fenster.
+- Kehre zum Formular für den OAuth-Client zurück und gib die Client-ID und das Client-Secret ein.
+- Klicke auf **Weiter** und autorisiere Gmail im Google-Fenster.
 - Bei einem Standardprojekt mit **Extern** zeigt Google **Google hat diese App nicht überprüft** an: Klicke auf **Erweitert** und dann auf **Weiter zu [Name deiner App] (unsicher)**. Es ist deine eigene App, du kannst also gefahrlos fortfahren. Im persönlichen Modus und bei **Intern**-Apps erscheint dieser Bildschirm nicht.
+- Wähle unter **Tool-Berechtigungen** für jedes Tool **Immer erlauben**, **Fragen** oder **Blockieren** und klicke dann auf **MCP hinzufügen**.
 - Teste die Verbindung mit: „Finde die neueste E-Mail von [Name].“
 
 **Halte dein Client-Secret geheim. Gib es nur in Mammouth ein.**

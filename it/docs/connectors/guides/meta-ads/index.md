@@ -16,7 +16,7 @@ Usa esattamente `https://mcp.facebook.com/ads`: non aggiungere `/mcp`, altriment
 
 ## Connessione automatica (OAuth)
 
-Non disponibile. Meta consente la registrazione automatica solo ai client MCP che ha approvato individualmente (Claude, ChatGPT, Cursor, Codex…). Mammouth non è ancora nell'elenco. Se provi a collegarti, riceverai l'errore `Dynamic registration is not available for this client`. Usa invece la **connessione manuale** descritta sotto.
+Non disponibile. Meta consente la registrazione automatica solo ai client MCP che ha approvato individualmente (Claude, ChatGPT, Cursor, Codex…). Mammouth non è ancora nell'elenco. Quando aggiungi il connettore, la connessione automatica non riesce con `No OAuth endpoint was found at this address` e si aprono i dettagli del connettore. Usa invece la **connessione manuale** descritta sotto.
 
 ## Connessione manuale (ID client) – consigliata
 
@@ -50,7 +50,7 @@ L'**Advanced Access** serve solo se gestisci inserzioni per conto di altre azien
 
 ### 3. Aggiungi l'URI di reindirizzamento di Mammouth
 
-1. In Mammouth, aggiungi un connettore MCP personalizzato usando l'URL del server indicato sopra e seleziona **Connessione manuale**.
+1. In Mammouth, fai clic su **Aggiungi un server MCP personalizzato**, inserisci un **Nome del server** (ad esempio `Meta Ads`) e l'URL del server indicato sopra, quindi fai clic su **Continua**. Quando si aprono i dettagli del connettore, fai clic sulla freccia accanto a **Riconnetti** e scegli **Usa il tuo client OAuth**.
 2. Copia l'**URI di reindirizzamento** mostrato nel modulo. Lascia il modulo aperto.
 3. Nell'app Meta, apri **Facebook Login for Business** → **Settings**.
 4. Abilita **Client OAuth login** e **Web OAuth login**.
@@ -59,8 +59,8 @@ L'**Advanced Access** serve solo se gestisci inserzioni per conto di altre azien
 ### 4. Collegati a Mammouth
 
 1. Nell'app Meta, apri **App settings** → **Basic** e copia l'**App ID**.
-2. Incollalo in Mammouth come **Client ID** nel modulo di connessione manuale e **lascia vuoto Client Secret**.
-3. Fai clic su **Connetti**, accedi a Facebook, accetta tutte le autorizzazioni richieste e seleziona gli account pubblicitari che Mammouth può utilizzare.
+2. Torna al modulo del client OAuth di Mammouth, incollalo come **ID client** e **lascia vuoto Segreto client**.
+3. Fai clic su **Continua**, accedi a Facebook, accetta tutte le autorizzazioni richieste e seleziona gli account pubblicitari che Mammouth può utilizzare.
 
 ::: warning Non inserire l'App Secret
 La tua app Meta dispone di un **App Secret**, ma il server MCP di Meta non lo usa: l'autenticazione si basa su PKCE. Se compili il campo Client Secret, Mammouth lo rifiuterà con `This server does not support the submitted client authentication method`.
@@ -77,7 +77,7 @@ Meta accetta anche un token di accesso inviato come token Bearer. La configurazi
 1. Genera un token in uno dei seguenti modi:
    - Un **User Access Token** con [Graph API Explorer](https://developers.facebook.com/tools/explorer/), includendo le autorizzazioni elencate sopra. Scade dopo circa un'ora o dopo circa 60 giorni se lo scambi con un token a lunga durata.
    - Un **System User Access Token** dal tuo portfolio aziendale ([guida di Meta](https://developers.facebook.com/docs/business-management-apis/system-users)). Funzionano solo i System User con il ruolo **Employee**: i token degli amministratori System User vengono rifiutati.
-2. In Mammouth, aggiungi un connettore MCP personalizzato usando l'URL del server indicato sopra, seleziona **Chiave API** e incolla il token.
+2. In Mammouth, fai clic su **Aggiungi un server MCP personalizzato**, inserisci un **Nome del server** (ad esempio `Meta Ads`) e l'URL del server indicato sopra, quindi fai clic su **Continua**. Quando si aprono i dettagli del connettore, fai clic sulla freccia accanto a **Riconnetti**, scegli **Usa una chiave API**, incolla il token e fai clic su **Salva la chiave**.
 
 ---
 
@@ -85,9 +85,9 @@ Meta accetta anche un token di accesso inviato come token Bearer. La configurazi
 
 | Messaggio | Soluzione |
 | --- | --- |
-| `Dynamic registration is not available for this client` | Hai scelto la connessione automatica. Usa la **connessione manuale**. |
+| `No OAuth endpoint was found at this address` | Meta rifiuta la connessione automatica. Usa la **connessione manuale** o una **chiave API**. |
 | `MCP server not found for path: /ads/mcp` | Rimuovi `/mcp` dall'URL del server. |
-| Facebook segnala che l'URI di reindirizzamento non è consentito | L'URI in **Valid OAuth Redirect URIs** non corrisponde esattamente a quello di Mammouth. Copialo di nuovo dal modulo di connessione manuale. |
+| Facebook segnala che l'URI di reindirizzamento non è consentito | L'URI in **Valid OAuth Redirect URIs** non corrisponde esattamente a quello di Mammouth. Copialo di nuovo dal modulo del client OAuth. |
 | Facebook segnala autorizzazioni o scope non validi | All'app manca un'autorizzazione. Consulta il [passaggio 2](#permissions). |
 | `This server does not support the submitted client authentication method` | Lascia vuoto **Client Secret**. |
 | `Error POSTing to endpoint` (spesso con 502) | La connessione è riuscita, ma Meta rifiuta le richieste: di solito manca `ads_mcp_management`. Aggiungi il caso d'uso Ads MCP (passaggio 1), poi scollega il connettore in Mammouth e ricollegalo per concedere la nuova autorizzazione. |
