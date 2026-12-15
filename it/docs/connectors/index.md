@@ -6,22 +6,13 @@ I connettori permettono a Mammouth di interagire con i tuoi strumenti e servizi 
 
 ## ✅ Connettori preconfigurati
 
-Mammouth offre 4 connettori preconfigurati, attivabili con un clic dalle [impostazioni dei connettori](https://mammouth.ai/app/account/settings/connectors):
-
-| Connettore | Funzione |
-|---|---|
-| **Microsoft 365** | Cerca e legge email di Outlook, file di OneDrive e altro |
-| **GitHub** | Cerca repository, legge issue e consulta codice e pull request |
-| **Notion** | Cerca e legge pagine e database di Notion |
-| **Atlassian** | Cerca e legge pagine Confluence e issue Jira |
-
-Non è necessaria alcuna configurazione: accedi al tuo account e il connettore è pronto.
+Mammouth offre diversi connettori preconfigurati, attivabili con un clic dalle [impostazioni dei connettori](https://mammouth.ai/app/account/settings/connectors).
 
 ---
 
 ## 🛠️ Connettori MCP personalizzati {#custom-mcp}
 
-Se i connettori preconfigurati non bastano, puoi configurare il tuo **server MCP personalizzato**. È utile se utilizzi uno strumento o un servizio non elencato sopra (come [**Gmail**](./guides/google/), **Google Drive** ecc.) o se vuoi collegare i tuoi servizi.
+Per collegare uno strumento o un servizio non disponibile come connettore preconfigurato, ad esempio [**Gmail**](./guides/google/) o **Google Drive**, oppure i tuoi servizi, configura il tuo **server MCP personalizzato**.
 
 ::: tip Ti serve aiuto per collegare un servizio?
 Chiedi al nostro [Assistente MCP](https://mammouth.ai/app/assistants/join/b7e4fe25-aa1e-4fa3-9548-31ddabdad524) una guida passo passo per configurare il connettore.

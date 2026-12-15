@@ -6,22 +6,13 @@ Connectors allow Mammouth to interact with your external tools and services dire
 
 ## ✅ Pre-built Connectors
 
-Mammouth offers 4 pre-built connectors you can activate in one click in [your connector settings](https://mammouth.ai/app/account/settings/connectors):
-
-| Connector | What it does |
-|---|---|
-| **Microsoft 365** | Search and read your Outlook emails, OneDrive files, and more |
-| **GitHub** | Search repositories, read issues, browse code and pull requests |
-| **Notion** | Search and read your Notion pages and databases |
-| **Atlassian** | Search and read your Confluence pages and Jira issues |
-
-No configuration needed — just sign in with your account and the connector is ready to use.
+Mammouth offers multiple pre-built connectors you can activate with one click from [your connector settings](https://mammouth.ai/app/account/settings/connectors).
 
 ---
 
 ## 🛠️ Custom MCP Connectors {#custom-mcp}
 
-If the pre-built connectors don't cover your needs, you can set up your own **custom MCP server**. This is useful if you use a tool or service that isn't listed above (such as [**Gmail**](./guides/google/), **Google Drive**, etc.), or if you want to connect to your own services.
+To connect a tool or service that isn't available as a pre-built connector—such as [**Gmail**](./guides/google/) or **Google Drive**—or to connect your own services, set up your own **custom MCP server**.
 
 ::: tip Need help connecting a service?
 Ask our [MCP Assistant](https://mammouth.ai/app/assistants/join/b7e4fe25-aa1e-4fa3-9548-31ddabdad524) for step-by-step guidance on setting up your connector.
