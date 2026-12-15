@@ -29,8 +29,8 @@ Demandez à notre [Assistant MCP](https://mammouth.ai/app/assistants/join/b7e4fe
 
 Pour configurer un MCP personnalisé :
 
-1. Cliquez sur **Ajouter un serveur MCP personnalisé** sur la **page des connecteurs** : [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
-2. Saisissez un **Nom du serveur** et l'**URL du serveur**, puis cliquez sur **Continuer**. Rien ne s'exécute encore : Mammouth demande seulement à votre serveur quels outils il expose.
+1. Cliquez sur **Ajouter un connecteur** sur la **page des connecteurs** : [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
+2. Saisissez un **Nom** et l'**URL du MCP**, puis cliquez sur **Continuer**. Rien ne s'exécute encore : Mammouth demande seulement à votre serveur quels outils il expose.
 3. Si votre serveur nécessite une authentification, Mammouth choisit l'écran d'après sa réponse : une fenêtre de connexion pour **OAuth**, un champ **Clé API** ou un formulaire **Client OAuth** — voir ci-dessous
 4. Dans **Autorisations des outils**, choisissez **Toujours autoriser**, **Demander** ou **Bloquer** pour chaque outil, puis cliquez sur **Ajouter un MCP**. Votre connecteur est disponible dans vos conversations.
 
@@ -70,7 +70,7 @@ Si ce fichier n'est pas publié ou ne désigne aucun serveur d'autorisation, Mam
 }
 ```
 
-Si les métadonnées trouvées par Mammouth ne contiennent aucun `registration_endpoint`, il affiche **Ce serveur nécessite en fait une configuration manuelle.** et vous demande un ID client et un secret. Voir **Connexion manuelle** ci-dessous. Vous n'avez pas besoin de recommencer.
+Si les métadonnées trouvées par Mammouth ne contiennent aucun `registration_endpoint`, il affiche **Ce MCP nécessite en fait une configuration manuelle.** et vous demande un ID client et un secret. Voir **Connexion manuelle** ci-dessous. Vous n'avez pas besoin de recommencer.
 
 Si la connexion automatique échoue, la fenêtre se ferme et les détails du connecteur s'ouvrent. Cliquez sur la flèche à côté de **Reconnecter** et choisissez **Utiliser une clé API** ou **Utiliser votre propre client OAuth**.
 
@@ -96,18 +96,20 @@ Lorsque vous ajoutez le connecteur :
 
 | Message | Cause |
 | --- | --- |
-| This server URL is not allowed. | Adresse locale, IP privée, identifiants dans l'URL ou protocole autre que `http` / `https` |
-| A server given an API key must use HTTPS. | Vous avez fourni une clé API, mais l'URL du serveur utilise `http` |
-| The MCP server took too long to respond. | Plus de 10 secondes pour accepter la connexion ou répondre à `tools/list` |
-| This MCP server returned too much metadata. | Plus de 100 outils, un schéma de plus de 32 Ko ou un nom d'outil de plus de 200 caractères |
+| This MCP URL is not allowed. | Adresse locale, IP privée, identifiants dans l'URL ou protocole autre que `http` / `https` |
+| An MCP URL used with an API key must use HTTPS. | Vous avez fourni une clé API, mais l'URL du serveur utilise `http` |
+| This MCP took too long to respond. | Plus de 10 secondes pour accepter la connexion ou répondre à `tools/list` |
+| This MCP exposes N tools, the limit is 200. | Plus de 200 outils |
+| The schema of the tool "name" on this MCP is too large. | Un schéma d'outil de plus de 32 Ko |
+| This MCP has a tool name longer than 200 characters. | Un nom d'outil de plus de 200 caractères |
 | Choose a different name for this MCP connector. | Nom sans caractère alphanumérique ou réservé par un connecteur intégré |
 | MCP connector name is already in use. | Vous avez déjà un connecteur portant ce nom |
 | Paid access required. Check your subscription state in your Account settings. | Votre abonnement est inactif |
 | Your team does not allow personal custom MCP connectors. | Votre équipe a désactivé les connecteurs MCP personnalisés personnels |
 | Too many custom MCP connection attempts. Please try again in a minute. | Plus de cinq ajouts en une minute |
-| Could not connect to this MCP server. | Le serveur est injoignable ou a répondu de manière inattendue |
-| Could not connect to this MCP server. Check the URL and try again. | Message par défaut pour tout autre cas, par exemple une URL sans schéma (`example.com/mcp`) |
-| This server refused the API key. | Mammouth a testé la clé auprès de votre serveur, qui l'a rejetée |
+| Could not connect to this MCP. | Le serveur est injoignable ou a répondu de manière inattendue |
+| Could not connect to this MCP. Check the URL and try again. | Message par défaut pour tout autre cas, par exemple une URL sans schéma (`example.com/mcp`) |
+| This MCP refused the API key. | Mammouth a testé la clé auprès de votre serveur, qui l'a rejetée |
 | Could not save these credentials. | L'ID client ou le secret client fourni a été rejeté |
 | No OAuth endpoint was found at this address. If this server takes an API key or an OAuth client you registered on it, use that instead. | Votre serveur demande une authentification mais ne publie aucune métadonnée OAuth : choisissez **Utiliser une clé API** ou **Utiliser votre propre client OAuth** |
 
@@ -141,7 +143,7 @@ D'autres tutoriels arrivent bientôt.
 - Les connecteurs n'accèdent aux données que lorsque vous posez explicitement une question qui le nécessite.
 - Vous pouvez déconnecter un connecteur à tout moment depuis les paramètres de votre compte.
 - Pour les équipes : le **propriétaire principal** peut configurer et déployer des connecteurs pour tous les membres de l'équipe via la page **Permissions**. Voir [Équipes et entreprises](../teams/).
-- Un connecteur d'équipe s'ajoute avec **Ajouter un connecteur d’équipe** sur la page **Permissions**. Si son serveur utilise une clé, cliquez sur **Ce serveur utilise une clé API** avant **Continuer** : un connecteur d'équipe ne reçoit sa clé qu'à sa création.
+- Un connecteur d'équipe s'ajoute avec **Ajouter un connecteur d’équipe** sur la page **Permissions**. Si son serveur utilise une clé, cliquez sur **Ce MCP utilise une clé API** avant **Continuer** : un connecteur d'équipe ne reçoit sa clé qu'à sa création.
 
 ---
 

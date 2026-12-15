@@ -29,8 +29,8 @@ Bitte unseren [MCP-Assistenten](https://mammouth.ai/app/assistants/join/b7e4fe25
 
 So richtest du einen eigenen MCP ein:
 
-1. Klicke auf der **Konnektorenseite** auf **Benutzerdefinierten MCP-Server hinzufügen**: [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
-2. Gib einen **Servername** und deine **Server-URL** ein und klicke dann auf **Weiter**. Dabei wird noch nichts ausgeführt: Mammouth fragt deinen Server nur, welche Tools er bereitstellt.
+1. Klicke auf der **Konnektorenseite** auf **Connector hinzufügen**: [mammouth.ai/app/account/settings/connectors](https://mammouth.ai/app/account/settings/connectors)
+2. Gib unter **Name** einen Namen und unter **MCP-URL** deine URL ein und klicke dann auf **Weiter**. Dabei wird noch nichts ausgeführt: Mammouth fragt deinen Server nur, welche Tools er bereitstellt.
 3. Wenn dein Server eine Authentifizierung erfordert, wählt Mammouth den passenden Bildschirm anhand seiner Antwort: ein Anmeldefenster für **OAuth**, ein Feld für den **API-Schlüssel** oder ein Formular für den **OAuth-Client** – siehe unten
 4. Wähle unter **Tool-Berechtigungen** für jedes Tool **Immer erlauben**, **Fragen** oder **Blockieren** und klicke dann auf **MCP hinzufügen**. Dein Konnektor steht in deinen Chats zur Verfügung.
 
@@ -70,7 +70,7 @@ Wurde diese Datei nicht veröffentlicht oder enthält sie keinen Autorisierungss
 }
 ```
 
-Führen die von Mammouth gefundenen Metadaten keinen `registration_endpoint` auf, zeigt Mammouth **Dieser Server erfordert tatsächlich eine manuelle Konfiguration.** an und fragt dich stattdessen nach einer Client-ID und einem Secret. Siehe **Manuelle Verbindung** weiter unten. Du musst nicht von vorn anfangen.
+Führen die von Mammouth gefundenen Metadaten keinen `registration_endpoint` auf, zeigt Mammouth **Dieser MCP erfordert tatsächlich eine manuelle Konfiguration.** an und fragt dich stattdessen nach einer Client-ID und einem Secret. Siehe **Manuelle Verbindung** weiter unten. Du musst nicht von vorn anfangen.
 
 Schlägt die automatische Verbindung fehl, schließt sich das Fenster und die Details des Konnektors öffnen sich. Klicke auf den Pfeil neben **Erneut verbinden** und wähle **API-Schlüssel verwenden** oder **Eigenen OAuth-Client verwenden**.
 
@@ -96,18 +96,20 @@ Beim Hinzufügen des Konnektors:
 
 | Meldung | Ursache |
 | --- | --- |
-| This server URL is not allowed. | Lokale Adresse, private IP, Zugangsdaten in der URL oder anderes Protokoll als `http` / `https` |
-| A server given an API key must use HTTPS. | Du hast einen API-Schlüssel angegeben, aber die Server-URL verwendet `http` |
-| The MCP server took too long to respond. | Mehr als 10 Sekunden, um die Verbindung anzunehmen oder auf `tools/list` zu antworten |
-| This MCP server returned too much metadata. | Mehr als 100 Tools, ein Schema mit mehr als 32 KB oder ein Toolname mit mehr als 200 Zeichen |
+| This MCP URL is not allowed. | Lokale Adresse, private IP, Zugangsdaten in der URL oder anderes Protokoll als `http` / `https` |
+| An MCP URL used with an API key must use HTTPS. | Du hast einen API-Schlüssel angegeben, aber die Server-URL verwendet `http` |
+| This MCP took too long to respond. | Mehr als 10 Sekunden, um die Verbindung anzunehmen oder auf `tools/list` zu antworten |
+| This MCP exposes N tools, the limit is 200. | Mehr als 200 Tools |
+| The schema of the tool "name" on this MCP is too large. | Ein Tool-Schema mit mehr als 32 KB |
+| This MCP has a tool name longer than 200 characters. | Ein Toolname mit mehr als 200 Zeichen |
 | Choose a different name for this MCP connector. | Der Name enthält kein alphanumerisches Zeichen oder ist für einen integrierten Konnektor reserviert |
 | MCP connector name is already in use. | Du hast bereits einen Konnektor mit diesem Namen |
 | Paid access required. Check your subscription state in your Account settings. | Dein Abonnement ist inaktiv |
 | Your team does not allow personal custom MCP connectors. | Dein Team hat persönliche eigene MCP-Konnektoren deaktiviert |
 | Too many custom MCP connection attempts. Please try again in a minute. | Mehr als fünf Hinzufügungen innerhalb einer Minute |
-| Could not connect to this MCP server. | Der Server ist nicht erreichbar oder hat unerwartet geantwortet |
-| Could not connect to this MCP server. Check the URL and try again. | Standardmeldung für alle anderen Fälle, zum Beispiel eine URL ohne Schema (`example.com/mcp`) |
-| This server refused the API key. | Mammouth hat den Schlüssel auf deinem Server getestet, der ihn jedoch abgelehnt hat |
+| Could not connect to this MCP. | Der Server ist nicht erreichbar oder hat unerwartet geantwortet |
+| Could not connect to this MCP. Check the URL and try again. | Standardmeldung für alle anderen Fälle, zum Beispiel eine URL ohne Schema (`example.com/mcp`) |
+| This MCP refused the API key. | Mammouth hat den Schlüssel auf deinem Server getestet, der ihn jedoch abgelehnt hat |
 | Could not save these credentials. | Die angegebene Client-ID oder das Client-Secret wurde abgelehnt |
 | No OAuth endpoint was found at this address. If this server takes an API key or an OAuth client you registered on it, use that instead. | Dein Server verlangt eine Authentifizierung, veröffentlicht aber keine OAuth-Metadaten: Verwende **API-Schlüssel verwenden** oder **Eigenen OAuth-Client verwenden** |
 
@@ -141,7 +143,7 @@ Weitere Anleitungen folgen.
 - Konnektoren greifen nur auf Daten zu, wenn du ausdrücklich eine Frage stellst, für die diese Daten benötigt werden.
 - Du kannst einen Konnektor jederzeit in deinen Kontoeinstellungen trennen.
 - Für Teams gilt: Der **Hauptinhaber** kann Konnektoren auf der Seite **Berechtigungen** für alle Teammitglieder einrichten und bereitstellen. Siehe [Teams & Unternehmen](../teams/).
-- Ein Team-Konnektor wird auf der Seite **Berechtigungen** mit **Team-Connector hinzufügen** hinzugefügt. Wenn sein Server einen Schlüssel verwendet, klicke vor **Weiter** auf **Dieser Server verwendet einen API-Schlüssel**: Ein Team-Konnektor nimmt seinen Schlüssel nur bei der Erstellung entgegen.
+- Ein Team-Konnektor wird auf der Seite **Berechtigungen** mit **Team-Connector hinzufügen** hinzugefügt. Wenn sein Server einen Schlüssel verwendet, klicke vor **Weiter** auf **Dieser MCP verwendet einen API-Schlüssel**: Ein Team-Konnektor nimmt seinen Schlüssel nur bei der Erstellung entgegen.
 
 ---
 
