@@ -9,7 +9,7 @@ Une API LLM compatible OpenAI pour intégrer facilement l'IA dans vos applicatio
 
 - Achetez des crédits API à l'unité [depuis les paramètres de l'API](https://mammouth.ai/app/account/settings/api).
 
-- Les abonnés Mammouth ont des crédits inclus par mois (Starter 3$, Standard 9$, Expert 30$).
+- Les abonnés Mammouth bénéficient de crédits mensuels inclus (Starter 3 $, Standard 9 $, Expert 30 $), avec une limite d’utilisation sur 3 h de 1 $, 3 $ et 10 $, respectivement. L’achat de crédits supplémentaires permet d’augmenter ces deux limites.
 
 - L'API peut également être utilisée sans abonnement en [achetant des crédits directement](https://mammouth.ai/app/account/settings/api).
 
@@ -579,6 +579,8 @@ Assurez-vous d'utiliser l'URL correcte. En cas de doute, essayez chacune d'entre
 **Pour les IDE :**
 
 - [**Cline (dans VS Code ou JetBrains ou Cursor)**](../cline/)
+- [**Hermes**](../hermes-agent/)
+- [**Extension VS Code**](../mammouth-code/vscode-extension/)
 - [**XCode**](https://public.mammouth.ai/xcode)
 - [**Zed**](https://public.mammouth.ai/zed)
 

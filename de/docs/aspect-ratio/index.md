@@ -7,7 +7,7 @@ Das Seitenverhältnis wird mit dem Befehl **`--ar`** festgelegt.
 --ar 16:9
 ```
 
-FLUX, Recraft, Nano Banana und Stable Diffusion unterstützen: **`--ar 1:1`**,**`--ar 2:3`**,**`--ar 3:2`**,**`--ar 4:5`**,
+FLUX, Recraft und Nano Banana unterstützen: **`--ar 1:1`**,**`--ar 2:3`**,**`--ar 3:2`**,**`--ar 4:5`**,
 **`--ar 5:4`**,**`--ar 4:3`**, **`--ar 3:4`**, **`--ar 16:9`** und **`--ar 9:16`**
 
 Standardmäßig gilt **`--ar 1:1`**.

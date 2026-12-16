@@ -5,6 +5,8 @@ Si Mammouth vous demande de vous abonner alors que vous avez déjà payé, suive
 1. **Vérifiez que votre paiement a réussi.** Vous avez reçu une facture par email.
 2. **Retrouvez le compte associé à votre abonnement.** Vous êtes probablement connecté avec le mauvais email.
 
+Vous pouvez vérifier l'adresse email du compte auquel vous êtes connecté dans les [paramètres de votre compte](https://mammouth.ai/app/account/settings).
+
 ## 1. Vérifiez que votre paiement a réussi
 
 **Une facture est systématiquement envoyée par email lorsqu'un paiement réussit**, que ce soit pour un premier abonnement ou pour un renouvellement.
@@ -72,6 +74,10 @@ Sur Mammouth, `john.campbell@gmail.com` et `johncampbell@gmail.com` corresponden
 - Essayez les deux variantes de votre adresse, avec et sans points.
 :::
 
+::: tip Si vous avez créé votre compte avec Apple
+Sur votre iPhone ou votre Mac, essayez de vous connecter avec **Connect with Apple**. Si vous avez utilisé cette option pour créer votre compte Mammouth, Apple a peut-être créé une adresse e-mail privée pour votre compte. Dans ce cas, nous ne pourrons pas identifier votre compte tant que vous n'aurez pas modifié l'adresse e-mail qui lui est associée.
+:::
+
 ::: tip Si vous avez reçu votre facture sur une adresse qui ne vous permet pas de vous connecter
 L'adresse de facturation peut différer de celle de votre compte.
 
@@ -87,7 +93,7 @@ L'adresse de facturation peut différer de celle de votre compte.
 
 ## Si votre abonnement reste inaccessible
 
-Contactez **support@mammouth.ai** uniquement si :
+Contactez [**support@mammouth.ai**](mailto:support@mammouth.ai) uniquement si :
 
 - vous avez retrouvé une facture ;
 - plus d'une heure s'est écoulée depuis le paiement ;
@@ -97,6 +103,7 @@ Joignez à votre message :
 
 - votre facture (*) ;
 - l'adresse email du compte actuellement connecté ;
+- une capture d'écran des paramètres de votre compte ([lien](https://mammouth.ai/app/account/settings)) montrant l'adresse email du compte auquel vous êtes connecté ;
 - la liste des autres adresses email essayées.
 
 (*) Impossible de retrouver votre facture ? 
@@ -113,7 +120,7 @@ Nous ne pouvons pas rétablir l'accès à votre compte Google.
 - Contactez le support de Google et suivez leur procédure de récupération, qui peut prendre quelques jours.
 - Si vous ne parvenez pas à récupérer votre compte, annulez votre abonnement depuis votre banque pour éviter le renouvellement.
 
-**Si vous ne pouvez pas annuler depuis votre banque**, contactez **support@mammouth.ai** avec :
+**Si vous ne pouvez pas annuler depuis votre banque**, contactez [**support@mammouth.ai**](mailto:support@mammouth.ai) avec :
 
 - votre prénom et votre nom ;
 - votre dernière facture, ou le montant et la date de votre dernier paiement ;

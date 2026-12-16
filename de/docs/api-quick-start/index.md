@@ -10,7 +10,7 @@ Eine OpenAI-kompatible Chat-Completions-LLM-API, mit der du KI ganz einfach in d
 
 - Kaufe API-Guthaben einzeln [in den API-Einstellungen](https://mammouth.ai/app/account/settings/api).
 
-- Mammouth-Abonnenten erhalten monatliches API-Guthaben inklusive: **3 $** mit Starter, **9 $** mit Standard und **30 $** mit Expert.
+- Mammouth-Abonnenten erhalten monatliches API-Guthaben inklusive (Starter 3 $, Standard 9 $, Expert 30 $) und ein Nutzungslimit für 3 Stunden von 1 $, 3 $ bzw. 10 $. Zusätzliches Guthaben kannst du kaufen, um beide Limits zu erhöhen.
 
 - Du kannst die API auch ohne Abonnement nutzen, indem du [direkt Guthaben kaufst](https://mammouth.ai/app/account/settings/api).
 
@@ -580,6 +580,8 @@ Achte darauf, die richtige URL zu verwenden. Wenn du unsicher bist, probiere die
 **Für IDEs:**
 
 - [**Cline (in VS Code, JetBrains oder Cursor)**](/de/docs/cline/)
+- [**Hermes**](/de/docs/hermes-agent/)
+- [**VS-Code-Erweiterung**](/de/docs/mammouth-code/vscode-extension/)
 - [**XCode**](https://public.mammouth.ai/xcode)
 - [**Zed**](https://public.mammouth.ai/zed)
 
