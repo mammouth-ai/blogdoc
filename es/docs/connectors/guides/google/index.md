@@ -5,9 +5,9 @@ La misma configuración sirve para Gmail, Drive, Calendar, Docs, Sheets, Slides,
 ## 1. Añadir el conector
 
 - Abre los **ajustes de conectores** en Mammouth.
-- Haz clic en **Agregar un servidor MCP personalizado**.
-- Introduce **Gmail** como nombre y `https://gmailmcp.googleapis.com/mcp/v1` como URL del servidor, y haz clic en **Continuar**.
-- Mammouth muestra **Este servidor requiere configuración manual.** y abre el formulario de cliente OAuth. Déjalo abierto.
+- Haz clic en **Añadir un conector**.
+- Introduce **Gmail** como nombre y `https://gmailmcp.googleapis.com/mcp/v1` como **URL de MCP**, y haz clic en **Continuar**.
+- Mammouth muestra **Este MCP requiere configuración manual.** y abre el formulario de cliente OAuth. Déjalo abierto.
 
 ## 2. Configurar Google Cloud
 

@@ -22,7 +22,7 @@ Verwende auf Self-Managed oder Dedicated `https://<your-gitlab-instance>/api/v4/
 
 Der MCP-Server von GitLab unterstützt die **dynamische Clientregistrierung** von OAuth 2.0. Deshalb funktioniert die automatische Verbindung, ohne dass du auf der GitLab-Seite etwas konfigurieren musst.
 
-1. Klicke in Mammouth auf **Benutzerdefinierten MCP-Server hinzufügen** und gib die Server-URL oben ein.
+1. Klicke in Mammouth auf **Connector hinzufügen** und gib unter **Name** einen Namen (zum Beispiel `GitLab`) und unter **MCP-URL** die URL oben ein.
 2. Klicke auf **Weiter**. Mammouth registriert sich bei GitLab und öffnet das Autorisierungsfenster – melde dich an und genehmige den Zugriff.
 3. Wähle unter **Tool-Berechtigungen** für jedes Tool **Immer erlauben**, **Fragen** oder **Blockieren** und klicke dann auf **MCP hinzufügen**.
 
