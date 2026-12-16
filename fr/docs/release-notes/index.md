@@ -1,5 +1,36 @@
 # Notes de version - Mammouth AI
 
+## 16 décembre 2026
+
+### ⭐ Nouveaux modèles
+
+- **Nano Banana 3** 
+- **GPT Live 1.1** 
+
+### 🧠 Une mémoire de conversation intégrale
+
+À chaque nouveau message, l’IA peut désormais accéder à tout l’historique de votre conversation, documents et messages compris, même si la conversation est très longue. Si elle manque un élément, vous pouvez lui demander de le rechercher.
+
+### ⚡ Réponses plus rapides en mode automatique
+
+En mode automatique, la sélection du modèle et des outils nécessaires prend désormais trois fois moins de temps.
+
+### 📱 Raccourcis mobiles
+
+Vous pouvez créer des raccourcis vers vos Mammouths personnalisés sur mobile. [En savoir plus](../mobile-shortcuts/).
+
+### 🎨 Images et fichiers
+
+- La génération de GIF est disponible avec GPT Image 2.6.
+- Les fichiers MIDI sont désormais acceptés lors des téléversements.
+- Stable Diffusion a été retiré en raison de son faible usage et de l’absence de mise à jour majeure du modèle depuis plus d’un an.
+
+### 🔌 Connecteurs MCP
+
+La compatibilité avec les connecteurs MCP personnalisés a été élargie, notamment pour Gmail et d’autres connecteurs Google. De nombreux connecteurs seront bientôt ajoutés directement à la liste préconfigurée.
+
+
+
 ## 26 novembre 2026
 
 ### ⭐ Nouveaux modèles
