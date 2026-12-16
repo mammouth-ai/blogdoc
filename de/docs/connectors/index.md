@@ -8,6 +8,22 @@ Konnektoren ermöglichen Mammouth, direkt im Chat mit deinen externen Tools und 
 
 Mammouth bietet mehrere vorgefertigte Konnektoren, die du mit einem Klick in [deinen Konnektoreinstellungen](https://mammouth.ai/app/account/settings/connectors) aktivieren kannst.
 
+### Microsoft 365 {#microsoft-365}
+
+Mit Microsoft 365 kann Mammouth deine Outlook-E-Mails, deinen Kalender, deine Kontakte und OneDrive-Dateien durchsuchen, lesen und bearbeiten, mit einem Geschäfts-, Schul- oder Unikonto auch SharePoint und Teams.
+
+Wähle beim Verbinden deinen **Kontotyp**, bevor du auf **Verbinden** klickst:
+
+| Konto | Was Mammouth nutzen kann |
+|---|---|
+| **Geschäfts-, Schul- oder Unikonto** | Outlook-E-Mails, Kalender, Kontakte, OneDrive, SharePoint und Teams |
+| **Persönliches Konto** (Outlook.com, Hotmail, Live) | Outlook-E-Mails, Kalender, Kontakte und OneDrive |
+
+- **Freigabe durch einen Administrator (Geschäfts-, Schul- oder Unikonten):** Ein Administrator deiner Microsoft-365-Organisation muss Mammouth einmal für alle freigeben, bevor sich jemand verbinden kann. Klicke unter **Geschäfts-, Schul- oder Unikonto** auf **Genehmigungslink kopieren**, um ihm den Link zu schicken, oder auf **Öffnen**, wenn du selbst Administrator bist. Blockiert Microsoft die Verbindung, zeigt Mammouth **Administratorgenehmigung erforderlich** mit demselben Link an.
+- **Aktionen, die deine Daten ändern** (E-Mail senden, Termin erstellen, Datei hochladen, in Teams posten …), musst du standardmäßig jedes Mal bestätigen. Du kannst das für jede Aktion unter **Tool-Berechtigungen** in den Details des Konnektors ändern.
+- **Vor SharePoint, Teams und den Aktionen verbunden?** Deaktiviere in den Details des Konnektors **In Chats aktiv**, klicke auf **Trennen** und verbinde ihn erneut (wähle **Geschäfts-, Schul- oder Unikonto** für SharePoint und Teams).
+- **Transkripte von Teams-Besprechungen** gibt es nur, wenn ein Teams-Administrator die Transkription aktiviert hat und die Besprechung transkribiert wurde.
+
 ---
 
 ## 🛠️ Eigene MCP-Konnektoren {#custom-mcp}
@@ -111,6 +127,7 @@ Wenn du dich per OAuth verbindest, öffnet Mammouth ein Fenster zu deinem Autori
 ## 💡 Beispiele für Anwendungsfälle
 
 - **„Finde die letzte E-Mail von Alice zum Q3-Bericht“** – der Microsoft-365-Konnektor durchsucht deinen Posteingang
+- **„Entwirf eine Antwort auf Alices letzte E-Mail, aber sende sie nicht“** – der Microsoft-365-Konnektor erstellt den Entwurf, nach deiner Bestätigung
 - **„Fasse die offenen Issues im Frontend-Repository zusammen“** – der GitHub-Konnektor ruft die Issue-Daten ab
 - **„Was steht in unserer Produkt-Roadmap zur nächsten Veröffentlichung?“** – der Notion-Konnektor durchsucht deinen Arbeitsbereich
 - **„Wie ist der Status von Ticket PROJ-1234?“** – der Atlassian-Konnektor ruft das Jira-Issue ab

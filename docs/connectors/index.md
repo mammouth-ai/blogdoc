@@ -8,6 +8,22 @@ Connectors allow Mammouth to interact with your external tools and services dire
 
 Mammouth offers multiple pre-built connectors you can activate with one click from [your connector settings](https://mammouth.ai/app/account/settings/connectors).
 
+### Microsoft 365 {#microsoft-365}
+
+Microsoft 365 lets Mammouth search, read, and act on your Outlook emails, calendar, contacts, and OneDrive files, plus SharePoint and Teams with a work or school account.
+
+When you connect it, choose your **Account type** before clicking **Connect**:
+
+| Account | What Mammouth can use |
+|---|---|
+| **Work or school account** | Outlook mail, calendar, contacts, OneDrive, SharePoint, and Teams |
+| **Personal account** (Outlook.com, Hotmail, Live) | Outlook mail, calendar, contacts, and OneDrive |
+
+- **Administrator approval (work or school accounts):** an administrator of your Microsoft 365 organization must approve Mammouth once for everyone before anyone can connect. Under **Work or school account**, click **Copy approval link** to send them the link, or **Open** if you are the administrator. If Microsoft blocks the connection, Mammouth shows **Administrator approval required** with the same link.
+- **Actions that change your data** (sending an email, creating an event, uploading a file, posting in Teams…) ask for your approval each time by default. You can change this per action under **Tool permissions** in the connector's details.
+- **Connected before SharePoint, Teams, and actions were available?** In the connector's details, turn off **Active in chats**, click **Disconnect**, then connect again (choose **Work or school account** for SharePoint and Teams).
+- **Teams meeting transcripts** are only available if a Teams administrator has turned on transcription and the meeting was transcribed.
+
 ---
 
 ## 🛠️ Custom MCP Connectors {#custom-mcp}
@@ -111,6 +127,7 @@ When you connect with OAuth, Mammouth opens a window to your authorization serve
 ## 💡 Example Use Cases
 
 - **"Find the last email from Alice about the Q3 report"** — Microsoft 365 connector searches your inbox
+- **"Draft a reply to Alice's last email, but don't send it"** — Microsoft 365 connector creates the draft, after your approval
 - **"Summarize the open issues in the frontend repo"** — GitHub connector pulls issue data
 - **"What does our product roadmap say about the next release?"** — Notion connector searches your workspace
 - **"What's the status of ticket PROJ-1234?"** — Atlassian connector looks up the Jira issue

@@ -8,6 +8,22 @@ Los conectores permiten que Mammouth interactúe con tus herramientas y servicio
 
 Mammouth ofrece varios conectores preconfigurados que puedes activar con un solo clic desde [los ajustes de conectores](https://mammouth.ai/app/account/settings/connectors).
 
+### Microsoft 365 {#microsoft-365}
+
+Microsoft 365 permite a Mammouth buscar, leer y actuar sobre tus correos de Outlook, calendario, contactos y archivos de OneDrive, además de SharePoint y Teams con una cuenta profesional o educativa.
+
+Al conectarlo, elige tu **Tipo de cuenta** antes de hacer clic en **Conectar**:
+
+| Cuenta | Lo que Mammouth puede usar |
+|---|---|
+| **Cuenta profesional o educativa** | Correo de Outlook, calendario, contactos, OneDrive, SharePoint y Teams |
+| **Cuenta personal** (Outlook.com, Hotmail, Live) | Correo de Outlook, calendario, contactos y OneDrive |
+
+- **Aprobación de un administrador (cuentas profesionales o educativas):** un administrador de tu organización de Microsoft 365 debe aprobar Mammouth una vez para todos antes de que nadie pueda conectarse. En **Cuenta profesional o educativa**, haz clic en **Copiar enlace de aprobación** para enviárselo, o en **Abrir** si eres el administrador. Si Microsoft bloquea la conexión, Mammouth muestra **Se requiere aprobación del administrador** con el mismo enlace.
+- **Las acciones que modifican tus datos** (enviar un correo, crear un evento, subir un archivo, publicar en Teams…) te piden aprobación cada vez por defecto. Puedes cambiarlo acción por acción en **Permisos de herramientas**, en los detalles del conector.
+- **¿Te conectaste antes de que llegaran SharePoint, Teams y las acciones?** En los detalles del conector, desactiva **Activo en chats**, haz clic en **Desconectar** y vuelve a conectarlo (elige **Cuenta profesional o educativa** para SharePoint y Teams).
+- **Las transcripciones de reuniones de Teams** solo están disponibles si un administrador de Teams ha activado la transcripción y la reunión se ha transcrito.
+
 ---
 
 ## 🛠️ Conectores MCP personalizados {#custom-mcp}
@@ -111,6 +127,7 @@ Al conectarte con OAuth, Mammouth abre una ventana hacia el servidor de autoriza
 ## 💡 Ejemplos de uso
 
 - **«Busca el último correo de Alice sobre el informe del tercer trimestre»** — El conector de Microsoft 365 busca en tu bandeja de entrada.
+- **«Prepara una respuesta al último correo de Alice, sin enviarlo»** — El conector de Microsoft 365 crea el borrador, tras tu aprobación.
 - **«Resume las incidencias abiertas en el repositorio frontend»** — El conector de GitHub obtiene los datos de las incidencias.
 - **«¿Qué dice nuestra hoja de ruta del producto sobre la próxima versión?»** — El conector de Notion busca en tu espacio de trabajo.
 - **«¿Cuál es el estado de la incidencia PROJ-1234?»** — El conector de Atlassian busca la incidencia de Jira.
