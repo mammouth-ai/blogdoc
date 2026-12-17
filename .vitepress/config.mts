@@ -6,7 +6,7 @@ const getNav = (locale = "") => [
   { text: "App", link: "https://mammouth.ai" },
   { text: "Code", link: `${locale}/docs/mammouth-code` },
   { text: "API", link: `${locale}/docs/api-quick-start` },
-  { text: locale === "/it" ? "Lavora con noi" : locale === "/es" ? "Empleo" : "Jobs", link: `${locale}/jobs` },
+  { text: locale === "/it" ? "Lavora con noi" : locale === "/es" ? "Empleo" : "Jobs", link: "/jobs" },
 ];
 
 export default defineConfig({
@@ -113,10 +113,17 @@ export default defineConfig({
           return;
         }
 
+        // Legacy: localized jobs pages moved to /jobs (single FR version)
+        if (/^\\/(?:fr|de|it|es)\\/jobs(?:\\/|\\.html)?$/.test(location.pathname)) {
+          location.replace('/jobs');
+          return;
+        }
+
         const alreadyLocalized = location.pathname.startsWith('/fr/') || location.pathname.startsWith('/de/') || location.pathname.startsWith('/it/') || location.pathname.startsWith('/es/');
         if (alreadyLocalized) return;
 
         if (/^\\/docs\\/sso(?:\\/|\\.html)?$/.test(location.pathname)) return;
+        if (/^\\/jobs(?:\\/|\\.html)?$/.test(location.pathname)) return;
 
         const userLang = navigator.language || navigator.userLanguage || '';
         if (userLang.toLowerCase().startsWith('fr')) {
