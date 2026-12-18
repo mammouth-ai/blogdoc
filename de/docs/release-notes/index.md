@@ -21,7 +21,7 @@ Du kannst auf dem Smartphone Verknüpfungen zu deinen eigenen Mammouths erstelle
 
 ### 🎨 Bilder und Dateien
 
-- GPT Image 2.6 kann jetzt GIFs generieren.
+- Die GIF-Generierung ist mit GPT Image 2.6 verfügbar.
 - MIDI-Dateien werden jetzt beim Hochladen akzeptiert.
 - Stable Diffusion wurde wegen der geringen Nutzung und mangels eines größeren Modellupdates seit über einem Jahr eingestellt.
 
