@@ -20,7 +20,7 @@ Pour attribuer les licences aux autres utilisateur de votre établissement,
 
 1) rendez-vous sur [l'espace Team](https://mammouth.ai/app/account/settings/team) de votre compte admin. Au quotidien, l'accès se fait depuis les paramètres de compte situés sur le panneau de gauche.
 
-2) invitez les autres membres en indiquant simplement leur email : ils y reçoivent alors une invitation, et, si nécessaire, un mot de passe temporaire pour se connecter.
+2) invitez les autres membres en indiquant simplement leur email : ils y reçoivent alors une invitation, et, si nécessaire, un lien valable 48 heures pour choisir leur mot de passe.
 
 Si vous souhaitez déplacer une licence d'un utilisateur à un autre en cours d'année, cela est possible.
 
