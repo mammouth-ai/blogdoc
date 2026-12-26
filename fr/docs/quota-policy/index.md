@@ -67,6 +67,7 @@ Mammouth propose plusieurs offres adaptées à différents niveaux d'usage :
 - Taille maximale par PDF : 100 Mo
 - Taille maximale par image : 30 Mo
 - Taille maximale par autre fichier non-PDF (documents, vidéo, audio) : 20 Mo
+- Une archive compressée (comme un fichier `.zip` ou `.tar`) peut contenir jusqu'à 50 fichiers.
 
 ### Cas particuliers
 - Les PDFs contenant uniquement des images (ex. : PDFs scannés, nécessitant de l'OCR) :
@@ -74,6 +75,22 @@ Mammouth propose plusieurs offres adaptées à différents niveaux d'usage :
   - limités à 20 Mo
 
 > 💡 Pour les fichiers volumineux, compressez-les ou divisez-les avant de les téléverser. Pour les PDFs de plus de 100 Mo, téléversez le fichier au format `docx` ou `txt`.
+
+---
+
+## Limitations vidéo
+
+### Formats vidéo disponibles
+
+| Modèle | Formats d'image | Résolutions | Durée |
+| --- | --- | --- | --- |
+| **Grok Imagine Video 1.5 Lite** | 16:9, 9:16, 1:1, 4:3, 3:4, 3:2, 2:3 | 480p, 720p, 1080p | 1 à 10 secondes |
+| **Veo 3.1 Lite** | 16:9, 9:16 | 720p, 1080p | 4, 6 ou 8 secondes |
+| **Kling 2.5 Turbo Pro** | 16:9, 9:16, 1:1 | Non réglable | 5 ou 10 secondes |
+
+::: tip Ordre de grandeur
+En 720p, un quota complet de 3 heures permet de générer environ 8 secondes avec Starter, 24 avec Standard ou 80 avec Expert. La consommation réelle varie selon le modèle et ses paramètres.
+:::
 
 ---
 

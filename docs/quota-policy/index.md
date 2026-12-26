@@ -67,6 +67,7 @@ Mammouth offers several plans adapted to different usage levels:
 - Maximum size per PDF: 100 MB
 - Maximum size per image: 30 MB
 - Maximum size per other non-PDF file (documents, video, audio): 20 MB
+- A compressed archive (such as `.zip` or `.tar`) can contain up to 50 files.
 
 ### Special cases
 - PDFs containing only images (e.g., scanned PDFs, requiring OCR):
@@ -74,6 +75,22 @@ Mammouth offers several plans adapted to different usage levels:
   - limited to 20MB
 
 > 💡 For large files, compress or split them before uploading. For PDFs above 100MB, upload the `docx` or `txt` file instead.
+
+---
+
+## Video limitations
+
+### Available video formats
+
+| Model | Aspect ratios | Resolutions | Duration |
+| --- | --- | --- | --- |
+| **Grok Imagine Video 1.5 Lite** | 16:9, 9:16, 1:1, 4:3, 3:4, 3:2, 2:3 | 480p, 720p, 1080p | 1–10 seconds |
+| **Veo 3.1 Lite** | 16:9, 9:16 | 720p, 1080p | 4, 6, or 8 seconds |
+| **Kling 2.5 Turbo Pro** | 16:9, 9:16, 1:1 | Not adjustable | 5 or 10 seconds |
+
+::: tip Approximate estimate
+At 720p, a full 3-hour session quota yields roughly 8 seconds on Starter, 24 on Standard, or 80 on Expert. Actual consumption vary by model and settings.
+:::
 
 ---
 
