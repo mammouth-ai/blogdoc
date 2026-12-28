@@ -25,7 +25,7 @@ Votre consommation au sein d'une session dépend de plusieurs facteurs :
 
 ## Le principe de seuils par modèle
 
-Mammouth est conçu pour que **vous ne soyez pas interrompu dans votre travail**. Lorsque vous atteignez le quota d'un modèle, Mammouth bascule automatiquement vers le modèle plus léger pour la suite de vos échanges.
+Mammouth est conçu pour que **vous ne soyez pas interrompu dans votre travail**. Lorsque vous atteignez le quota d'un modèle, Mammouth bascule automatiquement vers le modèle plus léger pour la suite de vos échanges. Vous êtes averti à chaque changement de modèle, et le modèle utilisé reste toujours visible dans la conversation.
 
 **Exemple concret :**
 

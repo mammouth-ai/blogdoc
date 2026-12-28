@@ -25,7 +25,7 @@ El consumo durante una sesión depende de varios factores:
 
 ## El principio de los límites por modelo
 
-Mammouth está diseñado para que **no tengas que interrumpir tu trabajo**. Cuando alcanzas el límite de un modelo, Mammouth cambia automáticamente a un modelo más ligero para los siguientes intercambios.
+Mammouth está diseñado para que **no tengas que interrumpir tu trabajo**. Cuando alcanzas el límite de un modelo, Mammouth cambia automáticamente a un modelo más ligero para los siguientes intercambios. Recibirás una notificación cada vez que cambie el modelo, y el modelo que se está usando siempre estará visible en la conversación.
 
 **Ejemplo:**
 

@@ -25,7 +25,7 @@ Il consumo durante una sessione dipende da diversi fattori:
 
 ## Il principio delle soglie per modello
 
-Mammouth è progettato affinché **il tuo lavoro non venga interrotto**. Quando raggiungi la quota di un modello, Mammouth passa automaticamente a un modello più leggero per gli scambi successivi.
+Mammouth è progettato affinché **il tuo lavoro non venga interrotto**. Quando raggiungi la quota di un modello, Mammouth passa automaticamente a un modello più leggero per gli scambi successivi. Ricevi una notifica a ogni cambio di modello e il modello in uso è sempre visibile nella conversazione.
 
 **Esempio concreto:**
 

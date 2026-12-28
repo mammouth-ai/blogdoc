@@ -25,7 +25,7 @@ Dein Verbrauch innerhalb einer Sitzung hängt von mehreren Faktoren ab:
 
 ## Das Prinzip der Modell-Schwellenwerte
 
-Mammouth ist so konzipiert, dass **du bei deiner Arbeit nicht unterbrochen wirst**. Wenn du das Kontingent eines Modells erreichst, wechselt Mammouth für deine weiteren Nachrichten automatisch zu einem leichteren Modell.
+Mammouth ist so konzipiert, dass **du bei deiner Arbeit nicht unterbrochen wirst**. Wenn du das Kontingent eines Modells erreichst, wechselt Mammouth für deine weiteren Nachrichten automatisch zu einem leichteren Modell. Bei jedem Modellwechsel wirst du benachrichtigt, und das aktuell verwendete Modell ist im Gespräch immer sichtbar.
 
 **Konkretes Beispiel:**
 

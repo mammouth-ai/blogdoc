@@ -25,7 +25,7 @@ Your consumption within a session depends on several factors:
 
 ## The model threshold principle
 
-Mammouth is designed so that **you are not interrupted in your work**. When you reach a model's quota, Mammouth automatically switches to a lighter model for the rest of your exchanges.
+Mammouth is designed so that **you are not interrupted in your work**. When you reach a model's quota, Mammouth automatically switches to a lighter model for the rest of your exchanges. You are notified whenever the model switches, and the model currently in use is always visible in the conversation.
 
 **Concrete example:**
 
