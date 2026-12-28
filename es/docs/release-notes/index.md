@@ -13,9 +13,8 @@
 
 ### 🔌 Marketplace MCP
 
-El Marketplace MCP ya está abierto y ofrece más de 50 conectores nuevos, incluidos Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, Plaud y muchos más.
-
-El conector **Microsoft 365** ahora admite herramientas de escritura y acceso a SharePoint y Teams.
+- El Marketplace MCP ya está abierto y ofrece más de 50 conectores nuevos, incluidos Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, Plaud y muchos más.
+- El conector **Microsoft 365** ahora admite herramientas de escritura y acceso a SharePoint y Teams.
 
 ### 👥 Estadísticas de activación del equipo
 
