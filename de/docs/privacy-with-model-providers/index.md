@@ -1,6 +1,6 @@
 # Datenschutz bei Modellanbietern
 
-**Zuletzt aktualisiert: 28.09.2026**
+**Zuletzt aktualisiert: 28.12.2026**
 
 Datenschutz ist uns wichtig.
 
@@ -23,12 +23,12 @@ Deine Inhalte werden verarbeitet, ohne sie mit deiner Mammouth-Identität zu ver
 Wenn du mit Mammouth chattest, werden deine Prompts an das KI-Modell gesendet, das die Antwort erzeugt. Da wir proprietäre KI-Modelle verwenden, müssen wir deren Datenschutzrichtlinien einhalten, die sich je nach Anbieter unterscheiden. Wir haben sie geprüft und setzen bei allen Anbietern zwei Garantien durch:
 
 - **Kein Training**: Modelle werden niemals mit Prompts trainiert, die von Mammouth stammen.
-- **Keine langfristige Speicherung**: Anbieter speichern Mammouth-Prompts nicht länger als 30 Tage und verwenden Protokolle in der Regel nur, um den Missbrauch des Dienstes zu überwachen.
+- **Keine langfristige Speicherung**: Anbieter speichern Mammouth-Prompts nicht länger als 30 Tage. Bei Mistral haben wir Zero Data Retention (ZDR) aktiviert, sodass Mistral weder Prompts noch Protokolle speichert. Weitere Informationen findest du in der [ZDR-Dokumentation von Mistral](https://docs.mistral.ai/admin/monitor-comply/zero-data-retention).
 
 Hier findest du eine kurze Übersicht über die wichtigsten Anbieter:
 
 1. **OpenAI**: „Deine Daten gehören dir. Daten, die an die OpenAI API gesendet werden, werden nicht zum Trainieren oder Verbessern von OpenAI-Modellen verwendet.“ Lies dazu [Datenschutz bei OpenAI für API-Nutzer](https://developers.openai.com/api/docs/guides/your-data).
-2. **Mistral**: Wir bezahlen für den API-Dienst. In der [Richtlinie](https://mistral.ai/fr/terms/#data-processing-agreement) (Artikel `2.2.2.2 Our Paid Services`) steht: „Wir verwenden deine Nutzerdaten nicht, um unsere Modelle zu trainieren, zu verbessern oder weiterzuentwickeln.“ Mistral speichert Daten nur 30 Tage, um Missbrauch zu überwachen. Wir mögen Mistral sehr.
+2. **Mistral**: Wir bezahlen für den API-Dienst. In der [Richtlinie](https://mistral.ai/fr/terms/#data-processing-agreement) (Artikel `2.2.2.2 Our Paid Services`) steht: „Wir verwenden deine Nutzerdaten nicht, um unsere Modelle zu trainieren, zu verbessern oder weiterzuentwickeln.“ Wir haben [Zero Data Retention (ZDR)](https://docs.mistral.ai/admin/monitor-comply/zero-data-retention) bei Mistral aktiviert. Daher speichert Mistral weder Prompts noch Protokolle. Wir mögen Mistral sehr.
 3. **Anthropic Claude**: Wir halten uns an die [kommerziellen Nutzungsbedingungen](https://www.anthropic.com/legal/commercial-terms). Darin steht (A. Service, 4.): „Anthropic darf keine Modelle mit Kundeninhalten aus kostenpflichtigen Diensten trainieren.“
 4. **Gemini**: Wir nutzen Gemini über die Google Cloud API. In der Dokumentation zur Datenverwaltung von Google steht: „Gemini verwendet deine Prompts oder seine Antworten nicht als Daten zum Trainieren seiner Modelle.“ Mehr dazu in der [Dokumentation zur Datenverwaltung von Gemini](https://cloud.google.com/gemini/docs/discover/data-governance?hl=en).
 5. **DeepSeek, Llama, GLM und Kimi** sind Open-Source-Modelle. Der Anbieter, über den wir sie bereitstellen, ist Fireworks (auch für bestimmte Weiterleitungen über OpenRouter, siehe unten). Gesendete Prompts werden nicht zur Verbesserung der Modelle verwendet und nach der Generierung nicht gespeichert. Weitere Informationen findest du in der [Datenschutzrichtlinie](https://docs.fireworks.ai/guides/security_compliance/data_handling#zero-data-retention).

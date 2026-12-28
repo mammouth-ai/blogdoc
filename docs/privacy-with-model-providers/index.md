@@ -1,6 +1,6 @@
 # Privacy with model providers
 
-**Last updated: 28/09/2026**
+**Last updated: 28/12/2026**
 
 Privacy matters to us.
 
@@ -23,12 +23,12 @@ Your content is processed without linking it to your Mammouth identity.
 When you chat with Mammouth, your prompts are sent to the AI model that powers the response. As we use proprietary AI models, we have to conform to their privacy policies, which differ depending on the provider. We've gone through them, and we enforce two guarantees across all of them:
 
 - **No training**: models are never trained on prompts coming from Mammouth.
-- **No long-term retention**: providers do not retain Mammouth prompts beyond 30 days, generally only to monitor service abuse via logs.
+- **No long-term retention**: providers do not retain Mammouth prompts beyond 30 days. With Mistral, we have enabled Zero Data Retention (ZDR), so Mistral does not retain prompts or logs. See [Mistral's ZDR documentation](https://docs.mistral.ai/admin/monitor-comply/zero-data-retention).
 
 Here's a quick summary for the main ones:
 
 1. **OpenAI**: "Your data is your data. Data sent to the OpenAI API is not used to train or improve OpenAI models." See [Privacy at OpenAI for API users](https://developers.openai.com/api/docs/guides/your-data).
-2. **Mistral**: we pay for their API service. [Their policy](https://mistral.ai/fr/terms/#data-processing-agreement) (article `2.2.2.2 Our Paid Services`) states: "We do not use Your User Data to train, improve or enhance our Models." They only retain data for 30 days to monitor abuse. We love Mistral.
+2. **Mistral**: we pay for their API service. [Their policy](https://mistral.ai/fr/terms/#data-processing-agreement) (article `2.2.2.2 Our Paid Services`) states: "We do not use Your User Data to train, improve or enhance our Models." We have enabled [Zero Data Retention (ZDR)](https://docs.mistral.ai/admin/monitor-comply/zero-data-retention) with Mistral, which means they do not even retain  logs at all. We love Mistral.
 3. **Anthropic Claude**: we conform to the [Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms), which states (A. Service, 4.) "Anthropic may not train models on Customer Content from paid Services".
 4. **Gemini**: We use it through the Google Cloud API, and their data governance doc states that "Gemini doesn't use your prompts or its responses as data to train its models." Learn more about [Gemini data governance](https://cloud.google.com/gemini/docs/discover/data-governance?hl=en).
 5. **DeepSeek, Llama, GLM and Kimi** are open-source models. The provider we use to serve them is Fireworks (also for some OpenRouter routing, see below). Prompts sent are not used to improve the models and are not retained after generation. Read more about their privacy policy [here](https://docs.fireworks.ai/guides/security_compliance/data_handling#zero-data-retention).

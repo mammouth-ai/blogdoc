@@ -1,6 +1,6 @@
 # Privacy e fornitori dei modelli
 
-**Ultimo aggiornamento: 28/09/2026**
+**Ultimo aggiornamento: 28/12/2026**
 
 La privacy è importante per noi.
 
@@ -25,12 +25,12 @@ I tuoi contenuti vengono elaborati senza essere associati alla tua identità Mam
 Mammouth garantisce due principi fondamentali per i prompt inviati tramite la piattaforma:
 
 - I prompt di Mammouth non vengono utilizzati per addestrare i modelli.
-- Politica di non conservazione dei dati: i fornitori non conservano i prompt di Mammouth per più di 30 giorni, di norma per monitorare gli abusi del servizio tramite i log.
+- **Nessuna conservazione a lungo termine**: i fornitori non conservano i prompt di Mammouth per più di 30 giorni. Con Mistral abbiamo attivato la Zero Data Retention (ZDR), quindi Mistral non conserva né i prompt né i log. Consulta la [documentazione di Mistral sulla ZDR](https://docs.mistral.ai/admin/monitor-comply/zero-data-retention).
 
 Poiché utilizziamo modelli di IA proprietari, dobbiamo rispettare le relative politiche sulla privacy, che variano da un fornitore all'altro. Le abbiamo esaminate: ecco una breve sintesi dei principali fornitori:
 
 1. OpenAI: «Sei proprietario dei tuoi dati e ne mantieni il controllo… I dati inviati all'API di OpenAI non vengono utilizzati per addestrare o migliorare i modelli OpenAI». Consulta l'[informativa sulla privacy dell'API OpenAI](https://developers.openai.com/api/docs/guides/your-data).
-2. Mistral: paghiamo il loro servizio API. La [loro politica](https://mistral.ai/fr/terms/#data-processing-agreement) (articolo `2.2.2.2 Nos Services Payants`) stabilisce: «Non utilizziamo i tuoi dati utente per addestrare, migliorare o perfezionare i nostri modelli». I dati vengono conservati solo per 30 giorni per monitorare gli abusi. Mistral ci piace molto.
+2. Mistral: paghiamo il loro servizio API. La [loro politica](https://mistral.ai/fr/terms/#data-processing-agreement) (articolo `2.2.2.2 Nos Services Payants`) stabilisce: «Non utilizziamo i tuoi dati utente per addestrare, migliorare o perfezionare i nostri modelli». Abbiamo attivato la [Zero Data Retention (ZDR)](https://docs.mistral.ai/admin/monitor-comply/zero-data-retention) con Mistral: il fornitore non conserva quindi né i prompt né i log. Mistral ci piace molto.
 3. Anthropic Claude: rispettiamo le [condizioni commerciali del servizio](https://www.anthropic.com/legal/commercial-terms), che stabiliscono (A. Service, 4.): «Anthropic non può addestrare modelli sui contenuti dei clienti dei servizi a pagamento».
 4. Gemini: lo utilizziamo tramite l'API Google Cloud. La documentazione sulla governance dei dati stabilisce che «Gemini non usa i tuoi prompt né le sue risposte per addestrare i propri modelli». Scopri di più sulla [governance dei dati Gemini](https://cloud.google.com/gemini/docs/discover/data-governance?hl=en).
 5. I modelli DeepSeek e Llama sono open source. Il fornitore che utilizziamo per servirli è Fireworks (oppure, in alcuni casi, OpenRouter: vedi sotto). I prompt inviati non vengono utilizzati per migliorare i modelli e non vengono conservati dopo la generazione. Per saperne di più, consulta [la loro politica sulla privacy](https://docs.fireworks.ai/guides/security_compliance/data_handling#zero-data-retention).
