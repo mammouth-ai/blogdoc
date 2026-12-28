@@ -11,9 +11,9 @@
 - **Gemini Helium**
 - **GPT-Live 1.2**
 
-### 🔌 Marketplace MCP
+### 🔌 Marketplace dei connettori
 
-- Il Marketplace MCP è aperto e offre oltre 50 nuovi connettori, tra cui Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, Plaud e altri.
+- Il Marketplace dei connettori è aperto e offre oltre 50 nuovi connettori, tra cui Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, Plaud e altri.
 - Il connettore **Microsoft 365** ora supporta gli strumenti di scrittura e l'accesso a SharePoint e Teams.
 
 ### 👥 Statistiche di attivazione del team

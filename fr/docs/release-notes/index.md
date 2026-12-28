@@ -11,9 +11,9 @@
 - **Gemini Helium**
 - **GPT-Live 1.2**
 
-### 🔌 Marketplace MCP
+### 🔌 Marketplace des connecteurs
 
-- La Marketplace MCP est ouverte et propose plus de 50 nouveaux connecteurs, notamment Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier et Plaud.
+- Mammouth propose plus de 50 nouveaux connecteurs pré-configurés, notamment Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier et Plaud.
 - Le connecteur **Microsoft 365** prend désormais en charge les outils d’écriture ainsi que l’accès à SharePoint et Teams.
 
 ### 👥 Statistiques d’activation des équipes
