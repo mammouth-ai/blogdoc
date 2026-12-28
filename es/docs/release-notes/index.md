@@ -13,7 +13,7 @@
 
 ### 🔌 Marketplace de conectores
 
-- El Marketplace de conectores ya está abierto y ofrece más de 50 conectores nuevos, incluidos Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, Plaud y muchos más.
+- Se han incorporado al catálogo más de 50 conectores nuevos preconfigurados, incluidos Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier y Plaud.
 - El conector **Microsoft 365** ahora admite herramientas de escritura y acceso a SharePoint y Teams.
 
 ### 👥 Estadísticas de activación del equipo

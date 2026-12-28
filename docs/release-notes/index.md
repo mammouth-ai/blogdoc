@@ -13,7 +13,7 @@
 
 ### 🔌 Connector Marketplace
 
-- Mammouth now proposes more than 50+ new pre-built connectors, including Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, Plaud, and more.
+- More than 50 new pre-configured connectors have joined the catalog, including Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, and Plaud.
 
 - The Microsoft 365 connector now supports write tools and access to SharePoint and Teams.
 
