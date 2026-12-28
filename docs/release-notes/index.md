@@ -1,5 +1,34 @@
 # Release notes - Mammouth AI
 
+## December 28, 2026
+
+### ⭐ New models
+
+- **Mistral 5 Flash** and **Mistral 5 Nano**
+- **GLM 5.4**
+- **GPT 6.3 Astra**
+- **Claude Opus 5.6** and **Claude Sonnet 5.6**
+- **Gemini Helium**
+- **GPT-Live 1.2**
+
+### 🔌 MCP Marketplace
+
+The MCP Marketplace is now open, with 50+ new connectors, including Canva, Home Assistant, Higgsfield, Pennylane, Dougs, Airtable, Data Gouv, Gamma, Ubersuggest, GitLab, Magnific, n8n, Suno, Shopify, WordPress, Trello, Framer, Zapier, Plaud, and more.
+
+The **Microsoft 365** connector now supports write tools and access to SharePoint and Teams.
+
+### 👥 Team activation stats
+
+Team admins can track their team's activation stats in [team stats settings](https://mammouth.ai/app/account/settings/team-stats).
+
+### 📱 macOS app
+
+The Mammouth macOS app is now available on the App Store.
+
+### 🧷 API
+
+The models available through the API have been updated, and decision models such as **jev-1.14** have been added.
+
 ## December 16, 2026
 
 ### ⭐ New models
