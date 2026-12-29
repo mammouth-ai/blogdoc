@@ -20,10 +20,6 @@
 
 Gli amministratori del team possono monitorare le statistiche di attivazione del proprio team nelle [impostazioni delle statistiche del team](https://mammouth.ai/app/account/settings/team-stats).
 
-### 📱 App macOS
-
-L'app Mammouth per macOS è ora disponibile sull'App Store.
-
 ### 🧷 API
 
 I modelli disponibili tramite API sono stati aggiornati e sono stati aggiunti modelli decisionali come **jev-1.14**.

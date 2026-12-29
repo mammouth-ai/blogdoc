@@ -21,10 +21,6 @@
 
 Team admins can track their team's activation stats in [team stats settings](https://mammouth.ai/app/account/settings/team-stats).
 
-### 📱 macOS app
-
-The Mammouth macOS app is now available on the App Store.
-
 ### 🧷 API
 
 The models available through the API have been updated, and decision models such as **jev-1.14** have been added.

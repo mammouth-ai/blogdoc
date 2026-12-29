@@ -20,10 +20,6 @@
 
 Team-Admins können die Aktivierungsstatistiken ihres Teams in den [Einstellungen für Teamstatistiken](https://mammouth.ai/app/account/settings/team-stats) verfolgen.
 
-### 📱 macOS-App
-
-Die Mammouth-App für macOS ist jetzt im App Store verfügbar.
-
 ### 🧷 API
 
 Die über die API verfügbaren Modelle wurden aktualisiert. Außerdem wurden Entscheidungsmodelle wie **jev-1.14** hinzugefügt.
