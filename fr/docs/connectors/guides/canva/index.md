@@ -17,22 +17,16 @@ Il vous faut un compte Canva et un abonnement Mammouth actif.
 
 ## B. Ajouter le connecteur dans Mammouth
 
-8. Ouvrez les [paramètres des connecteurs](https://mammouth.ai/app/account/settings/connectors) et cliquez sur **Add a connector**.
-9. Saisissez un nom, par exemple `Canva` (s'il est refusé, essayez `Mon Canva`), et cette **MCP URL** :
-   ```
-   https://api.canva.com/connect/v1/mcp
-   ```
-10. Cliquez sur **Continue**, puis collez le **Client ID** et le **Client secret** dans le formulaire OAuth.
-    - Si une fenêtre de connexion s'ouvre et échoue, fermez-la. Dans les détails du connecteur, cliquez sur la flèche à côté de **Reconnect**, puis sur **Use your own OAuth client**.
-11. Cliquez sur **Continue** et autorisez l'accès dans la fenêtre Canva.
-12. Dans **Tool permissions**, choisissez **Always allow**, **Ask** ou **Block** pour chaque outil (**Ask** est conseillé pour les modifications), puis cliquez sur **Add MCP**.
+8. Ouvrez les [paramètres des connecteurs](https://mammouth.ai/app/account/settings/connectors) et ajoutez le connecteur Canva.
+9. Collez le **Client ID** et le **Client secret** dans le formulaire OAuth.
+
+10. Cliquez sur **Continue** et autorisez l'accès dans la fenêtre Canva.
+11. Dans **Tool permissions**, choisissez **Always allow**, **Ask** ou **Block** pour chaque outil (**Ask** est conseillé pour les modifications), puis cliquez sur **Add MCP**.
 
 ## C. Tester
 
-13. Dans un chat, demandez : « Montre-moi mon dernier design Canva modifié ».
-
-Gardez votre **Client secret** privé et ne le collez jamais dans un chat. En cas d'erreur, envoyez-moi le message affiché, sans le secret.
+12. Dans un chat, demandez : « Montre-moi mon dernier design Canva modifié ».
 
 ---
 
-👉 **[Retour à Connecteurs (MCP)](../../)**
+👉 [**Retour aux connecteurs**](../../)
