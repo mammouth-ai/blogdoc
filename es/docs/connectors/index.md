@@ -140,6 +140,7 @@ Guías paso a paso para conectar servicios específicos como [conectores MCP per
 
 - **[Google: Gmail, Drive, Docs, Sheets, Slides, Calendar, Tasks y Chat](./guides/google/)**
 - **[GitLab](./guides/gitlab/)**
+- **[Canva](./guides/canva/)**
 - **[Meta Ads](./guides/meta-ads/)**
 
 Próximamente habrá más guías.

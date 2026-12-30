@@ -140,6 +140,7 @@ Step-by-step tutorials for connecting specific services as a [custom MCP connect
 
 - **[Google Gmail, Drive, Docs, Sheets, Slides, Calendar, Tasks, Chat](./guides/google/)**
 - **[GitLab](./guides/gitlab/)**
+- **[Canva](./guides/canva/)**
 - **[Meta Ads](./guides/meta-ads/)**
 
 More guides are coming.

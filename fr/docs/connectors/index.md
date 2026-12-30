@@ -140,6 +140,7 @@ Des tutoriels pas à pas pour connecter des services spécifiques en tant que [c
 
 - **[Google : Gmail, Drive, Docs, Sheets, Slides, Calendar, Tasks et Chat](./guides/google/)**
 - **[GitLab](./guides/gitlab/)**
+- **[Canva](./guides/canva/)**
 - **[Meta Ads](./guides/meta-ads/)**
 
 D'autres tutoriels arrivent bientôt.

@@ -140,6 +140,7 @@ Schritt-für-Schritt-Anleitungen zum Verbinden bestimmter Dienste als [eigener M
 
 - **[Google: Gmail, Drive, Docs, Sheets, Slides, Calendar, Tasks und Chat](./guides/google/)**
 - **[GitLab](./guides/gitlab/)**
+- **[Canva](./guides/canva/)**
 - **[Meta Ads](./guides/meta-ads/)**
 
 Weitere Anleitungen folgen.
