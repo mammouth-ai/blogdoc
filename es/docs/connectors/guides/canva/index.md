@@ -4,7 +4,7 @@ Necesitas una cuenta de Canva y una suscripción activa de Mammouth.
 
 ## A. Crear las credenciales de Canva
 
-1. En el [portal para desarrolladores de Canva](https://www.canva.dev/docs/apps/quickstart/), abre **Your apps** y haz clic en **Create an app**.
+1. En el [portal para desarrolladores de Canva](https://www.canva.dev/docs/), abre **Your apps** y haz clic en **Create an app**.
 2. Pon a tu aplicación un nombre de hasta 18 caracteres, por ejemplo, `Mammouth`.
 3. En **Who can use your app?**, elige **Anyone on Canva** para el uso habitual. **Restricted to your Canva team** es para equipos Enterprise. Esta elección es definitiva. Después, haz clic en **Create app**.
 4. Ve a **Outside Canva** y haz clic en **Start integrating**.
@@ -26,6 +26,8 @@ Necesitas una cuenta de Canva y una suscripción activa de Mammouth.
 ## C. Probar la conexión
 
 12. En un chat, pregunta: «Muéstrame el diseño de Canva que modifiqué más recientemente».
+
+Para obtener más información, consulta la [documentación de Canva](https://www.canva.dev/docs/).
 
 ---
 
